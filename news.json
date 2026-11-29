@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-11-28T06:50:32+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 28.11.2026, 06:50",
+ "abgerufen": "2026-11-29T06:49:57+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 29.11.2026, 06:49",
  "eintraege": [
   {
    "id": "web-bochum-strassenbahn-pkw-2026-11",
@@ -32,6 +32,26 @@
    "kurzfassung": "Der Deutsche Feuerwehrverband hat sieben Tipps veröffentlicht, wie die Adventszeit ohne Brände bleibt, da Unachtsamkeit mit Kerzen eine häufige Brandursache ist. Die Empfehlungen reichen von stabilen, unbrennbaren Haltern und rechtzeitigem Löschen bis zu elektrischen Kerzen in Haushalten mit Kindern oder Haustieren.",
    "region": "national",
    "kategorie": "Prävention"
+  },
+  {
+   "id": "web-eu-integrated-resolve-2026-11",
+   "quelle": "web",
+   "titel": "EU Integrated Resolve 2026: EU successfully concludes wide crisis response exercise",
+   "datum": "2026-11-27T12:00:00+01:00",
+   "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise-2026-11-27_en",
+   "kurzfassung": "Die EU hat ihre Krisenreaktionsübung „Integrated Resolve 2026“ (19. Oktober bis 20. November) abgeschlossen, in der Rat, Kommission und Auswärtiger Dienst die Reaktion auf hybride, länderübergreifende Krisen erprobten. Beteiligt waren auch Mitgliedstaaten und internationale Partner, darunter die NATO auf Stabsebene.",
+   "region": "international",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-fwm-barbara-7-rheinmetall-tlf-2026-11",
+   "quelle": "web",
+   "titel": "„Barbara 7“ rückt in die Heide aus",
+   "datum": "2026-11-27T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/barbara-7-rueckt-in-die-heide-aus-146110",
+   "kurzfassung": "Die Werkfeuerwehr von Rheinmetall in Unterlüß hat ein geschütztes TLF 13000 („Barbara 7“) auf MAN-HX-8×8-Fahrgestell für Vegetationsbrände auf munitionsbelasteten Flächen in Dienst gestellt. Das rund eine Million Euro teure, 37 Tonnen schwere Fahrzeug wurde in eigenen Werkstätten gebaut.",
+   "region": "national",
+   "kategorie": "Technik"
   },
   {
    "id": "web-dfv-materialsammlung-oeffentlichkeitsarbeit-2026-11",
@@ -82,6 +102,16 @@
    "kurzfassung": "Die CTIF-Waldbrandkommission tagte vom 17. bis 20. November 2026 in Tønsberg (Norwegen) mit Fachleuten aus 13 Ländern. Ziel war, aus der Waldbrandsaison 2026 gemeinsame Lehren für Vorbereitung, Einsatzentscheidungen und internationale Zusammenarbeit zu ziehen.",
    "region": "international",
    "kategorie": "Waldbrand"
+  },
+  {
+   "id": "web-fwm-traunstein-jugendwarte-2026-11",
+   "quelle": "web",
+   "titel": "Zu wenige Lehrgangsplätze: Kreisverband schult Jugendwarte selbst",
+   "datum": "2026-11-25T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/zu-wenige-lehrgangsplaetze-kreisverband-schult-jugendwarte-selbst-146040",
+   "kurzfassung": "Weil Lehrgangsplätze an den Feuerwehrschulen knapp sind, hat der Kreisfeuerwehrverband Traunstein ein eigenes Seminar für 40 Jugendwarte angeboten. Für das kommende Jahr sind ein Tagesformat und ein neues Seminar zur pädagogischen Arbeit geplant.",
+   "region": "national",
+   "kategorie": "Ausbildung"
   },
   {
    "id": "web-fwm-stiftung-auszeit-einsatzverletzte-2026-11",
@@ -302,36 +332,6 @@
    "kurzfassung": "Beim Forum Brandschutzerziehung und Brandschutzaufklärung 2026 von DFV und vfdb diskutierten in Berlin 360 Teilnehmende aus dem In- und Ausland über Prävention, Selbsthilfe und Bevölkerungsschutz. Anlass war das 175-jährige Jubiläum der Berliner Feuerwehr; zudem wurde eine neue Ausschussleitung gewählt.",
    "region": "national",
    "kategorie": "Prävention"
-  },
-  {
-   "id": "web-fwm-altena-metallbrand-2026-11",
-   "quelle": "web",
-   "titel": "Metallbrand: Brandbekämpfung mit Wasser nicht möglich",
-   "datum": "2026-11-17T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/metallbrand-brandbekaempfung-mit-wasser-nicht-moeglich-145929",
-   "kurzfassung": "In einem metallverarbeitenden Betrieb in Altena (Märkischer Kreis) brannten zwei Elemente einer Filteranlage mit Metallspänen; da kein Wasser eingesetzt werden konnte, wurde die Anlage teilweise zerlegt und das glühende Material unter Atemschutz entfernt. Rund 75 Einsatzkräfte waren im Einsatz, ein angrenzendes Mehrparteienhaus wurde vorsorglich geräumt.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-wiener-feuerwehrmuseum-125-2026-11",
-   "quelle": "web",
-   "titel": "Festakt anlässlich des 125-jährigen Jubiläums des Wiener Feuerwehrmuseums",
-   "datum": "2026-11-17T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/festakt-anlaesslich-des-125-jaehrigen-jubilaeums-des-wiener-feuerwehrmuseums/",
-   "kurzfassung": "Beim Festakt zum 125-jährigen Bestehen des Wiener Feuerwehrmuseums überreichte DFV-Fachbereichsleiter Bernd Klaedtke den DFV-Feuerbären; Heinrich Krenn erhielt das Deutsche Feuerwehr-Ehrenkreuz in Bronze. Exponate aus Wien trugen einst zur Gründung der ersten deutschen Feuerwehrmuseen bei.",
-   "region": "international",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-fwm-bundeswehr-giss-interview-2026-11",
-   "quelle": "web",
-   "titel": "Warum Feuerwehren für die Bundeswehr wichtig sind",
-   "datum": "2026-11-17T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/warum-feuerwehren-fuer-die-bundeswehr-wichtig-sind-145934",
-   "kurzfassung": "Kapitän zur See Michael Giss, Kommandeur des Landeskommandos Baden-Württemberg, sieht die Feuerwehren wegen ihrer Fläche, Fähigkeiten und örtlichen Verankerung als zentral für den Schutz kritischer Infrastruktur. Er fordert gemeinsame Lagebilder, Schutzkonzepte und Übungen von Militär und zivilen Behörden.",
-   "region": "national",
-   "kategorie": "Bevölkerungsschutz"
   },
   {
    "id": "presseportal-6390814",
