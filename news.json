@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-11-29T06:49:57+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 29.11.2026, 06:49",
+ "abgerufen": "2026-11-30T06:50:55+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 30.11.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-fwm-bayern-kampagne-frauen-2026-11",
+   "quelle": "web",
+   "titel": "Bayerns Kampagne rückt im kommenden Jahr die Frauen in den Fokus",
+   "datum": "2026-11-30T06:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/bayerns-kampagne-rueckt-im-kommenden-jahr-die-frauen-in-den-fokus-146093",
+   "kurzfassung": "Der Landesfeuerwehrverband Bayern will seine Öffentlichkeitsarbeit im kommenden Jahr auf Frauen in der Feuerwehr ausrichten, wie bei einem Netzwerktreffen der oberbayerischen Frauenbeauftragten angekündigt wurde.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
+   "id": "web-bochum-werne-wohnungsbrand-2026-11",
+   "quelle": "web",
+   "titel": "FW-BO: Wohnungsbrand in Bochum-Werne: Eine Person durch die Feuerwehr gerettet",
+   "datum": "2026-11-29T23:37:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6400063",
+   "kurzfassung": "Bei einem Wohnungsbrand in einem Mehrparteienhaus an der Straße Auf den Holln rettete die Feuerwehr Bochum eine Person, die in eine Spezialklinik gebracht wurde; die übrigen Bewohner wurden wegen des verrauchten Treppenraums in ihren Wohnungen betreut.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-wuppertal-angebranntes-essen-2026-11",
+   "quelle": "web",
+   "titel": "FW-W: Rauchentwicklung aus Wohnung",
+   "datum": "2026-11-29T16:36:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6400030",
+   "kurzfassung": "In Wuppertal-Hofaue drang Rauch aus einer Wohnung im 3. OG – Ursache war angebranntes Essen auf dem Herd; die Bewohnerin wurde vorsorglich ins Krankenhaus gebracht. Präventionshinweis: Kochstelle nie unbeaufsichtigt lassen.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-bochum-strassenbahn-pkw-2026-11",
    "quelle": "web",
@@ -54,6 +84,26 @@
    "kategorie": "Technik"
   },
   {
+   "id": "web-fwm-karlsruhe-chili-mandeln-2026-11",
+   "quelle": "web",
+   "titel": "Feuerwehr-Großeinsatz wegen Chili-Mandeln",
+   "datum": "2026-11-27T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-grosseinsatz-wegen-chili-mandeln-146087",
+   "kurzfassung": "Auf dem Karlsruher Christkindlesmarkt klagten mehrere Besucher über gereizte Atemwege; Ursache war die Abluft eines Standes mit gebrannten Chili-Mandeln, verletzt wurde niemand.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-fwm-hofkirchen-balkonbrand-2026-11",
+   "quelle": "web",
+   "titel": "Balkonbrand macht ganze Wohnanlage unbewohnbar",
+   "datum": "2026-11-27T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/balkonbrand-macht-ganze-wohnanlage-unbewohnbar-146102",
+   "kurzfassung": "In Hofkirchen im Traunkreis (Oberösterreich) breitete sich ein Balkonbrand bis in den Dachstuhl aus; rund 60 Menschen mussten gerettet werden, alle 29 Wohnungen gelten vorerst als unbewohnbar.",
+   "region": "international",
+   "kategorie": "Einsatz"
+  },
+  {
    "id": "web-dfv-materialsammlung-oeffentlichkeitsarbeit-2026-11",
    "quelle": "web",
    "titel": "Materialsammlung für Öffentlichkeitsarbeit",
@@ -92,6 +142,16 @@
    "kurzfassung": "Das CTIF-Zentrum für Brandstatistik tagte in Schwedt (Oder) zu Verfügbarkeit Freiwilliger, Bränden in Hotels und Clubs sowie Krebsprävention bei Feuerwehrleuten. Eine Umfrage unter Mitgliedsstaaten zur Krebsprävention soll in den nächsten Weltfeuerwehrstatistik-Bericht einfließen.",
    "region": "international",
    "kategorie": "Verband"
+  },
+  {
+   "id": "web-fwm-essen-lueftungsanlage-rauch-2026-11",
+   "quelle": "web",
+   "titel": "Lüftungsanlage verteilt Brandrauch – vier Menschen gerettet",
+   "datum": "2026-11-26T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/lueftungsanlage-verteilt-brandrauch-vier-menschen-gerettet-146084",
+   "kurzfassung": "In Essen-Südostviertel verteilte eine Lüftungsanlage Rauch eines Brandes in einer Hofdurchfahrt im Mehrfamilienhaus; vier Bewohner wurden über Drehleiter und Atemschutztrupp gerettet, niemand musste ins Krankenhaus.",
+   "region": "regional",
+   "kategorie": "Einsatz"
   },
   {
    "id": "web-ctif-forest-fires-tonsberg-2026-11",
@@ -142,6 +202,16 @@
    "kurzfassung": "Bei einer Türöffnung in einem Mehrfamilienhaus in Kehl-Sundheim fand die Feuerwehr fünf Tote; die CO-Warnmelder der Einsatzkräfte schlugen bereits beim Öffnen der Tür an, die Ermittler gehen von einem Kohlenmonoxid-Austritt aus. Präventionshinweis: CO-Melder in Räumen mit Gasthermen, Öfen oder Kaminen installieren.",
    "region": "national",
    "kategorie": "Prävention"
+  },
+  {
+   "id": "web-fwm-mittelstille-scheunenbrand-frost-2026-11",
+   "quelle": "web",
+   "titel": "Löschwasser gefriert bei Scheunenbrand auf Straße",
+   "datum": "2026-11-24T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/loeschwasser-gefriert-bei-scheunenbrand-auf-strasse-146049",
+   "kurzfassung": "Rund 100 Feuerwehrleute bekämpften bei minus sechs Grad einen Scheunenbrand in Mittelstille (Thüringen); das Löschwasser gefror auf der Straße, die Bewohner des angrenzenden Hauses blieben unverletzt.",
+   "region": "national",
+   "kategorie": "Einsatz"
   },
   {
    "id": "web-fwm-hackathon-bevoelkerungsschutz-2026-11",
@@ -260,76 +330,6 @@
    "datum": "2026-11-19T12:00:00+01:00",
    "link": "https://www.feuerwehrverband.de/richtiges-verhalten-bei-braenden-in-kindertagesstaetten-trainieren/",
    "kurzfassung": "Die DGUV beschreibt in ihrer Zeitschrift „KinderKinder“ bauliche, organisatorische und technische Brandschutzmaßnahmen für Kitas sowie Unterweisungen, kindgerechte Verhaltensregeln und regelmäßige Evakuierungsübungen; der DFV verweist auf die Fachempfehlung „Evakuierungsübungen“ von DFV und vfdb. Gut geeignet als Anknüpfung für die Brandschutzerziehung in Kitas.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-fwm-rlp-dankespraemie-2026-11",
-   "quelle": "web",
-   "titel": "Rheinland-Pfalz plant Dankesprämie für Feuerwehrleute",
-   "datum": "2026-11-19T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/rheinland-pfalz-plant-dankespraemie-fuer-feuerwehrleute-145970",
-   "kurzfassung": "Das rheinland-pfälzische Kabinett plant im Entwurf des Doppelhaushalts 2027/2028 jährlich 1,3 Millionen Euro für eine Dankesprämie für langjährig engagierte Feuerwehrleute ein. Zudem sollen die Zulagen für Feuerwehr-Einsatzkräfte und Polizei zum 1. Juli 2028 steigen.",
-   "region": "national",
-   "kategorie": "Ehrenamt"
-  },
-  {
-   "id": "web-fwm-wedel-lagerhalle-drohne-2026-11",
-   "quelle": "web",
-   "titel": "Großbrand in Lagerhalle: Glutnester unter abgehängter Decke",
-   "datum": "2026-11-19T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/grossbrand-in-lagerhalle-glutnester-unter-abgehaengter-decke-145963",
-   "kurzfassung": "Die Feuerwehr Wedel (Kreis Pinneberg) bekämpfte in der Nacht zu Mittwoch einen Großbrand in einer leerstehenden Lagerhalle; bei den Nachlöscharbeiten half eine Drohne mit Wärmebildkamera, Glutnester unter einer abgehängten Decke zu finden. Verletzt wurde niemand.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-bonn-dank-feuerwehr-2026-11",
-   "quelle": "web",
-   "titel": "Stadt Bonn dankt Feuerwehrleuten",
-   "datum": "2026-11-19T12:00:00+01:00",
-   "link": "https://www.bonn.de/pressemitteilungen/november-2026/stadt-bonn-dankt-feuerwehrleuten.php",
-   "kurzfassung": "Ordnungsdezernent Ralf Bockshecker und Feuerwehrchef Jochen Stein dankten am 18. November den Führungskräften der Freiwilligen Feuerwehr Bonn für ihren Einsatz. 2026 sei u. a. wegen einer langen Hitzewelle und zahlreicher Waldbrandeinsätze, etwa im Hürtgenwald, besonders fordernd gewesen.",
-   "region": "regional",
-   "kategorie": "Ehrenamt"
-  },
-  {
-   "id": "web-fwm-essen-loeschfahrzeug-unfall-2026-11",
-   "quelle": "web",
-   "titel": "Löschfahrzeug kollidiert mit Pkw – Frau schwer verletzt",
-   "datum": "2026-11-18T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/loeschfahrzeug-kollidiert-mit-pkw-frau-schwer-verletzt-145940",
-   "kurzfassung": "In Essen-Westviertel stieß ein Löschfahrzeug der Berufsfeuerwehr auf der Einsatzfahrt zu einem Kaminbrand an der Kreuzung Hans-Böckler-Straße/Altendorfer Straße seitlich mit einem Pkw zusammen; die eingeschlossene Fahrerin wurde schwer verletzt befreit. Die fünf Feuerwehrleute blieben unverletzt.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-gw-taucher-hamburg-luebeck-2026-11",
-   "quelle": "web",
-   "titel": "Groß an der Elbe, kompakt an der Trave: neue Taucher-Gerätewagen",
-   "datum": "2026-11-18T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/gross-an-der-elbe-kompakt-an-der-trave-145954",
-   "kurzfassung": "Die Berufsfeuerwehren Hamburg und Lübeck haben 2026 neue Gerätewagen für ihre Tauchergruppen in Dienst gestellt – in Hamburg ein großer MAN mit Seilwinde, in Lübeck ein kompakter Iveco Daily für Wasser- und Eisrettung.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-fwm-immensen-hoflader-stall-2026-11",
-   "quelle": "web",
-   "titel": "Hoflader in Vollbrand: 120 Kühe können im Stall bleiben",
-   "datum": "2026-11-18T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/hoflader-in-vollbrand-120-kuehe-koennen-im-stall-bleiben-145946",
-   "kurzfassung": "In Immensen (Region Hannover) brannte am 17. November ein Hoflader in einem Rinderstall, die Flammen griffen bereits auf das Gebäude über. 49 Einsatzkräfte verhinderten eine Ausbreitung, die rund 120 Kühe konnten im Stall bleiben; Menschen und Tiere blieben unverletzt.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-forum-brandschutzerziehung-berlin-2026-11",
-   "quelle": "web",
-   "titel": "360 Fachleute tauschten sich in Berlin über Brandschutzerziehung und Selbsthilfe aus",
-   "datum": "2026-11-17T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/360-fachleute-tauschten-sich-in-berlin-ueber-brandschutzerziehung-und-selbsthilfe-aus/",
-   "kurzfassung": "Beim Forum Brandschutzerziehung und Brandschutzaufklärung 2026 von DFV und vfdb diskutierten in Berlin 360 Teilnehmende aus dem In- und Ausland über Prävention, Selbsthilfe und Bevölkerungsschutz. Anlass war das 175-jährige Jubiläum der Berliner Feuerwehr; zudem wurde eine neue Ausschussleitung gewählt.",
    "region": "national",
    "kategorie": "Prävention"
   },
