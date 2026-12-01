@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-11-30T06:50:55+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 30.11.2026, 06:50",
+ "abgerufen": "2026-12-01T06:50:14+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 01.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-essen-molkerei-brand-2026-11",
+   "quelle": "web",
+   "titel": "FW-E: Erneuter Brand auf ehemaligem Molkereigelände - Löschangriff über zwei Drehleitern",
+   "datum": "2026-11-30T20:42:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6400978",
+   "kurzfassung": "In Essen-Altenessen-Süd brannte eine leerstehende Lagerhalle auf einem ehemaligen Molkereigelände; da der Brandbereich von innen nicht erreichbar war, löschte die Feuerwehr über zwei Drehleitern. Rund 60 Einsatzkräfte waren etwa drei Stunden im Einsatz, verletzt wurde niemand.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-dinslaken-wohnhaus-brand-2026-11",
+   "quelle": "web",
+   "titel": "FW Dinslaken: Feuer in mehrgeschossiges Wohnhaus.",
+   "datum": "2026-11-30T18:40:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116534/6400965",
+   "kurzfassung": "In einem achtgeschossigen Wohnhaus an der Talstraße in Dinslaken drang Brandrauch aus einer Erdgeschosswohnung; der Schaden blieb auf diese Wohnung begrenzt. Zwei Personen wurden vorsorglich ins Krankenhaus gebracht.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-bad-salzuflen-kirchenbrand-2026-11",
+   "quelle": "web",
+   "titel": "Kirchenschiff brennt vollständig aus",
+   "datum": "2026-11-30T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/kirchenschiff-brennt-vollstaendig-aus-146126",
+   "kurzfassung": "In Bad Salzuflen-Wüsten brannte am Sonntagabend das Schiff einer evangelischen Kirche vollständig aus; rund 160 Einsatzkräfte waren bei der Alarmstufe „Feuer 4“ im Einsatz. Verletzte wurden nicht gemeldet, die Ursache ist noch unklar.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-fwm-bayern-kampagne-frauen-2026-11",
    "quelle": "web",
@@ -294,26 +324,6 @@
    "kategorie": "Einsatz"
   },
   {
-   "id": "web-gusenburg-mehrfamilienhaus-brand-2026-11",
-   "quelle": "web",
-   "titel": "Großbrand im Hochwald: Mehrfamilienhaus in Gusenburg in Flammen",
-   "datum": "2026-11-21T12:00:00+01:00",
-   "link": "https://lokalo.de/artikel/438600/grossbrand-gusenburg-wohnhaus-feuerwehr-hochwald-21-november-2026",
-   "kurzfassung": "Am Samstagvormittag (21.11.) brannte in Gusenburg (Landkreis Trier-Saarburg) ein Mehrfamilienhaus, die Rauchsäule war bis ins Saarland sichtbar. Mehrere Feuerwehren, der Gefahrstoffzug, THW, Rettungsdienst und Polizei waren im Einsatz; Angaben zu Verletzten waren zunächst nicht behördlich bestätigt.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-koeln-riegelstellung-pkw-2026-11",
-   "quelle": "web",
-   "titel": "Riegelstellung verhindert Übergreifen auf angrenzendes Wohnhaus",
-   "datum": "2026-11-20T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/riegelstellung-verhindert-uebergreifen-auf-angrenzendes-wohnhaus-145983",
-   "kurzfassung": "In Köln-Sülz (Berrenrather Straße) verhinderte die Feuerwehr mit einer Riegelstellung, dass ein brennender Pkw auf ein angrenzendes Wohnhaus übergriff; das Haus blieb unbeschädigt. Rund 25 Einsatzkräfte waren beteiligt.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
    "id": "presseportal-6394324",
    "quelle": "presseportal",
    "titel": "FW-MH: Lkw auf der Alexanderstraße umgestürzt - Fahrer aus Fahrerkabine befreit",
@@ -322,16 +332,6 @@
    "kurzfassung": "Am frühen Freitagmorgen (Alarm 04:02 Uhr) kippte auf der Alexanderstraße in Heißen ein Lkw auf die Seite; der eingeschlossene Fahrer wurde über die Windschutzscheibe befreit und vom Rettungsdienst in ein Mülheimer Krankenhaus gebracht. Die Feuerwehr band zudem großflächig ausgelaufenes Motoröl ab.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-kita-brandschutz-evakuierung-2026-11",
-   "quelle": "web",
-   "titel": "Richtiges Verhalten bei Bränden in Kindertagesstätten trainieren",
-   "datum": "2026-11-19T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/richtiges-verhalten-bei-braenden-in-kindertagesstaetten-trainieren/",
-   "kurzfassung": "Die DGUV beschreibt in ihrer Zeitschrift „KinderKinder“ bauliche, organisatorische und technische Brandschutzmaßnahmen für Kitas sowie Unterweisungen, kindgerechte Verhaltensregeln und regelmäßige Evakuierungsübungen; der DFV verweist auf die Fachempfehlung „Evakuierungsübungen“ von DFV und vfdb. Gut geeignet als Anknüpfung für die Brandschutzerziehung in Kitas.",
-   "region": "national",
-   "kategorie": "Prävention"
   },
   {
    "id": "presseportal-6390814",
