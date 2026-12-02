@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-01T06:50:14+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 01.12.2026, 06:50",
+ "abgerufen": "2026-12-02T06:49:21+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 02.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-wetter-absauganlage-brand-2026-12",
+   "quelle": "web",
+   "titel": "FW-EN: Wetter - Brand in Absauganlage",
+   "datum": "2026-12-01T16:26:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/69783/6401740",
+   "kurzfassung": "In einem Industriebetrieb an der Oberwengerner Straße in Wetter (Ruhr) brannten Filter einer Absauganlage; ein Mitarbeiter hatte das Feuer früh bemerkt. Die Feuerwehr kontrollierte mit der Wärmebildkamera, baute die Filter aus und beendete den Einsatz nach rund 30 Minuten, Verletzte wurden nicht gemeldet.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-hagen-klinik-matratzenbrand-2026-12",
+   "quelle": "web",
+   "titel": "FW Hagen: Brandeinsatz Zentrum für seelische Gesundheit Hohenlimburg - Elsey, zwei Verletzte Personen",
+   "datum": "2026-12-01T15:56:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/129251/6401726",
+   "kurzfassung": "Im Zentrum für seelische Gesundheit an der Iserlohner Straße in Hagen-Elsey fing gegen 22:50 Uhr in einem Patientenzimmer eine Matratze Feuer; das Pflegepersonal löschte den Brand vor Eintreffen der Feuerwehr mit einem Feuerlöscher. Zwei Personen wurden verletzt, eine kam ins Krankenhaus.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-fwm-bmas-bundesteilhabepreis-katastrophenschutz-2026-12",
+   "quelle": "web",
+   "titel": "Feuerwehren können sich bewerben: BMAS sucht Projekte für inklusiven Katastrophenschutz",
+   "datum": "2026-12-01T00:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/bmas-sucht-projekte-fuer-inklusiven-katastrophenschutz-146132",
+   "kurzfassung": "Das Bundesarbeitsministerium ruft Feuerwehren und Hilfsorganisationen auf, sich mit Projekten zum inklusiven Katastrophenschutz für den Bundesteilhabepreis 2027 zu bewerben; der Preis ist mit 17.500 Euro dotiert. Bewerbungsschluss ist der 28. Februar 2027.",
+   "region": "national",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-ctif-geschichte-kommission-polen-2026-12",
+   "quelle": "web",
+   "titel": "CTIF Geschichte-Kommission tagt in Polen",
+   "datum": "2026-12-01T00:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/ctif-geschichte-kommission-tagt-in-polen/",
+   "kurzfassung": "Rund 100 Feuerwehrhistoriker aus zwölf Nationen trafen sich in Myslowice (Polen) zur 33. Tagung der internationalen Arbeitsgemeinschaft für Feuerwehr- und Brandschutzgeschichte im CTIF, Schwerpunkt waren Diversität und Inklusion. Die nächste Tagung ist 2027 in Wien geplant.",
+   "region": "international",
+   "kategorie": "Verband"
+  },
   {
    "id": "web-essen-molkerei-brand-2026-11",
    "quelle": "web",
@@ -272,46 +312,6 @@
    "kurzfassung": "CTIF-Vizepräsidentin Zisoula Ntasiou vertrat am 3. und 4. November in Stanford und San Francisco die europäische und griechische Feuerwehrperspektive. Vertreter aus 17 Ländern berieten über die Zusammenarbeit von Einsatzkräften, Wissenschaft und Technologie bei Waldbränden.",
    "region": "international",
    "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-palisades-fire-urteil-2026-11",
-   "quelle": "web",
-   "titel": "Federal Jury Convicts Man of Starting Deadly 2025 Palisades Fire",
-   "datum": "2026-11-23T12:00:00+01:00",
-   "link": "https://www.insurancejournal.com/news/west/2026/11/23/893487.htm",
-   "kurzfassung": "Ein US-Bundesgericht hat einen 30-Jährigen schuldig gesprochen, das Feuer vom 1. Januar 2025 gelegt zu haben, aus dem sich der Palisades Fire mit zwölf Todesopfern entwickelte. Das Strafmaß soll am 17. März 2027 verkündet werden.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-dfv-zivilgesellschaft-unter-druck-2026-11",
-   "quelle": "web",
-   "titel": "Zivilgesellschaft weiter unter Druck",
-   "datum": "2026-11-23T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/zivilgesellschaft-weiter-unter-druck/",
-   "kurzfassung": "Das Bundesnetzwerk Bürgerschaftliches Engagement wächst auf über 300 Mitglieder, zugleich treffen Förderkürzungen auch die Deutsche Jugendfeuerwehr und Landesfeuerwehrverbände. Der DFV unterzeichnete ein BBE-Positionspapier zur Stärkung der Zivilgesellschaft.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-fwm-mainz-feuerwehrmann-weckt-bewohner-2026-11",
-   "quelle": "web",
-   "titel": "Feuerwehrmann weckt Bewohner in verrauchter Wohnung",
-   "datum": "2026-11-23T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehrmann-weckt-schlafenden-bewohner-in-verrauchter-wohnung-146017",
-   "kurzfassung": "In Mainz hörte ein Feuerwehrmann der Feuerwache 2 einen Rauchmelder im Nachbargebäude und weckte einen schlafenden Bewohner in der stark verrauchten Erdgeschosswohnung – Ursache war angebranntes Essen auf dem Herd. Niemand im Haus hatte die Feuerwehr gerufen. Präventionshinweis: Beim Piepen eines Rauchmelders immer 112 wählen.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-fwm-blackout-umfrage-2026-11",
-   "quelle": "web",
-   "titel": "Jede fünfte Stimme zur Blackout-Vorbereitung: Gar nicht vorbereitet",
-   "datum": "2026-11-23T00:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/jede-fuenfte-stimme-zur-blackout-vorbereitung-gar-nicht-vorbereitet-145992",
-   "kurzfassung": "In einer nicht repräsentativen Umfrage des Feuerwehr-Magazins (1.779 Stimmen) sehen 59 bis 64 Prozent der Teilnehmenden ihre Feuerwehr schlecht oder gar nicht auf einen längeren Stromausfall vorbereitet.",
-   "region": "national",
-   "kategorie": "Bevölkerungsschutz"
   },
   {
    "id": "presseportal-6395565",
