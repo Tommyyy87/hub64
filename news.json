@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-02T06:49:21+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 02.12.2026, 06:49",
+ "abgerufen": "2026-12-03T06:49:57+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 03.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-oberhausen-kellerbrand-mehrfamilienhaus-2026-12",
+   "quelle": "web",
+   "titel": "FW-OB: Großbrand im Keller eines Mehrfamilienhauses - 23 Personen betroffen, vier Schwerverletzte",
+   "datum": "2026-12-02T23:27:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6402615",
+   "kurzfassung": "In Oberhausen (Mülheimer Straße) brannte der Keller eines Mehrfamilienhauses, der Rauch zog durch das gesamte Gebäude und ins Nachbarhaus; 23 Personen waren betroffen, vier wurden schwer verletzt, eine Frau über die Drehleiter gerettet. Wegen herabhängender Stromleitungen wurde defensiv mit Schaum gelöscht, das Haus ist vorerst unbewohnbar.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-minden-wohnungsbrand-toter-2026-12",
+   "quelle": "web",
+   "titel": "FW Minden: Eine Person bei Wohnungsbrand in Minden Rodenbeck verstorben",
+   "datum": "2026-12-02T15:56:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/152228/6402521",
+   "kurzfassung": "Bei einem Zimmerbrand im 4. Obergeschoss eines Wohnhauses in Minden-Rodenbeck fanden Atemschutztrupps einen Mann im Brandraum, für den jede Hilfe zu spät kam. Rund 30 Einsatzkräfte waren etwa drei Stunden im Einsatz.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-fwm-hamburg-baugrubenbrand-notstrom-2026-12",
+   "quelle": "web",
+   "titel": "Baugrubenbrand: Feuerwache muss auf Notstrom umstellen",
+   "datum": "2026-12-02T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164",
+   "kurzfassung": "Ein Brand in einer Baugrube in Hamburg-Alsterdorf beschädigte Gas- und Stromleitungen, sodass Feuer- und Rettungswache sowie Polizeipräsidium zeitweise auf Notstrom umstellen mussten. Nach rund vier Stunden war der Einsatz beendet.",
+   "region": "national",
+   "kategorie": "Kritische Infrastruktur"
+  },
   {
    "id": "web-wetter-absauganlage-brand-2026-12",
    "quelle": "web",
@@ -22,6 +52,16 @@
    "kurzfassung": "Im Zentrum für seelische Gesundheit an der Iserlohner Straße in Hagen-Elsey fing gegen 22:50 Uhr in einem Patientenzimmer eine Matratze Feuer; das Pflegepersonal löschte den Brand vor Eintreffen der Feuerwehr mit einem Feuerlöscher. Zwei Personen wurden verletzt, eine kam ins Krankenhaus.",
    "region": "regional",
    "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-ctif-world-fire-statistics-buch-2026-12",
+   "quelle": "web",
+   "titel": "Center for Fire Statistics new Book Publication",
+   "datum": "2026-12-01T12:00:00+01:00",
+   "link": "https://ctif.org/news/center-fire-statistics-new-book-publication",
+   "kurzfassung": "Das CTIF-Zentrum für Brandstatistik hat das Buch „World Fire Statistics – The case studies 2000-2025“ veröffentlicht. Es behandelt u. a. Brandrisiken nach Ländern, Hochhaus- und Krankenhausbrände sowie eine Fallstudie zur Brandlage in Berlin.",
+   "region": "international",
+   "kategorie": "Statistik"
   },
   {
    "id": "web-fwm-bmas-bundesteilhabepreis-katastrophenschutz-2026-12",
@@ -272,46 +312,6 @@
    "kurzfassung": "Bei einer Türöffnung in einem Mehrfamilienhaus in Kehl-Sundheim fand die Feuerwehr fünf Tote; die CO-Warnmelder der Einsatzkräfte schlugen bereits beim Öffnen der Tür an, die Ermittler gehen von einem Kohlenmonoxid-Austritt aus. Präventionshinweis: CO-Melder in Räumen mit Gasthermen, Öfen oder Kaminen installieren.",
    "region": "national",
    "kategorie": "Prävention"
-  },
-  {
-   "id": "web-fwm-mittelstille-scheunenbrand-frost-2026-11",
-   "quelle": "web",
-   "titel": "Löschwasser gefriert bei Scheunenbrand auf Straße",
-   "datum": "2026-11-24T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/loeschwasser-gefriert-bei-scheunenbrand-auf-strasse-146049",
-   "kurzfassung": "Rund 100 Feuerwehrleute bekämpften bei minus sechs Grad einen Scheunenbrand in Mittelstille (Thüringen); das Löschwasser gefror auf der Straße, die Bewohner des angrenzenden Hauses blieben unverletzt.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-hackathon-bevoelkerungsschutz-2026-11",
-   "quelle": "web",
-   "titel": "Innovationen für den Bevölkerungsschutz",
-   "datum": "2026-11-24T10:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/innovationen-fuer-den-bevoelkerungsschutz-146027",
-   "kurzfassung": "In München fand die zweite Auflage eines rund 24-stündigen Feuerwehr-Hackathons mit elf Aufgaben aus realen Problemstellungen statt.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-dfv-demokratieprojekte-ehrenamt-on-fire-2026-11",
-   "quelle": "web",
-   "titel": "Demokratieprojekte bilden Feuerwehren weiter",
-   "datum": "2026-11-23T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/demokratieprojekte-bilden-feuerwehren-weiter/",
-   "kurzfassung": "Rund 90 Feuerwehrangehörige nahmen Mitte November am digitalen Fachtag „Ehrenamt on Fire“ von drei Landesfeuerwehrverbänden im Bundesprogramm „Zusammenhalt durch Teilhabe“ teil. Prof. Dr. Roland Goertz warb dafür, u. a. Menschen mit Migrationshintergrund stärker für den Bevölkerungsschutz zu gewinnen.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-ctif-stanford-wildfire-convening-2026-11",
-   "quelle": "web",
-   "titel": "CTIF-Vizepräsidentin bei Stanford International Wildfire Convening und Red Sky Summit",
-   "datum": "2026-11-23T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/bringing-global-wildfire-community-together-ctif-vice-president-participates-stanford",
-   "kurzfassung": "CTIF-Vizepräsidentin Zisoula Ntasiou vertrat am 3. und 4. November in Stanford und San Francisco die europäische und griechische Feuerwehrperspektive. Vertreter aus 17 Ländern berieten über die Zusammenarbeit von Einsatzkräften, Wissenschaft und Technologie bei Waldbränden.",
-   "region": "international",
-   "kategorie": "Waldbrand"
   },
   {
    "id": "presseportal-6395565",
