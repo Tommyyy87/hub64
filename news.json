@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-03T06:49:57+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 03.12.2026, 06:49",
+ "abgerufen": "2026-12-04T06:49:33+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 04.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-hagen-reizgas-gesamtschule-helfe-2026-12",
+   "quelle": "web",
+   "titel": "FW Hagen: Gemeinsame Pressemitteilung von Feuerwehr und Polizei Hagen – Reizgas an der Gesamtschule Helfe",
+   "datum": "2026-12-03T15:36:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/129251/6403402",
+   "kurzfassung": "In der Pausenhalle der Fritz-Steinhoff-Gesamtschule in Hagen-Helfe wurde absichtlich Reizgas versprüht; 56 Personen waren betroffen, 32 leicht verletzte Schüler kamen in Krankenhäuser. Die Polizei ermittelt wegen gefährlicher Körperverletzung.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-oberhausen-kellerbrand-muelheimer-strasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-OB: Kellerbrand in Wohn- und Geschäftshaus - aufwendiger Einsatz für die Feuerwehr Oberhausen",
+   "datum": "2026-12-03T15:04:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6403374",
+   "kurzfassung": "Bei einem Kellerbrand an der Mülheimer Straße/Ecke Schillerstraße in Oberhausen musste der Innenangriff wegen Hitze und herabhängender Stromleitungen abgebrochen werden; gelöscht wurde mit Schaum über die Lichtschächte. Die Berufsfeuerwehr Mülheim an der Ruhr unterstützte mit zusätzlichem Schaummittel, verletzt wurde niemand.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-fwm-leverkusen-bootsmotoren-diebstahl-2026-12",
+   "quelle": "web",
+   "titel": "Diebe stehlen zwei Motoren von Feuerwehrboot",
+   "datum": "2026-12-03T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/diebe-stehlen-zwei-motoren-von-feuerwehrboot-146179",
+   "kurzfassung": "Unbekannte haben zwischen dem 28.11. und 01.12. zwei Außenbordmotoren von einem Boot der Feuerwehr Leverkusen am Schiffsanleger Wiesdorf gestohlen. Die Wasserschutzpolizei ermittelt und sucht Zeugen.",
+   "region": "regional",
+   "kategorie": "Technik"
+  },
+  {
+   "id": "web-dfv-feuerwehr-community-2026-12",
+   "quelle": "web",
+   "titel": "Feuerwehr-Community",
+   "datum": "2026-12-03T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/feuerwehr-community/",
+   "kurzfassung": "Der DFV hat über sein Versandhaus eine Online-Community für Feuerwehrangehörige gestartet, mit Profilen, Gruppen, Matrix-Chat, Flohmarkt, Jobbörse und Feuerwehr-E-Mail-Adresse.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
   {
    "id": "web-oberhausen-kellerbrand-mehrfamilienhaus-2026-12",
    "quelle": "web",
@@ -64,6 +104,16 @@
    "kategorie": "Statistik"
   },
   {
+   "id": "web-fwm-berlin-spezialeinheiten-2026-12",
+   "quelle": "web",
+   "titel": "Spezialeinheiten der Berliner Feuerwehr",
+   "datum": "2026-12-01T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/spezialeinheiten-der-berliner-feuerwehr-146142",
+   "kurzfassung": "Das Feuerwehr-Magazin stellt die Höhenrettung der Feuerwache Marzahn und den Technischen Dienst der Berliner Feuerwehr vor, inklusive Ausbildungsumfang und Personalsituation.",
+   "region": "national",
+   "kategorie": "Technik"
+  },
+  {
    "id": "web-fwm-bmas-bundesteilhabepreis-katastrophenschutz-2026-12",
    "quelle": "web",
    "titel": "Feuerwehren können sich bewerben: BMAS sucht Projekte für inklusiven Katastrophenschutz",
@@ -112,6 +162,16 @@
    "kurzfassung": "In Bad Salzuflen-Wüsten brannte am Sonntagabend das Schiff einer evangelischen Kirche vollständig aus; rund 160 Einsatzkräfte waren bei der Alarmstufe „Feuer 4“ im Einsatz. Verletzte wurden nicht gemeldet, die Ursache ist noch unklar.",
    "region": "regional",
    "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-ctif-wettbewerbskommission-burgas-2026-11",
+   "quelle": "web",
+   "titel": "CTIF Competitions Commission meets in Burgas to discuss the future of international firefighting competitions",
+   "datum": "2026-11-30T12:00:00+01:00",
+   "link": "https://ctif.org/news/ctif-competitions-commission-meets-burgas-discuss-future-international-firefighting",
+   "kurzfassung": "Die CTIF-Wettbewerbskommission (22 Vertreter aus 12 Ländern) sprach sich mehrheitlich für einen gemeinsamen internationalen Wettbewerb alle vier Jahre aus, der nächste ist 2030 in Kroatien geplant. Die Fire-Sport-EM findet im August 2027 in Banská Bystrica statt.",
+   "region": "international",
+   "kategorie": "Verband"
   },
   {
    "id": "web-fwm-bayern-kampagne-frauen-2026-11",
@@ -252,66 +312,6 @@
    "kurzfassung": "Das CTIF-Zentrum für Brandstatistik tagte in Schwedt (Oder) zu Verfügbarkeit Freiwilliger, Bränden in Hotels und Clubs sowie Krebsprävention bei Feuerwehrleuten. Eine Umfrage unter Mitgliedsstaaten zur Krebsprävention soll in den nächsten Weltfeuerwehrstatistik-Bericht einfließen.",
    "region": "international",
    "kategorie": "Verband"
-  },
-  {
-   "id": "web-fwm-essen-lueftungsanlage-rauch-2026-11",
-   "quelle": "web",
-   "titel": "Lüftungsanlage verteilt Brandrauch – vier Menschen gerettet",
-   "datum": "2026-11-26T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/lueftungsanlage-verteilt-brandrauch-vier-menschen-gerettet-146084",
-   "kurzfassung": "In Essen-Südostviertel verteilte eine Lüftungsanlage Rauch eines Brandes in einer Hofdurchfahrt im Mehrfamilienhaus; vier Bewohner wurden über Drehleiter und Atemschutztrupp gerettet, niemand musste ins Krankenhaus.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ctif-forest-fires-tonsberg-2026-11",
-   "quelle": "web",
-   "titel": "CTIF Forest Fires Commission Meeting in Tønsberg, Norway: Sharing Experiences and Drawing Lessons",
-   "datum": "2026-11-25T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/ctif-forest-fires-commission-meeting-tonsberg-norway-sharing-experiences-and-drawing-lessons",
-   "kurzfassung": "Die CTIF-Waldbrandkommission tagte vom 17. bis 20. November 2026 in Tønsberg (Norwegen) mit Fachleuten aus 13 Ländern. Ziel war, aus der Waldbrandsaison 2026 gemeinsame Lehren für Vorbereitung, Einsatzentscheidungen und internationale Zusammenarbeit zu ziehen.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-fwm-traunstein-jugendwarte-2026-11",
-   "quelle": "web",
-   "titel": "Zu wenige Lehrgangsplätze: Kreisverband schult Jugendwarte selbst",
-   "datum": "2026-11-25T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/zu-wenige-lehrgangsplaetze-kreisverband-schult-jugendwarte-selbst-146040",
-   "kurzfassung": "Weil Lehrgangsplätze an den Feuerwehrschulen knapp sind, hat der Kreisfeuerwehrverband Traunstein ein eigenes Seminar für 40 Jugendwarte angeboten. Für das kommende Jahr sind ein Tagesformat und ein neues Seminar zur pädagogischen Arbeit geplant.",
-   "region": "national",
-   "kategorie": "Ausbildung"
-  },
-  {
-   "id": "web-fwm-stiftung-auszeit-einsatzverletzte-2026-11",
-   "quelle": "web",
-   "titel": "Stiftung schenkt einsatzverunfallten Feuerwehrleuten eine Auszeit",
-   "datum": "2026-11-25T06:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/stiftung-schenkt-einsatzverunfallten-feuerwehrleuten-eine-auszeit-146054",
-   "kurzfassung": "Die Oberst Schöttler Versehrten-Stiftung und das Baden-Württembergische Feuerwehrheim „St. Florian“ ermöglichen einsatz- oder übungsdienstverletzten Feuerwehrleuten bezahlte Erholungsaufenthalte. Die Gutscheine umfassen sechs Übernachtungen mit Halbpension im Hochschwarzwald oder Erzgebirge.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-bonn-uni-labor-verpuffung-2026-11",
-   "quelle": "web",
-   "titel": "FW-BN: Brand nach Verpuffung in Labor der Universität Bonn - drei Leichtverletzte",
-   "datum": "2026-11-24T14:57:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115888/6397205",
-   "kurzfassung": "Nach einer Verpuffung in einem Abzug eines Labors des Pharmazeutischen Instituts auf dem Campus Endenich löschten Mitarbeitende den Brand mit Feuerlöschern noch vor Eintreffen der Feuerwehr. Drei Beschäftigte wurden leicht verletzt und vorsorglich ins Krankenhaus gebracht.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-kehl-co-fuenf-tote-2026-11",
-   "quelle": "web",
-   "titel": "Fünf Tote in Wohnung: CO-Warnmelder lösen bereits bei Türöffnung aus",
-   "datum": "2026-11-24T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034",
-   "kurzfassung": "Bei einer Türöffnung in einem Mehrfamilienhaus in Kehl-Sundheim fand die Feuerwehr fünf Tote; die CO-Warnmelder der Einsatzkräfte schlugen bereits beim Öffnen der Tür an, die Ermittler gehen von einem Kohlenmonoxid-Austritt aus. Präventionshinweis: CO-Melder in Räumen mit Gasthermen, Öfen oder Kaminen installieren.",
-   "region": "national",
-   "kategorie": "Prävention"
   },
   {
    "id": "presseportal-6395565",
