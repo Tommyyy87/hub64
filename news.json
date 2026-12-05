@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-04T06:49:33+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 04.12.2026, 06:49",
+ "abgerufen": "2026-12-05T06:49:31+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 05.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-essen-balkonbrand-freisenbruch-2026-12",
+   "quelle": "web",
+   "titel": "FW-E: Feuer auf einem Balkon greift auf Wohnung über - Wohnung nicht mehr nutzbar",
+   "datum": "2026-12-04T22:21:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404240",
+   "kurzfassung": "In Essen-Freisenbruch (Schellingweg) griff ein Feuer von einem Erdgeschoss-Balkon auf die dahinterliegende Wohnung über; die siebenköpfige Familie brachte sich selbst in Sicherheit und warnte die Nachbarn, verletzt wurde niemand. Die Wohnung ist vorerst unbewohnbar, die Ursache ermittelt die Polizei.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-neuss-hoehenretter-nikolaus-kinderklinik-2026-12",
+   "quelle": "web",
+   "titel": "FW-NE: Frühe Bescherung | Höhenretter und Nikolaus besuchen die Kinderklinik am Lukaskrankenhaus",
+   "datum": "2026-12-04T18:45:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/122045/6404224",
+   "kurzfassung": "Die Höhenretter der Feuerwehr Neuss seilten sich mit dem Nikolaus an der Fassade der Kinderklinik am Lukaskrankenhaus ab und brachten den Kindern Geschenke. Die Aktion fand bereits zum vierten Mal in Folge statt.",
+   "region": "regional",
+   "kategorie": "Öffentlichkeitsarbeit"
+  },
+  {
+   "id": "web-dfv-tag-des-ehrenamtes-2026-12",
+   "quelle": "web",
+   "titel": "Ehrenamt in der Feuerwehr stärkt den Zusammenhalt vor Ort",
+   "datum": "2026-12-04T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/ehrenamt-in-der-feuerwehr-staerkt-den-zusammenhalt-vor-ort/",
+   "kurzfassung": "Zum Internationalen Tag des Ehrenamtes am 5. Dezember danken DFV und Deutsche Jugendfeuerwehr den rund 1,4 Millionen Feuerwehrangehörigen für ihr Engagement. DFV-Präsident Karl-Heinz Banse betont, Sicherheit im Land sei ohne Freiwillige kaum vorstellbar.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
+   "id": "web-ctif-zivilschutz-bewaffnete-konflikte-2026-12",
+   "quelle": "web",
+   "titel": "CTIF strengthens knowledge exchange on protecting firefighters and civilians in armed conflicts",
+   "datum": "2026-12-04T12:00:00+01:00",
+   "link": "https://ctif.org/news/ctif-strengthens-knowledge-exchange-protecting-firefighters-and-civilians-armed-conflicts",
+   "kurzfassung": "Die CTIF-Kommission Zivilschutz tagte online mit 18 Teilnehmenden aus zehn Ländern zum Schutz von Einsatzkräften und Zivilbevölkerung in bewaffneten Konflikten.",
+   "region": "international",
+   "kategorie": "Bevölkerungsschutz"
+  },
   {
    "id": "web-hagen-reizgas-gesamtschule-helfe-2026-12",
    "quelle": "web",
@@ -264,26 +304,6 @@
    "kategorie": "Einsatz"
   },
   {
-   "id": "web-fwm-hofkirchen-balkonbrand-2026-11",
-   "quelle": "web",
-   "titel": "Balkonbrand macht ganze Wohnanlage unbewohnbar",
-   "datum": "2026-11-27T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/balkonbrand-macht-ganze-wohnanlage-unbewohnbar-146102",
-   "kurzfassung": "In Hofkirchen im Traunkreis (Oberösterreich) breitete sich ein Balkonbrand bis in den Dachstuhl aus; rund 60 Menschen mussten gerettet werden, alle 29 Wohnungen gelten vorerst als unbewohnbar.",
-   "region": "international",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-materialsammlung-oeffentlichkeitsarbeit-2026-11",
-   "quelle": "web",
-   "titel": "Materialsammlung für Öffentlichkeitsarbeit",
-   "datum": "2026-11-27T11:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/materialsammlung-fuer-oeffentlichkeitsarbeit/",
-   "kurzfassung": "Der Deutsche Feuerwehrverband hat eine Materialsammlung für die Öffentlichkeitsarbeit der Feuerwehren veröffentlicht.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
    "id": "presseportal-6398823",
    "quelle": "presseportal",
    "titel": "FW-MH: Küchenbrand in Mülheim-Styrum",
@@ -292,26 +312,6 @@
    "kurzfassung": "Nachbarn bemerkten Rauch und Flammen aus einer Erdgeschosswohnung an der Moritzstraße; zwei Trupps unter Atemschutz löschten den Küchenbrand und kontrollierten das Haus. Der Rettungsdienst sichtete 13 Personen, drei kamen zur Kontrolle auf Rauchgasinhalation ins Krankenhaus. Präventionshinweis: Kochstelle nie unbeaufsichtigt lassen und Rauchmelder auch in Küchennähe/Fluren prüfen.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-werne-aufklaerungskoffer-senioren-2026-11",
-   "quelle": "web",
-   "titel": "Brandschutz: Aufklärungskoffer für Senioren-Haushalte",
-   "datum": "2026-11-26T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/brandschutz-aufklaerungskoffer-fuer-senioren-haushalte-146066",
-   "kurzfassung": "Die Freiwillige Feuerwehr Werne (Kreis Unna) hat einen vom Verband der Feuerwehren in NRW und der Provinzial ermöglichten Brandschutzaufklärungskoffer für Menschen ab 60 erhalten. Er enthält u. a. Rauch-, Hitze- und CO-Melder, Notrufarmband, Notfalldose und Feuerlöschspray und kann für Veranstaltungen ausgeliehen werden.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-ctif-fire-statistics-center-autumn-2026",
-   "quelle": "web",
-   "titel": "Meeting of the Fire Statistics Center - Autumn 2026",
-   "datum": "2026-11-26T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/meeting-fire-statistics-center-autumn-2026",
-   "kurzfassung": "Das CTIF-Zentrum für Brandstatistik tagte in Schwedt (Oder) zu Verfügbarkeit Freiwilliger, Bränden in Hotels und Clubs sowie Krebsprävention bei Feuerwehrleuten. Eine Umfrage unter Mitgliedsstaaten zur Krebsprävention soll in den nächsten Weltfeuerwehrstatistik-Bericht einfließen.",
-   "region": "international",
-   "kategorie": "Verband"
   },
   {
    "id": "presseportal-6395565",
