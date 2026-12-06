@@ -1,8 +1,28 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-05T06:49:31+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 05.12.2026, 06:49",
+ "abgerufen": "2026-12-06T06:50:13+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 06.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-bochum-lagerhalle-hanielstrasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Brand in Lagerhalle an der Hanielstraße - Feuerwehr verhindert Brandausbreitung",
+   "datum": "2026-12-05T23:31:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6404416",
+   "kurzfassung": "In einer Lagerhalle an der Bochumer Hanielstraße brannte am Samstagabend der Bürobereich einer Spedition; verletzt wurde niemand. Rund 60 Einsatzkräfte verhinderten die Ausbreitung auf die gesamte Halle und hatten das Feuer nach etwa einer Stunde unter Kontrolle.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-essen-garagenhof-altenessen-2026-12",
+   "quelle": "web",
+   "titel": "FW-E: Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
+   "datum": "2026-12-05T21:05:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404405",
+   "kurzfassung": "Auf einem Garagenhof an der Bäuminghausstraße in Essen-Altenessen-Süd brannten ein Pkw und mehrere Garagen; die Feuerwehr verhinderte ein Übergreifen auf weitere Garagen und eine Kleingartenanlage. Ein Mann erlitt eine leichte Rauchgasintoxikation, wegen möglicherweise asbesthaltiger Materialien laufen Messungen.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-essen-balkonbrand-freisenbruch-2026-12",
    "quelle": "web",
@@ -42,6 +62,16 @@
    "kurzfassung": "Die CTIF-Kommission Zivilschutz tagte online mit 18 Teilnehmenden aus zehn Ländern zum Schutz von Einsatzkräften und Zivilbevölkerung in bewaffneten Konflikten.",
    "region": "international",
    "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-fwm-bw-fahrzeugfoerderung-leitstellenverbuende-2026-12",
+   "quelle": "web",
+   "titel": "Land erhöht Fahrzeugförderung und unterstützt Leitstellenverbünde",
+   "datum": "2026-12-04T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/land-erhoeht-fahrzeugfoerderung-und-unterstuetzt-leitstellenverbuende-146203",
+   "kurzfassung": "Baden-Württemberg passt zum 1. Januar 2027 die Feuerwehrförderung an: Leitstellenverbünde und gemeinsame Fahrzeugbeschaffungen werden unterstützt, Festbeträge für Fahrzeuge steigen. Zudem werden Grundsanierungen und Umbauten von Feuerwehrhäusern gefördert.",
+   "region": "national",
+   "kategorie": "Förderung"
   },
   {
    "id": "web-hagen-reizgas-gesamtschule-helfe-2026-12",
@@ -272,36 +302,6 @@
    "kurzfassung": "Der Deutsche Feuerwehrverband hat sieben Tipps veröffentlicht, wie die Adventszeit ohne Brände bleibt, da Unachtsamkeit mit Kerzen eine häufige Brandursache ist. Die Empfehlungen reichen von stabilen, unbrennbaren Haltern und rechtzeitigem Löschen bis zu elektrischen Kerzen in Haushalten mit Kindern oder Haustieren.",
    "region": "national",
    "kategorie": "Prävention"
-  },
-  {
-   "id": "web-eu-integrated-resolve-2026-11",
-   "quelle": "web",
-   "titel": "EU Integrated Resolve 2026: EU successfully concludes wide crisis response exercise",
-   "datum": "2026-11-27T12:00:00+01:00",
-   "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise-2026-11-27_en",
-   "kurzfassung": "Die EU hat ihre Krisenreaktionsübung „Integrated Resolve 2026“ (19. Oktober bis 20. November) abgeschlossen, in der Rat, Kommission und Auswärtiger Dienst die Reaktion auf hybride, länderübergreifende Krisen erprobten. Beteiligt waren auch Mitgliedstaaten und internationale Partner, darunter die NATO auf Stabsebene.",
-   "region": "international",
-   "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-fwm-barbara-7-rheinmetall-tlf-2026-11",
-   "quelle": "web",
-   "titel": "„Barbara 7“ rückt in die Heide aus",
-   "datum": "2026-11-27T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/barbara-7-rueckt-in-die-heide-aus-146110",
-   "kurzfassung": "Die Werkfeuerwehr von Rheinmetall in Unterlüß hat ein geschütztes TLF 13000 („Barbara 7“) auf MAN-HX-8×8-Fahrgestell für Vegetationsbrände auf munitionsbelasteten Flächen in Dienst gestellt. Das rund eine Million Euro teure, 37 Tonnen schwere Fahrzeug wurde in eigenen Werkstätten gebaut.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-fwm-karlsruhe-chili-mandeln-2026-11",
-   "quelle": "web",
-   "titel": "Feuerwehr-Großeinsatz wegen Chili-Mandeln",
-   "datum": "2026-11-27T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-grosseinsatz-wegen-chili-mandeln-146087",
-   "kurzfassung": "Auf dem Karlsruher Christkindlesmarkt klagten mehrere Besucher über gereizte Atemwege; Ursache war die Abluft eines Standes mit gebrannten Chili-Mandeln, verletzt wurde niemand.",
-   "region": "national",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6398823",
