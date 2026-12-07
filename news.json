@@ -1,8 +1,28 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-06T06:50:13+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 06.12.2026, 06:50",
+ "abgerufen": "2026-12-07T06:50:38+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 07.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-essen-adventskranz-rauchwarnmelder-2026-12",
+   "quelle": "web",
+   "titel": "FW-E: Brennender Adventskranz - Rauchwarnmelder und aufmerksame Nachbarn verhindern Schlimmeres",
+   "datum": "2026-12-06T21:06:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404694",
+   "kurzfassung": "In einer Erdgeschosswohnung an der Bruchstraße in Essen-Stoppenberg brannte ein Adventskranz; Nachbarn hörten die Rauchwarnmelder und alarmierten die Feuerwehr, die den Brand löschte und die Wohnung belüftete. Gutes Präventionsbeispiel: Kerzen nie unbeaufsichtigt lassen, Rauchmelder retten Leben.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-solingen-kellerbrand-hauptstrasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-SG: Kellerbrand in Mehrfamilienhaus auf der Hauptstraße - sieben Personen und eine Katze über Drehleitern gerettet",
+   "datum": "2026-12-06T16:46:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115884/6404668",
+   "kurzfassung": "Bei einem Kellerbrand in einem Wohn- und Geschäftshaus an der Solinger Hauptstraße verrauchte das Treppenhaus; sechs Personen und eine Katze wurden über Drehleitern gerettet, eine weitere Person durch das Treppenhaus geführt, ein Hund verstarb. Die Polizei ermittelt zur Ursache.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-bochum-lagerhalle-hanielstrasse-2026-12",
    "quelle": "web",
@@ -282,26 +302,6 @@
    "kurzfassung": "An der Kreuzung Gollheide/Wattenscheider Straße in Bochum stießen gegen 22:15 Uhr eine Straßenbahn und ein Pkw zusammen; die Bahn entgleiste. Sieben Personen wurden leicht verletzt, fünf kamen ins Krankenhaus.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dortmund-dachstuhlbrand-fachwerkhaus-2026-11",
-   "quelle": "web",
-   "titel": "FW-DO: Ausgedehnter Dachstuhlbrand in Fachwerkhaus am Asselner Hellweg",
-   "datum": "2026-11-27T18:52:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115869/6399575",
-   "kurzfassung": "Gegen 13:05 Uhr wurde die Feuerwehr Dortmund zu einem ausgedehnten Dachstuhlbrand in einem Fachwerkhaus am Asselner Hellweg alarmiert; laut Feuerwehr befanden sich keine Personen mehr im Gebäude. Zu Spitzenzeiten waren rund 80 Einsatzkräfte von Feuerwehr und Rettungsdienst im Einsatz.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-sieben-tipps-adventszeit-2026-11",
-   "quelle": "web",
-   "titel": "Feuerwehrverband gibt sieben Tipps für sichere Adventszeit",
-   "datum": "2026-11-27T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/feuerwehrverband-gibt-sieben-tipps-fuer-sichere-adventszeit/",
-   "kurzfassung": "Der Deutsche Feuerwehrverband hat sieben Tipps veröffentlicht, wie die Adventszeit ohne Brände bleibt, da Unachtsamkeit mit Kerzen eine häufige Brandursache ist. Die Empfehlungen reichen von stabilen, unbrennbaren Haltern und rechtzeitigem Löschen bis zu elektrischen Kerzen in Haushalten mit Kindern oder Haustieren.",
-   "region": "national",
-   "kategorie": "Prävention"
   },
   {
    "id": "presseportal-6398823",
