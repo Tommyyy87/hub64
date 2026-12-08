@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-07T06:50:38+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 07.12.2026, 06:50",
+ "abgerufen": "2026-12-08T06:49:26+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 08.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-fwm-rn-einsaetze-dosiswarngeraet-2026-12",
+   "quelle": "web",
+   "titel": "RN-Einsätze: So erkennen und schützen sich Feuerwehrleute richtig",
+   "datum": "2026-12-08T06:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/wenn-das-dosiswarngeraet-piept-146232",
+   "kurzfassung": "Zwei Fachleute des Bundesamts für Strahlenschutz erklären, wie Einsatzkräfte radiologische und nukleare Lagen an Kennzeichnungen und Dosiswarngeräten erkennen und sich durch Abstand, kurze Aufenthaltszeit, Abschirmung und Atemschutz schützen.",
+   "region": "national",
+   "kategorie": "Technik"
+  },
+  {
+   "id": "web-bonn-carportbrand-dransdorf-2026-12",
+   "quelle": "web",
+   "titel": "FW-BN: Carportbrand in Dransdorf greift auf Wohnhausfassade über - eine Person leicht verletzt",
+   "datum": "2026-12-08T03:37:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115888/6405640",
+   "kurzfassung": "In Bonn-Dransdorf griff in der Nacht ein Carportbrand zwischen zwei Wohnhäusern auf die Fassade über; rund 50 Einsatzkräfte verhinderten eine Ausbreitung ins Gebäudeinnere. Ein Bewohner wurde leicht verletzt, als er seinen Hund in Sicherheit brachte.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-dfv-engagementtag-2026-12",
+   "quelle": "web",
+   "titel": "Staatsminister Ronald Rauhe eröffnet den 11. Deutschen EngagementTag",
+   "datum": "2026-12-07T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/staatsminister-ronald-rauhe-eroeffnet-den-11-deutschen-engagementtag/",
+   "kurzfassung": "Staatsminister Ronald Rauhe hat am 7. Dezember gemeinsam mit dem BBE den 11. Deutschen EngagementTag unter dem Motto „Engagiert. Bewegt. Vor Ort“ eröffnet; rund 480 Gäste nahmen teil.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
+   "id": "web-fwm-hamburg-tmf-rentierschlitten-2026-12",
+   "quelle": "web",
+   "titel": "Feuerwehr Hamburg macht aus TMF 70 einen Rentierschlitten",
+   "datum": "2026-12-07T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-hamburg-macht-aus-tmf-70-einen-rentierschlitten-146243",
+   "kurzfassung": "Die Feuerwehr Hamburg hat ihr Teleskopmastfahrzeug TMF 70 zum Rentierschlitten umgebaut, damit der Nikolaus aus dem Rettungskorb junge Patientinnen und Patienten der Kinderkrebsstation am UKE besuchen konnte – Teil einer bundesweiten Nikolaus-Aktion.",
+   "region": "national",
+   "kategorie": "Öffentlichkeitsarbeit"
+  },
   {
    "id": "web-essen-adventskranz-rauchwarnmelder-2026-12",
    "quelle": "web",
@@ -262,46 +302,6 @@
    "kurzfassung": "Die CTIF-Wettbewerbskommission (22 Vertreter aus 12 Ländern) sprach sich mehrheitlich für einen gemeinsamen internationalen Wettbewerb alle vier Jahre aus, der nächste ist 2030 in Kroatien geplant. Die Fire-Sport-EM findet im August 2027 in Banská Bystrica statt.",
    "region": "international",
    "kategorie": "Verband"
-  },
-  {
-   "id": "web-fwm-bayern-kampagne-frauen-2026-11",
-   "quelle": "web",
-   "titel": "Bayerns Kampagne rückt im kommenden Jahr die Frauen in den Fokus",
-   "datum": "2026-11-30T06:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/bayerns-kampagne-rueckt-im-kommenden-jahr-die-frauen-in-den-fokus-146093",
-   "kurzfassung": "Der Landesfeuerwehrverband Bayern will seine Öffentlichkeitsarbeit im kommenden Jahr auf Frauen in der Feuerwehr ausrichten, wie bei einem Netzwerktreffen der oberbayerischen Frauenbeauftragten angekündigt wurde.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-bochum-werne-wohnungsbrand-2026-11",
-   "quelle": "web",
-   "titel": "FW-BO: Wohnungsbrand in Bochum-Werne: Eine Person durch die Feuerwehr gerettet",
-   "datum": "2026-11-29T23:37:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6400063",
-   "kurzfassung": "Bei einem Wohnungsbrand in einem Mehrparteienhaus an der Straße Auf den Holln rettete die Feuerwehr Bochum eine Person, die in eine Spezialklinik gebracht wurde; die übrigen Bewohner wurden wegen des verrauchten Treppenraums in ihren Wohnungen betreut.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-wuppertal-angebranntes-essen-2026-11",
-   "quelle": "web",
-   "titel": "FW-W: Rauchentwicklung aus Wohnung",
-   "datum": "2026-11-29T16:36:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6400030",
-   "kurzfassung": "In Wuppertal-Hofaue drang Rauch aus einer Wohnung im 3. OG – Ursache war angebranntes Essen auf dem Herd; die Bewohnerin wurde vorsorglich ins Krankenhaus gebracht. Präventionshinweis: Kochstelle nie unbeaufsichtigt lassen.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-bochum-strassenbahn-pkw-2026-11",
-   "quelle": "web",
-   "titel": "FW-BO: Verkehrsunfall zwischen PKW und Straßenbahn",
-   "datum": "2026-11-27T23:37:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6399591",
-   "kurzfassung": "An der Kreuzung Gollheide/Wattenscheider Straße in Bochum stießen gegen 22:15 Uhr eine Straßenbahn und ein Pkw zusammen; die Bahn entgleiste. Sieben Personen wurden leicht verletzt, fünf kamen ins Krankenhaus.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6398823",
