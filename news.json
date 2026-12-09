@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-08T06:49:26+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 08.12.2026, 06:49",
+ "abgerufen": "2026-12-09T06:49:12+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 09.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-ratingen-hochhausbrand-berliner-platz-2026-12",
+   "quelle": "web",
+   "titel": "FW Ratingen: Schlussmeldung: Brand in Hochhaus am Berliner Platz gelöscht - Gebäude vorerst nicht nutzbar",
+   "datum": "2026-12-09T01:15:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396",
+   "kurzfassung": "Bei einem Brand in einem Hochhaus am Berliner Platz in Ratingen-West wurde das Gebäude evakuiert; fünf Personen kamen ins Krankenhaus, 102 Personen wurden betreut, über 160 Einsatzkräfte waren im Einsatz. Die Stadt sprach eine Nutzungsuntersagung aus, die Bewohner werden vorerst in Hotels untergebracht.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-dfv-helfende-hand-2026-12",
+   "quelle": "web",
+   "titel": "Zwei erste Plätze und der Publikumspreis für Feuerwehrprojekte",
+   "datum": "2026-12-08T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/zwei-erste-plaetze-und-der-publikumspreis-fuer-feuerwehrprojekte/",
+   "kurzfassung": "Beim 18. Förderpreis „Helfende Hand“ des Bundesinnenministeriums gewannen die Berliner Feuerwehr mit „Kiezgespräche“ und das Bilderbuch „Blaulichtfamilie – wir und die Freiwillige Feuerwehr“ (auch Publikumspreis) jeweils einen ersten Platz. Die Ortsfeuerwehr Halchter wurde mit einem Krisenhandbuch für alle Haushalte Zweite.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
+   "id": "web-ctif-eu-firestat-2-2026-12",
+   "quelle": "web",
+   "titel": "Harmonized fire statistics as a tool for enhancing pan-European fire safety efforts – a situation report",
+   "datum": "2026-12-08T12:00:00+01:00",
+   "link": "https://ctif.org/news/harmonized-fire-statistics-tool-enhancing-pan-european-fire-safety-efforts-situation-report",
+   "kurzfassung": "Der CTIF berichtet über das EU-Projekt „EU FIRESTAT 2“, das die Erfassung und den Austausch von Gebäudebranddaten in den EU-Staaten vereinheitlichen soll. Sieben Länder machen bisher mit, eine Produktivplattform ist für Januar 2027 geplant.",
+   "region": "international",
+   "kategorie": "Statistik"
+  },
+  {
+   "id": "presseportal-6405859",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Feuerwehr löscht brennende Altpapierladung in Dümpten",
+   "datum": "2026-12-08T10:09:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6405859",
+   "kurzfassung": "Am 8. Dezember brannte an der Magdalenenstraße in Dümpten die bereits abgekippte Altpapierladung eines Lkw; ein Trupp unter Atemschutz löschte schnell, verletzt wurde niemand. Für die rund zweistündigen Nachlöscharbeiten zog ein Bagger eines Bauunternehmens das glühende Papier auseinander.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-fwm-rn-einsaetze-dosiswarngeraet-2026-12",
    "quelle": "web",
@@ -272,36 +312,6 @@
    "kurzfassung": "In Essen-Altenessen-Süd brannte eine leerstehende Lagerhalle auf einem ehemaligen Molkereigelände; da der Brandbereich von innen nicht erreichbar war, löschte die Feuerwehr über zwei Drehleitern. Rund 60 Einsatzkräfte waren etwa drei Stunden im Einsatz, verletzt wurde niemand.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dinslaken-wohnhaus-brand-2026-11",
-   "quelle": "web",
-   "titel": "FW Dinslaken: Feuer in mehrgeschossiges Wohnhaus.",
-   "datum": "2026-11-30T18:40:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116534/6400965",
-   "kurzfassung": "In einem achtgeschossigen Wohnhaus an der Talstraße in Dinslaken drang Brandrauch aus einer Erdgeschosswohnung; der Schaden blieb auf diese Wohnung begrenzt. Zwei Personen wurden vorsorglich ins Krankenhaus gebracht.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-bad-salzuflen-kirchenbrand-2026-11",
-   "quelle": "web",
-   "titel": "Kirchenschiff brennt vollständig aus",
-   "datum": "2026-11-30T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/kirchenschiff-brennt-vollstaendig-aus-146126",
-   "kurzfassung": "In Bad Salzuflen-Wüsten brannte am Sonntagabend das Schiff einer evangelischen Kirche vollständig aus; rund 160 Einsatzkräfte waren bei der Alarmstufe „Feuer 4“ im Einsatz. Verletzte wurden nicht gemeldet, die Ursache ist noch unklar.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ctif-wettbewerbskommission-burgas-2026-11",
-   "quelle": "web",
-   "titel": "CTIF Competitions Commission meets in Burgas to discuss the future of international firefighting competitions",
-   "datum": "2026-11-30T12:00:00+01:00",
-   "link": "https://ctif.org/news/ctif-competitions-commission-meets-burgas-discuss-future-international-firefighting",
-   "kurzfassung": "Die CTIF-Wettbewerbskommission (22 Vertreter aus 12 Ländern) sprach sich mehrheitlich für einen gemeinsamen internationalen Wettbewerb alle vier Jahre aus, der nächste ist 2030 in Kroatien geplant. Die Fire-Sport-EM findet im August 2027 in Banská Bystrica statt.",
-   "region": "international",
-   "kategorie": "Verband"
   },
   {
    "id": "presseportal-6398823",
