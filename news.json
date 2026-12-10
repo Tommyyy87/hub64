@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-09T06:49:12+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 09.12.2026, 06:49",
+ "abgerufen": "2026-12-10T06:49:25+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 10.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-fwm-muenchen-neuer-branddirektor-2026-12",
+   "quelle": "web",
+   "titel": "Dr. Florentin von Kaufmann übernimmt Branddirektion München",
+   "datum": "2026-12-10T06:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/dr-florentin-von-kaufmann-uebernimmt-branddirektion-muenchen-146290",
+   "kurzfassung": "Dr. Florentin von Kaufmann, seit 2020 Leiter der Abteilung Einsatzlenkung, übernimmt zum 1. Mai 2027 die Leitung der Feuerwehr München von Wolfgang Schäuble, der nach 22 Jahren in den Ruhestand geht.",
+   "region": "national",
+   "kategorie": "Personalie"
+  },
+  {
+   "id": "web-bonn-brand-ubahnhof-ramersdorf-2026-12",
+   "quelle": "web",
+   "titel": "FW-BN: Brand am Bahnhofsgebäude führt zu Einschränkungen im Bus- und Bahnverkehr",
+   "datum": "2026-12-09T18:06:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115888/6407134",
+   "kurzfassung": "Am oberirdischen Gebäude des U-Bahnhofs Bonn-Ramersdorf brannte es im Übergang zwischen Fassade und Dach; verletzt wurde niemand. Während der Löscharbeiten waren Gebäude und Teile des Vorplatzes mit Bussteigen gesperrt, der Bus- und Bahnverkehr war eingeschränkt.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-bochum-baum-oberleitung-sbahn-evakuierung-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Baum stürzt auf Oberleitung: Feuerwehr unterstützt bei Evakuierung einer S-Bahn",
+   "datum": "2026-12-09T16:11:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6407105",
+   "kurzfassung": "Auf der S-Bahn-Strecke zwischen Bochum-Langendreer und Witten stürzte ein Baum auf die Oberleitung, eine S-Bahn blieb auf freier Strecke liegen. Die Feuerwehr Bochum half der Deutschen Bahn, rund 100 Fahrgäste ohne Verletzte zu evakuieren.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-fwm-rlp-fahrzeuge-krisenkommunikation-2026-12",
+   "quelle": "web",
+   "titel": "Vier Einsatzfahrzeuge für die Krisenkommunikation",
+   "datum": "2026-12-09T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/vier-einsatzfahrzeuge-fuer-die-krisenkommunikation-146271",
+   "kurzfassung": "Rheinland-Pfalz stattet die vier Standorte seiner Landesfacheinheit Presse- und Medienarbeit für rund 125.000 Euro mit umgebauten VW Caddy aus. Ab 1. Januar 2027 heißt die Einheit „Bevölkerungsinformation und Medienarbeit“ (BuMA), zusätzlich ist ein VOST-Team zur digitalen Einsatzunterstützung geplant.",
+   "region": "national",
+   "kategorie": "Krisenkommunikation"
+  },
   {
    "id": "web-ratingen-hochhausbrand-berliner-platz-2026-12",
    "quelle": "web",
@@ -272,46 +312,6 @@
    "kurzfassung": "Das CTIF-Zentrum für Brandstatistik hat das Buch „World Fire Statistics – The case studies 2000-2025“ veröffentlicht. Es behandelt u. a. Brandrisiken nach Ländern, Hochhaus- und Krankenhausbrände sowie eine Fallstudie zur Brandlage in Berlin.",
    "region": "international",
    "kategorie": "Statistik"
-  },
-  {
-   "id": "web-fwm-berlin-spezialeinheiten-2026-12",
-   "quelle": "web",
-   "titel": "Spezialeinheiten der Berliner Feuerwehr",
-   "datum": "2026-12-01T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/spezialeinheiten-der-berliner-feuerwehr-146142",
-   "kurzfassung": "Das Feuerwehr-Magazin stellt die Höhenrettung der Feuerwache Marzahn und den Technischen Dienst der Berliner Feuerwehr vor, inklusive Ausbildungsumfang und Personalsituation.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-fwm-bmas-bundesteilhabepreis-katastrophenschutz-2026-12",
-   "quelle": "web",
-   "titel": "Feuerwehren können sich bewerben: BMAS sucht Projekte für inklusiven Katastrophenschutz",
-   "datum": "2026-12-01T00:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/bmas-sucht-projekte-fuer-inklusiven-katastrophenschutz-146132",
-   "kurzfassung": "Das Bundesarbeitsministerium ruft Feuerwehren und Hilfsorganisationen auf, sich mit Projekten zum inklusiven Katastrophenschutz für den Bundesteilhabepreis 2027 zu bewerben; der Preis ist mit 17.500 Euro dotiert. Bewerbungsschluss ist der 28. Februar 2027.",
-   "region": "national",
-   "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-ctif-geschichte-kommission-polen-2026-12",
-   "quelle": "web",
-   "titel": "CTIF Geschichte-Kommission tagt in Polen",
-   "datum": "2026-12-01T00:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/ctif-geschichte-kommission-tagt-in-polen/",
-   "kurzfassung": "Rund 100 Feuerwehrhistoriker aus zwölf Nationen trafen sich in Myslowice (Polen) zur 33. Tagung der internationalen Arbeitsgemeinschaft für Feuerwehr- und Brandschutzgeschichte im CTIF, Schwerpunkt waren Diversität und Inklusion. Die nächste Tagung ist 2027 in Wien geplant.",
-   "region": "international",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-essen-molkerei-brand-2026-11",
-   "quelle": "web",
-   "titel": "FW-E: Erneuter Brand auf ehemaligem Molkereigelände - Löschangriff über zwei Drehleitern",
-   "datum": "2026-11-30T20:42:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6400978",
-   "kurzfassung": "In Essen-Altenessen-Süd brannte eine leerstehende Lagerhalle auf einem ehemaligen Molkereigelände; da der Brandbereich von innen nicht erreichbar war, löschte die Feuerwehr über zwei Drehleitern. Rund 60 Einsatzkräfte waren etwa drei Stunden im Einsatz, verletzt wurde niemand.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6398823",
