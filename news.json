@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-10T06:49:25+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 10.12.2026, 06:49",
+ "abgerufen": "2026-12-11T06:50:02+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 11.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-wuppertal-brand-altenpflegeheim-2026-12",
+   "quelle": "web",
+   "titel": "FW-W: Brand in einem Altenpflegeheim",
+   "datum": "2026-12-11T01:31:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6408088",
+   "kurzfassung": "In einem Wuppertaler Altenpflegeheim an der Neviandtstraße brach im Flur der 6. Etage ein Feuer aus, das das Pflegepersonal bereits vor Eintreffen der Feuerwehr gelöscht hatte. Vier Personen wurden vorsorglich untersucht, der verrauchte Bereich wurde belüftet.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "presseportal-6408081",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Baum stürzt auf PKW - zwei Leichtverletzte",
+   "datum": "2026-12-10T23:49:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6408081",
+   "kurzfassung": "Am Donnerstagabend traf ein umstürzender Baum auf dem Uhlenhorstweg einen fahrenden Pkw; Fahrer und Beifahrer wurden leicht verletzt und vor Ort versorgt. Während der Absicherung fuhr ein weiteres Auto gegen den Baum, ein zweiter instabiler Baum wurde ebenfalls beseitigt; später folgten zwei weitere Baumeinsätze in Menden-Holthausen.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-dfv-feuerwehrhaeuser-aussenbereich-2026-12",
+   "quelle": "web",
+   "titel": "Bundestag beschließt Erleichterungen für Bau von Feuerwehrhäusern",
+   "datum": "2026-12-10T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/bundestag-beschliesst-erleichterungen-fuer-bau-von-feuerwehrhaeusern/",
+   "kurzfassung": "Mit dem Gesetz zur Stärkung der integrierten Stadtentwicklung dürfen Kommunen Feuerwehrhäuser leichter im Außenbereich bauen, wenn im Siedlungsbereich keine geeignete Fläche vorhanden ist. Der Deutsche Feuerwehrverband begrüßt die Änderung.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
+   "id": "web-fwm-frankfurt-kats-leuchttuerme-2026-12",
+   "quelle": "web",
+   "titel": "Frankfurt macht 42 Standorte zu Notfall-Anlaufstellen",
+   "datum": "2026-12-10T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/news/frankfurt-macht-42-standorte-zu-notfall-anlaufstellen-146309",
+   "kurzfassung": "Die Feuerwehr Frankfurt am Main hat Ausstattung für bis zu 50 Katastrophenschutz-Leuchttürme beschafft und an 42 Standorte übergeben, die bei langem Stromausfall Notrufe annehmen, Erste Hilfe leisten und Notstrom bieten. Gutes Thema für Bevölkerungsschutz-Kommunikation: Wo ist im Ernstfall meine Anlaufstelle?",
+   "region": "national",
+   "kategorie": "Bevölkerungsschutz"
+  },
   {
    "id": "web-fwm-muenchen-neuer-branddirektor-2026-12",
    "quelle": "web",
@@ -282,36 +322,6 @@
    "kurzfassung": "Ein Brand in einer Baugrube in Hamburg-Alsterdorf beschädigte Gas- und Stromleitungen, sodass Feuer- und Rettungswache sowie Polizeipräsidium zeitweise auf Notstrom umstellen mussten. Nach rund vier Stunden war der Einsatz beendet.",
    "region": "national",
    "kategorie": "Kritische Infrastruktur"
-  },
-  {
-   "id": "web-wetter-absauganlage-brand-2026-12",
-   "quelle": "web",
-   "titel": "FW-EN: Wetter - Brand in Absauganlage",
-   "datum": "2026-12-01T16:26:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/69783/6401740",
-   "kurzfassung": "In einem Industriebetrieb an der Oberwengerner Straße in Wetter (Ruhr) brannten Filter einer Absauganlage; ein Mitarbeiter hatte das Feuer früh bemerkt. Die Feuerwehr kontrollierte mit der Wärmebildkamera, baute die Filter aus und beendete den Einsatz nach rund 30 Minuten, Verletzte wurden nicht gemeldet.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-hagen-klinik-matratzenbrand-2026-12",
-   "quelle": "web",
-   "titel": "FW Hagen: Brandeinsatz Zentrum für seelische Gesundheit Hohenlimburg - Elsey, zwei Verletzte Personen",
-   "datum": "2026-12-01T15:56:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/129251/6401726",
-   "kurzfassung": "Im Zentrum für seelische Gesundheit an der Iserlohner Straße in Hagen-Elsey fing gegen 22:50 Uhr in einem Patientenzimmer eine Matratze Feuer; das Pflegepersonal löschte den Brand vor Eintreffen der Feuerwehr mit einem Feuerlöscher. Zwei Personen wurden verletzt, eine kam ins Krankenhaus.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ctif-world-fire-statistics-buch-2026-12",
-   "quelle": "web",
-   "titel": "Center for Fire Statistics new Book Publication",
-   "datum": "2026-12-01T12:00:00+01:00",
-   "link": "https://ctif.org/news/center-fire-statistics-new-book-publication",
-   "kurzfassung": "Das CTIF-Zentrum für Brandstatistik hat das Buch „World Fire Statistics – The case studies 2000-2025“ veröffentlicht. Es behandelt u. a. Brandrisiken nach Ländern, Hochhaus- und Krankenhausbrände sowie eine Fallstudie zur Brandlage in Berlin.",
-   "region": "international",
-   "kategorie": "Statistik"
   },
   {
    "id": "presseportal-6398823",
