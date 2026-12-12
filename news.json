@@ -1,8 +1,28 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-11T06:50:02+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 11.12.2026, 06:50",
+ "abgerufen": "2026-12-12T06:50:19+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 12.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-wetter-kinderfeuerwehr-loeschwichtel-10-jahre-2026-12",
+   "quelle": "web",
+   "titel": "FW-EN: Wetter - 10 Jahre Kinderfeuerwehr Wetter (Ruhr) \"Löschwichtel\"",
+   "datum": "2026-12-11T14:31:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/69783/6408720",
+   "kurzfassung": "Die Kinderfeuerwehr „Löschwichtel“ der Feuerwehr Wetter (Ruhr) feierte am 5. Dezember ihr zehnjähriges Bestehen mit einem Familienfest. Seit der Gründung sind über 40 Kinder in die Jugendfeuerwehr gewechselt, zwei ehemalige Mitglieder leisten inzwischen aktiven Einsatzdienst.",
+   "region": "regional",
+   "kategorie": "Nachwuchs"
+  },
+  {
+   "id": "web-fwm-faehre-finnlady-brandschutz-2026-12",
+   "quelle": "web",
+   "titel": "Löschen, wo keine Feuerwehr hinkommt",
+   "datum": "2026-12-11T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/loeschen-wo-keine-feuerwehr-hinkommt-146326",
+   "kurzfassung": "Das Feuerwehr-Magazin beschreibt den Brandschutz auf der Fähre „Finnlady“ (Travemünde–Helsinki), deren Besatzung einen Brand zunächst ohne Hilfe von außen bekämpfen und bis zu 554 Passagiere schützen muss. An Bord sind über 1.000 Brandmelder installiert.",
+   "region": "national",
+   "kategorie": "Technik"
+  },
   {
    "id": "web-wuppertal-brand-altenpflegeheim-2026-12",
    "quelle": "web",
@@ -302,26 +322,6 @@
    "kurzfassung": "In Oberhausen (Mülheimer Straße) brannte der Keller eines Mehrfamilienhauses, der Rauch zog durch das gesamte Gebäude und ins Nachbarhaus; 23 Personen waren betroffen, vier wurden schwer verletzt, eine Frau über die Drehleiter gerettet. Wegen herabhängender Stromleitungen wurde defensiv mit Schaum gelöscht, das Haus ist vorerst unbewohnbar.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-minden-wohnungsbrand-toter-2026-12",
-   "quelle": "web",
-   "titel": "FW Minden: Eine Person bei Wohnungsbrand in Minden Rodenbeck verstorben",
-   "datum": "2026-12-02T15:56:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/152228/6402521",
-   "kurzfassung": "Bei einem Zimmerbrand im 4. Obergeschoss eines Wohnhauses in Minden-Rodenbeck fanden Atemschutztrupps einen Mann im Brandraum, für den jede Hilfe zu spät kam. Rund 30 Einsatzkräfte waren etwa drei Stunden im Einsatz.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-hamburg-baugrubenbrand-notstrom-2026-12",
-   "quelle": "web",
-   "titel": "Baugrubenbrand: Feuerwache muss auf Notstrom umstellen",
-   "datum": "2026-12-02T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164",
-   "kurzfassung": "Ein Brand in einer Baugrube in Hamburg-Alsterdorf beschädigte Gas- und Stromleitungen, sodass Feuer- und Rettungswache sowie Polizeipräsidium zeitweise auf Notstrom umstellen mussten. Nach rund vier Stunden war der Einsatz beendet.",
-   "region": "national",
-   "kategorie": "Kritische Infrastruktur"
   },
   {
    "id": "presseportal-6398823",
