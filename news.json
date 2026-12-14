@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-13T06:50:13+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 13.12.2026, 06:50",
+ "abgerufen": "2026-12-14T06:50:33+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 14.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-fwm-stark-stromversorgungsinseln-kritis-2026-12",
+   "quelle": "web",
+   "titel": "Können Stromversorgungsinseln KRITIS durch einen Blackout bringen?",
+   "datum": "2026-12-14T06:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/koennen-stromversorgungsinseln-kritis-durch-einen-blackout-bringen-146338",
+   "kurzfassung": "Das vom BBK koordinierte Forschungsprojekt StARK (Laufzeit bis 2029, u. a. mit dem THW) untersucht, ob Teile lokaler Stromnetze bei mehrtägigen regionalen Blackouts als Inseln kritische Infrastruktur versorgen können. Ergebnisse sollen Leitfäden und Schulungsmaterial auch für Einsatzorganisationen sein.",
+   "region": "national",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-bochum-a40-pkw-betriebsgebaeude-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Schwerer Verkehrsunfall auf der A40: Pkw kollidiert mit elektrischem Betriebsgebäude, eine Person eingeklemmt",
+   "datum": "2026-12-13T12:25:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6409237",
+   "kurzfassung": "Auf der A40 bei Bochum-Wattenscheid prallte ein Pkw gegen ein elektrisches Betriebsgebäude und verschob es vom Fundament. Der schwer verletzte Fahrer wurde mit hydraulischem Rettungsgerät befreit; 25 Einsatzkräfte waren vor Ort.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-mg-lkw-lpg-raststaette-cloerbruch-2026-12",
+   "quelle": "web",
+   "titel": "FW-MG: Explosionen und Feuer auf Autobahnraststätte - LKW-Zugmaschine in Vollbrand",
+   "datum": "2026-12-13T08:03:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6409105",
+   "kurzfassung": "Auf der Raststätte Cloerbruch an der A52 brannte in der Nacht eine mit Flüssiggas (LPG) betriebene Lkw-Zugmaschine vollständig aus; ein beschädigter Gastank sorgte für wiederholte Gasflammen. Ein Lkw-Fahrer, der selbst zu löschen versuchte, wurde leicht verletzt.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-wuppertal-atemwegsreizungen-lebensmittelmarkt-2026-12",
    "quelle": "web",
@@ -60,6 +90,16 @@
    "datum": "2026-12-10T23:49:00+01:00",
    "link": "https://www.presseportal.de/blaulicht/pm/115880/6408081",
    "kurzfassung": "Am Donnerstagabend traf ein umstürzender Baum auf dem Uhlenhorstweg einen fahrenden Pkw; Fahrer und Beifahrer wurden leicht verletzt und vor Ort versorgt. Während der Absicherung fuhr ein weiteres Auto gegen den Baum, ein zweiter instabiler Baum wurde ebenfalls beseitigt; später folgten zwei weitere Baumeinsätze in Menden-Holthausen.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-wuppertal-kuechenbrand-balkon-drehleiter-2026-12",
+   "quelle": "web",
+   "titel": "FW-W: Familie vom Balkon gerettet",
+   "datum": "2026-12-10T14:39:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6407806",
+   "kurzfassung": "In Wuppertal-Elberfeld brach beim Kochen ein Küchenbrand aus; die Eltern flüchteten mit ihrem Kleinkind auf den Balkon und wurden per Drehleiter gerettet, verletzt wurde niemand. Präventionshinweis: Kochstelle nie unbeaufsichtigt lassen, Fettbrand nie mit Wasser löschen.",
    "region": "regional",
    "kategorie": "Einsatz"
   },
@@ -282,46 +322,6 @@
    "kurzfassung": "Zum Internationalen Tag des Ehrenamtes am 5. Dezember danken DFV und Deutsche Jugendfeuerwehr den rund 1,4 Millionen Feuerwehrangehörigen für ihr Engagement. DFV-Präsident Karl-Heinz Banse betont, Sicherheit im Land sei ohne Freiwillige kaum vorstellbar.",
    "region": "national",
    "kategorie": "Verband"
-  },
-  {
-   "id": "web-ctif-zivilschutz-bewaffnete-konflikte-2026-12",
-   "quelle": "web",
-   "titel": "CTIF strengthens knowledge exchange on protecting firefighters and civilians in armed conflicts",
-   "datum": "2026-12-04T12:00:00+01:00",
-   "link": "https://ctif.org/news/ctif-strengthens-knowledge-exchange-protecting-firefighters-and-civilians-armed-conflicts",
-   "kurzfassung": "Die CTIF-Kommission Zivilschutz tagte online mit 18 Teilnehmenden aus zehn Ländern zum Schutz von Einsatzkräften und Zivilbevölkerung in bewaffneten Konflikten.",
-   "region": "international",
-   "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-fwm-bw-fahrzeugfoerderung-leitstellenverbuende-2026-12",
-   "quelle": "web",
-   "titel": "Land erhöht Fahrzeugförderung und unterstützt Leitstellenverbünde",
-   "datum": "2026-12-04T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/land-erhoeht-fahrzeugfoerderung-und-unterstuetzt-leitstellenverbuende-146203",
-   "kurzfassung": "Baden-Württemberg passt zum 1. Januar 2027 die Feuerwehrförderung an: Leitstellenverbünde und gemeinsame Fahrzeugbeschaffungen werden unterstützt, Festbeträge für Fahrzeuge steigen. Zudem werden Grundsanierungen und Umbauten von Feuerwehrhäusern gefördert.",
-   "region": "national",
-   "kategorie": "Förderung"
-  },
-  {
-   "id": "web-hagen-reizgas-gesamtschule-helfe-2026-12",
-   "quelle": "web",
-   "titel": "FW Hagen: Gemeinsame Pressemitteilung von Feuerwehr und Polizei Hagen – Reizgas an der Gesamtschule Helfe",
-   "datum": "2026-12-03T15:36:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/129251/6403402",
-   "kurzfassung": "In der Pausenhalle der Fritz-Steinhoff-Gesamtschule in Hagen-Helfe wurde absichtlich Reizgas versprüht; 56 Personen waren betroffen, 32 leicht verletzte Schüler kamen in Krankenhäuser. Die Polizei ermittelt wegen gefährlicher Körperverletzung.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-oberhausen-kellerbrand-muelheimer-strasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-OB: Kellerbrand in Wohn- und Geschäftshaus - aufwendiger Einsatz für die Feuerwehr Oberhausen",
-   "datum": "2026-12-03T15:04:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6403374",
-   "kurzfassung": "Bei einem Kellerbrand an der Mülheimer Straße/Ecke Schillerstraße in Oberhausen musste der Innenangriff wegen Hitze und herabhängender Stromleitungen abgebrochen werden; gelöscht wurde mit Schaum über die Lichtschächte. Die Berufsfeuerwehr Mülheim an der Ruhr unterstützte mit zusätzlichem Schaummittel, verletzt wurde niemand.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6398823",
