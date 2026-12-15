@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-14T06:50:33+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 14.12.2026, 06:50",
+ "abgerufen": "2026-12-15T06:50:27+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 15.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-bochum-buttersaeure-supermarkt-werne-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Chemikalien-Einsatz in einem Supermarkt in Bochum-Werne",
+   "datum": "2026-12-15T00:41:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6410250",
+   "kurzfassung": "Wegen einer unbekannten Flüssigkeit in einem Supermarkt am Werner Hellweg rückten rund 75 Kräfte inklusive ABC-Zug aus; Trupps in Chemikalienschutzanzügen identifizierten Buttersäure. Verletzt wurde niemand, Messungen und Dekontamination dauerten rund vier Stunden.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-nrw-taschenkarte-e-fahrzeuge-2026-12",
+   "quelle": "web",
+   "titel": "Neue Taschenkarte für Einsätze mit E-Fahrzeugen",
+   "datum": "2026-12-14T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/neue-taschenkarte-fuer-einsaetze-mit-e-fahrzeugen-146349",
+   "kurzfassung": "AGBF NRW, IdF NRW und VdF NRW haben eine DIN-A6-Taschenkarte für Einsätze mit batterieelektrischen Pkw, Bussen und Lkw entwickelt, kostenlos im Lernkompass des IdF NRW. Bei thermischen Vorgängen in der Hochvolt-Batterie empfiehlt sie zunächst eine defensive Taktik zum Schutz der Umgebung.",
+   "region": "regional",
+   "kategorie": "Technik"
+  },
+  {
+   "id": "web-dfv-fachempfehlung-bedrohungslagen-2026-12",
+   "quelle": "web",
+   "titel": "Neue Fachempfehlung zur Zusammenarbeit in der Gefahrenabwehr bei Bedrohungs- und großen Polizeilagen",
+   "datum": "2026-12-14T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/neue-fachempfehlung-zur-zusammenarbeit-in-der-gefahrenabwehr-bei-bedrohungs-und-grossen-polizeilagen/",
+   "kurzfassung": "DFV und AGBF bund haben eine überarbeitete, 13-seitige Fachempfehlung zur Zusammenarbeit von Feuerwehr, Polizei und Rettungsdienst bei Lagen wie Amoklauf oder Fahrzeugangriffen veröffentlicht. Sie behandelt Einsatzvorbereitung, Ausbildung, Übungen, Ausrüstung, Einsatzdurchführung und Nachbereitung.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
+   "id": "web-ctif-wildfire-lessons-learned-2026-12",
+   "quelle": "web",
+   "titel": "Wildfire Lessons Learned 2026 – From National Experience to European Action",
+   "datum": "2026-12-14T12:00:00+01:00",
+   "link": "https://www.ctif.org/news/wildfire-lessons-learned-2026-national-experience-european-action",
+   "kurzfassung": "Die CTIF-Waldbrandkommission hat 24 Lehren aus der europäischen Waldbrandsaison 2026 veröffentlicht, basierend auf Erfahrungen von Fachleuten aus 13 Ländern. Themen sind u. a. Prävention, Einsatzsicherheit, Luftbrandbekämpfung und europäische Zusammenarbeit.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
   {
    "id": "web-fwm-stark-stromversorgungsinseln-kritis-2026-12",
    "quelle": "web",
@@ -282,46 +322,6 @@
    "kurzfassung": "In einer Lagerhalle an der Bochumer Hanielstraße brannte am Samstagabend der Bürobereich einer Spedition; verletzt wurde niemand. Rund 60 Einsatzkräfte verhinderten die Ausbreitung auf die gesamte Halle und hatten das Feuer nach etwa einer Stunde unter Kontrolle.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-essen-garagenhof-altenessen-2026-12",
-   "quelle": "web",
-   "titel": "FW-E: Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
-   "datum": "2026-12-05T21:05:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404405",
-   "kurzfassung": "Auf einem Garagenhof an der Bäuminghausstraße in Essen-Altenessen-Süd brannten ein Pkw und mehrere Garagen; die Feuerwehr verhinderte ein Übergreifen auf weitere Garagen und eine Kleingartenanlage. Ein Mann erlitt eine leichte Rauchgasintoxikation, wegen möglicherweise asbesthaltiger Materialien laufen Messungen.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-essen-balkonbrand-freisenbruch-2026-12",
-   "quelle": "web",
-   "titel": "FW-E: Feuer auf einem Balkon greift auf Wohnung über - Wohnung nicht mehr nutzbar",
-   "datum": "2026-12-04T22:21:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404240",
-   "kurzfassung": "In Essen-Freisenbruch (Schellingweg) griff ein Feuer von einem Erdgeschoss-Balkon auf die dahinterliegende Wohnung über; die siebenköpfige Familie brachte sich selbst in Sicherheit und warnte die Nachbarn, verletzt wurde niemand. Die Wohnung ist vorerst unbewohnbar, die Ursache ermittelt die Polizei.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-neuss-hoehenretter-nikolaus-kinderklinik-2026-12",
-   "quelle": "web",
-   "titel": "FW-NE: Frühe Bescherung | Höhenretter und Nikolaus besuchen die Kinderklinik am Lukaskrankenhaus",
-   "datum": "2026-12-04T18:45:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/122045/6404224",
-   "kurzfassung": "Die Höhenretter der Feuerwehr Neuss seilten sich mit dem Nikolaus an der Fassade der Kinderklinik am Lukaskrankenhaus ab und brachten den Kindern Geschenke. Die Aktion fand bereits zum vierten Mal in Folge statt.",
-   "region": "regional",
-   "kategorie": "Öffentlichkeitsarbeit"
-  },
-  {
-   "id": "web-dfv-tag-des-ehrenamtes-2026-12",
-   "quelle": "web",
-   "titel": "Ehrenamt in der Feuerwehr stärkt den Zusammenhalt vor Ort",
-   "datum": "2026-12-04T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/ehrenamt-in-der-feuerwehr-staerkt-den-zusammenhalt-vor-ort/",
-   "kurzfassung": "Zum Internationalen Tag des Ehrenamtes am 5. Dezember danken DFV und Deutsche Jugendfeuerwehr den rund 1,4 Millionen Feuerwehrangehörigen für ihr Engagement. DFV-Präsident Karl-Heinz Banse betont, Sicherheit im Land sei ohne Freiwillige kaum vorstellbar.",
-   "region": "national",
-   "kategorie": "Verband"
   },
   {
    "id": "presseportal-6398823",
