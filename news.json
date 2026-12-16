@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-15T06:50:27+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 15.12.2026, 06:50",
+ "abgerufen": "2026-12-16T06:50:01+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 16.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-ob-brand-filteranlage-industrie-2026-12",
+   "quelle": "web",
+   "titel": "FW-OB: Brand in Filteranlage eines Industriebetriebes",
+   "datum": "2026-12-16T06:30:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6411131",
+   "kurzfassung": "In der Nacht zum 16.12. brannte gegen 01:30 Uhr eine Filteranlage eines Industriebetriebs an der Duisburger Straße in Oberhausen; ein Trupp unter Atemschutz löschte den Brand nach rund 90 Minuten. Verletzt wurde niemand, 19 Einsatzkräfte waren rund zwei Stunden im Einsatz.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-dfv-handbuch-zmz-2026-12",
+   "quelle": "web",
+   "titel": "„Handbuch Zivil-Militärische Zusammenarbeit für Feuerwehren“ veröffentlicht",
+   "datum": "2026-12-15T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/handbuch-zivil-militaerische-zusammenarbeit-fuer-feuerwehren-veroeffentlicht/",
+   "kurzfassung": "DFV, AGBF bund und Experten der Bundeswehr haben ein zweiteiliges Handbuch zur Zivil-Militärischen Zusammenarbeit mit Grundlagen und Handlungsempfehlungen für Feuerwehren erstellt. Es steht kostenlos auf feuerwehrverband.de zum Download bereit.",
+   "region": "national",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-dfv-brandherd-desinformation-2026-12",
+   "quelle": "web",
+   "titel": "Aktiv gegen Fake News im Netz! – Positive Bilanz zum Projekt „Brandherd Desinformation“",
+   "datum": "2026-12-15T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/aktiv-gegen-fake-news-im-netz-positive-bilanz-zum-projekt-brandherd-desinformation/",
+   "kurzfassung": "Das Projekt von CORRECTIV (Reporterfabrik) und Deutscher Jugendfeuerwehr stärkte zwei Jahre lang mit Workshops an sechs Standorten und digitalen Schulungen die Medienkompetenz in Feuerwehren. Die Lehrmaterialien zu Falschbehauptungen, sozialen Netzwerken und KI bleiben kostenfrei verfügbar.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
   {
    "id": "web-bochum-buttersaeure-supermarkt-werne-2026-12",
    "quelle": "web",
@@ -292,36 +322,6 @@
    "kurzfassung": "Die Feuerwehr Hamburg hat ihr Teleskopmastfahrzeug TMF 70 zum Rentierschlitten umgebaut, damit der Nikolaus aus dem Rettungskorb junge Patientinnen und Patienten der Kinderkrebsstation am UKE besuchen konnte – Teil einer bundesweiten Nikolaus-Aktion.",
    "region": "national",
    "kategorie": "Öffentlichkeitsarbeit"
-  },
-  {
-   "id": "web-essen-adventskranz-rauchwarnmelder-2026-12",
-   "quelle": "web",
-   "titel": "FW-E: Brennender Adventskranz - Rauchwarnmelder und aufmerksame Nachbarn verhindern Schlimmeres",
-   "datum": "2026-12-06T21:06:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404694",
-   "kurzfassung": "In einer Erdgeschosswohnung an der Bruchstraße in Essen-Stoppenberg brannte ein Adventskranz; Nachbarn hörten die Rauchwarnmelder und alarmierten die Feuerwehr, die den Brand löschte und die Wohnung belüftete. Gutes Präventionsbeispiel: Kerzen nie unbeaufsichtigt lassen, Rauchmelder retten Leben.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-solingen-kellerbrand-hauptstrasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-SG: Kellerbrand in Mehrfamilienhaus auf der Hauptstraße - sieben Personen und eine Katze über Drehleitern gerettet",
-   "datum": "2026-12-06T16:46:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115884/6404668",
-   "kurzfassung": "Bei einem Kellerbrand in einem Wohn- und Geschäftshaus an der Solinger Hauptstraße verrauchte das Treppenhaus; sechs Personen und eine Katze wurden über Drehleitern gerettet, eine weitere Person durch das Treppenhaus geführt, ein Hund verstarb. Die Polizei ermittelt zur Ursache.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-bochum-lagerhalle-hanielstrasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Brand in Lagerhalle an der Hanielstraße - Feuerwehr verhindert Brandausbreitung",
-   "datum": "2026-12-05T23:31:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6404416",
-   "kurzfassung": "In einer Lagerhalle an der Bochumer Hanielstraße brannte am Samstagabend der Bürobereich einer Spedition; verletzt wurde niemand. Rund 60 Einsatzkräfte verhinderten die Ausbreitung auf die gesamte Halle und hatten das Feuer nach etwa einer Stunde unter Kontrolle.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6398823",
