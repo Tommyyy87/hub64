@@ -1,8 +1,48 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-16T06:50:01+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 16.12.2026, 06:50",
+ "abgerufen": "2026-12-17T06:50:13+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 17.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-dorsten-wechsel-leitung-brandt-2026-12",
+   "quelle": "web",
+   "titel": "FW-Dorsten: Wechsel an der Spitze der Feuerwehr Dorsten: Florian Brandt folgt auf Andreas Fischer",
+   "datum": "2026-12-16T17:19:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116242/6411870",
+   "kurzfassung": "Der Rat der Stadt Dorsten hat Florian Brandt einstimmig für sechs Jahre zum Leiter der Freiwilligen Feuerwehr bestellt. Er folgt auf Andreas Fischer, der die Wehr seit 2004 führt und am 1. Februar 2027 in den Ruhestand geht.",
+   "region": "regional",
+   "kategorie": "Personalie"
+  },
+  {
+   "id": "web-fwm-oberhausen-marina-oelsperren-2026-12",
+   "quelle": "web",
+   "titel": "Gekentertes Sportboot verschmutzt Marina – zwei Ölsperren im Einsatz",
+   "datum": "2026-12-16T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/gekentertes-sportboot-verschmutzt-marina-zwei-oelsperren-im-einsatz-146385",
+   "kurzfassung": "In der Marina am AQUApark Oberhausen wurde ein teilweise gesunkenes Sportboot entdeckt, aus dem Kraftstoff, Farben und Lösemittel ins Hafenbecken gelangten. Feuerwehr und Hafenmeister legten zwei Ölsperren aus, um ein Ausbreiten in den Rhein-Herne-Kanal zu verhindern; an Bord war niemand.",
+   "region": "regional",
+   "kategorie": "Umweltschutz"
+  },
+  {
+   "id": "web-fwm-silobrand-leeseringen-co2-2026-12",
+   "quelle": "web",
+   "titel": "Feuerwehr flutet brennendes Silo mit CO₂",
+   "datum": "2026-12-16T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-flutet-brennendes-silo-mit-co%e2%82%82-146390",
+   "kurzfassung": "Ein Feuer im Keller eines Futtermittelwerks in Leeseringen (Kreis Nienburg/Weser) griff auf ein Futtersilo und ein Staubsilo über. Die Feuerwehr flutete das größere Silo mit CO₂, um Glutnester zu ersticken; der Einsatz dauerte über 30 Stunden.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-ctif-ehrenamt-arbeitszeitrichtlinie-2026-12",
+   "quelle": "web",
+   "titel": "Civil protection in Europe: it is time to better recognise and protect volunteer firefighters",
+   "datum": "2026-12-16T12:00:00+01:00",
+   "link": "https://ctif.org/news/civil-protection-europe-it-time-better-recognise-and-protect-volunteer-firefighters-and-exempt",
+   "kurzfassung": "CTIF-Vizepräsident Christophe Marshal forderte bei einer Debatte des Europäischen Wirtschafts- und Sozialausschusses, freiwillige Feuerwehrleute von der EU-Arbeitszeitrichtlinie auszunehmen. Zudem plädierte er für eine eigene EU-Richtlinie zur rechtlichen Anerkennung des Ehrenamts im Bevölkerungsschutz.",
+   "region": "international",
+   "kategorie": "Verband"
+  },
   {
    "id": "web-ob-brand-filteranlage-industrie-2026-12",
    "quelle": "web",
@@ -282,46 +322,6 @@
    "kurzfassung": "Am 8. Dezember brannte an der Magdalenenstraße in Dümpten die bereits abgekippte Altpapierladung eines Lkw; ein Trupp unter Atemschutz löschte schnell, verletzt wurde niemand. Für die rund zweistündigen Nachlöscharbeiten zog ein Bagger eines Bauunternehmens das glühende Papier auseinander.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-rn-einsaetze-dosiswarngeraet-2026-12",
-   "quelle": "web",
-   "titel": "RN-Einsätze: So erkennen und schützen sich Feuerwehrleute richtig",
-   "datum": "2026-12-08T06:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/wenn-das-dosiswarngeraet-piept-146232",
-   "kurzfassung": "Zwei Fachleute des Bundesamts für Strahlenschutz erklären, wie Einsatzkräfte radiologische und nukleare Lagen an Kennzeichnungen und Dosiswarngeräten erkennen und sich durch Abstand, kurze Aufenthaltszeit, Abschirmung und Atemschutz schützen.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-bonn-carportbrand-dransdorf-2026-12",
-   "quelle": "web",
-   "titel": "FW-BN: Carportbrand in Dransdorf greift auf Wohnhausfassade über - eine Person leicht verletzt",
-   "datum": "2026-12-08T03:37:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115888/6405640",
-   "kurzfassung": "In Bonn-Dransdorf griff in der Nacht ein Carportbrand zwischen zwei Wohnhäusern auf die Fassade über; rund 50 Einsatzkräfte verhinderten eine Ausbreitung ins Gebäudeinnere. Ein Bewohner wurde leicht verletzt, als er seinen Hund in Sicherheit brachte.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-engagementtag-2026-12",
-   "quelle": "web",
-   "titel": "Staatsminister Ronald Rauhe eröffnet den 11. Deutschen EngagementTag",
-   "datum": "2026-12-07T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/staatsminister-ronald-rauhe-eroeffnet-den-11-deutschen-engagementtag/",
-   "kurzfassung": "Staatsminister Ronald Rauhe hat am 7. Dezember gemeinsam mit dem BBE den 11. Deutschen EngagementTag unter dem Motto „Engagiert. Bewegt. Vor Ort“ eröffnet; rund 480 Gäste nahmen teil.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-fwm-hamburg-tmf-rentierschlitten-2026-12",
-   "quelle": "web",
-   "titel": "Feuerwehr Hamburg macht aus TMF 70 einen Rentierschlitten",
-   "datum": "2026-12-07T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-hamburg-macht-aus-tmf-70-einen-rentierschlitten-146243",
-   "kurzfassung": "Die Feuerwehr Hamburg hat ihr Teleskopmastfahrzeug TMF 70 zum Rentierschlitten umgebaut, damit der Nikolaus aus dem Rettungskorb junge Patientinnen und Patienten der Kinderkrebsstation am UKE besuchen konnte – Teil einer bundesweiten Nikolaus-Aktion.",
-   "region": "national",
-   "kategorie": "Öffentlichkeitsarbeit"
   },
   {
    "id": "presseportal-6398823",
