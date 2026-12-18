@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-17T06:50:13+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 17.12.2026, 06:50",
+ "abgerufen": "2026-12-18T06:50:03+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 18.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-duesseldorf-nef-unfall-einsatzfahrt-2026-12",
+   "quelle": "web",
+   "titel": "FW-D: Verkehrsunfall auf Einsatzfahrt - Einsatzfahrzeug kollidiert mit PKW",
+   "datum": "2026-12-17T20:09:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115876/6412690",
+   "kurzfassung": "Ein Notarzteinsatzfahrzeug der Feuerwehr Düsseldorf stieß am 17.12. gegen 15:40 Uhr am Mörsenbroicher Ei auf Einsatzfahrt mit einem Pkw zusammen; eine Person aus dem Pkw wurde leicht verletzt, die drei Insassen des NEF blieben unverletzt. Ein anderes NEF übernahm den ursprünglichen Einsatz.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-herdecke-forstunfall-endertal-2026-12",
+   "quelle": "web",
+   "titel": "FW-EN: Forstunfall im Endertal: Zwei Schwerverletzte nach aufwendiger Rettung im unwegsamen Gelände",
+   "datum": "2026-12-17T16:55:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/69790/6412664",
+   "kurzfassung": "Bei Forstarbeiten in Herdecke wurden zwei Männer (32 und 55) von einem Baum getroffen und schwer verletzt; die Feuerwehr sicherte einen absturzgefährdeten Baum mit der Seilwinde und rettete einen Patienten per Schleifkorb aus einem Abhang. Er wurde mit „Christoph Dortmund“ in eine Bochumer Klinik geflogen.",
+   "region": "regional",
+   "kategorie": "Technische Rettung"
+  },
+  {
+   "id": "web-dfv-zehn-tipps-weihnachten-2026-12",
+   "quelle": "web",
+   "titel": "Deutscher Feuerwehrverband gibt zehn Tipps für ein sicheres Weihnachtsfest",
+   "datum": "2026-12-17T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/deutscher-feuerwehrverband-gibt-zehn-tipps-fuer-ein-sicheres-weihnachtsfest/",
+   "kurzfassung": "Der DFV rät u. a., Kerzen nie unbeaufsichtigt brennen zu lassen, Abstand zu Geschenkpapier und Vorhängen zu halten, Baumkerzen rechtzeitig zu löschen und nur Lichterketten mit VDE-Prüfsiegel zu nutzen. Rauchwarnmelder und bereitgestellte Löschmittel senken das Risiko; im Brandfall Tür schließen, Wohnung verlassen, 112 wählen.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
   {
    "id": "web-dorsten-wechsel-leitung-brandt-2026-12",
    "quelle": "web",
@@ -281,36 +311,6 @@
    "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396",
    "kurzfassung": "Bei einem Brand in einem Hochhaus am Berliner Platz in Ratingen-West wurde das Gebäude evakuiert; fünf Personen kamen ins Krankenhaus, 102 Personen wurden betreut, über 160 Einsatzkräfte waren im Einsatz. Die Stadt sprach eine Nutzungsuntersagung aus, die Bewohner werden vorerst in Hotels untergebracht.",
    "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-dfv-helfende-hand-2026-12",
-   "quelle": "web",
-   "titel": "Zwei erste Plätze und der Publikumspreis für Feuerwehrprojekte",
-   "datum": "2026-12-08T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/zwei-erste-plaetze-und-der-publikumspreis-fuer-feuerwehrprojekte/",
-   "kurzfassung": "Beim 18. Förderpreis „Helfende Hand“ des Bundesinnenministeriums gewannen die Berliner Feuerwehr mit „Kiezgespräche“ und das Bilderbuch „Blaulichtfamilie – wir und die Freiwillige Feuerwehr“ (auch Publikumspreis) jeweils einen ersten Platz. Die Ortsfeuerwehr Halchter wurde mit einem Krisenhandbuch für alle Haushalte Zweite.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-ctif-eu-firestat-2-2026-12",
-   "quelle": "web",
-   "titel": "Harmonized fire statistics as a tool for enhancing pan-European fire safety efforts – a situation report",
-   "datum": "2026-12-08T12:00:00+01:00",
-   "link": "https://ctif.org/news/harmonized-fire-statistics-tool-enhancing-pan-european-fire-safety-efforts-situation-report",
-   "kurzfassung": "Der CTIF berichtet über das EU-Projekt „EU FIRESTAT 2“, das die Erfassung und den Austausch von Gebäudebranddaten in den EU-Staaten vereinheitlichen soll. Sieben Länder machen bisher mit, eine Produktivplattform ist für Januar 2027 geplant.",
-   "region": "international",
-   "kategorie": "Statistik"
-  },
-  {
-   "id": "web-fwm-bad-wildbad-campingplatz-gasflaschen-2026-12",
-   "quelle": "web",
-   "titel": "Feuerwehr birgt sieben Gasflaschen bei Campingplatzbrand",
-   "datum": "2026-12-08T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-birgt-sieben-gasflaschen-bei-campingplatzbrand-146253",
-   "kurzfassung": "Auf einem Campingplatz in Bad Wildbad (Landkreis Calw) brannte ein Wohnwagen aus und griff auf Nachbarparzellen über; rund 60 Einsatzkräfte brachten bei etwa minus 7 Grad sieben Gasflaschen aus dem Gefahrenbereich.",
-   "region": "national",
    "kategorie": "Einsatz"
   },
   {
