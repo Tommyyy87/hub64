@@ -1,8 +1,28 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-18T06:50:03+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 18.12.2026, 06:50",
+ "abgerufen": "2026-12-19T06:49:53+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 19.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-wuppertal-verpuffung-friedrichstrasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-W: Verpuffung in einem Mehrfamilienhaus mit einer verletzten Person und Gebäudeschaden",
+   "datum": "2026-12-18T21:13:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413426",
+   "kurzfassung": "Am 18.12. gegen 19:15 Uhr kam es in der Wuppertaler Nordstadt (Friedrichstraße) im 1. OG eines Mehrfamilienhauses zu einer Verpuffung; eine Person wurde verletzt. Elf Bewohner mussten ihre Wohnungen verlassen, das Haus ist vorerst unbewohnbar.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-mg-radfahrerin-toedlich-rheydter-strasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-MG: Verkehrsunfall mit tödlich verletzter Radfahrerin",
+   "datum": "2026-12-18T20:23:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6413419",
+   "kurzfassung": "In Mönchengladbach wurde am 18.12. gegen 14 Uhr an der Kreuzung Fliethstraße/Rheydter Straße eine 20-jährige Radfahrerin bei einem Zusammenstoß mit einem Pkw tödlich verletzt. Die Polizei ermittelt zur Unfallursache.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-duesseldorf-nef-unfall-einsatzfahrt-2026-12",
    "quelle": "web",
@@ -32,6 +52,16 @@
    "kurzfassung": "Der DFV rät u. a., Kerzen nie unbeaufsichtigt brennen zu lassen, Abstand zu Geschenkpapier und Vorhängen zu halten, Baumkerzen rechtzeitig zu löschen und nur Lichterketten mit VDE-Prüfsiegel zu nutzen. Rauchwarnmelder und bereitgestellte Löschmittel senken das Risiko; im Brandfall Tür schließen, Wohnung verlassen, 112 wählen.",
    "region": "national",
    "kategorie": "Prävention"
+  },
+  {
+   "id": "web-dfv-bbe-positionspapier-zivilgesellschaft-2026-12",
+   "quelle": "web",
+   "titel": "DFV zeichnet BBE-Positionspapier „Zivilgesellschaft stärken – Jetzt!“ mit",
+   "datum": "2026-12-17T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/dfv-zeichnet-bbe-positionspapier-zivilgesellschaft-staerken-jetzt-mit/",
+   "kurzfassung": "Der Deutsche Feuerwehrverband unterstützt ein Positionspapier gegen Mittelkürzungen bei Bundesprogrammen wie „Demokratie leben!“, die auch die Deutsche Jugendfeuerwehr betreffen. Gefordert werden die Förderung bestehender Strukturen, Bürokratieabbau und eine langfristige Absicherung des Ehrenamts.",
+   "region": "national",
+   "kategorie": "Verband"
   },
   {
    "id": "web-dorsten-wechsel-leitung-brandt-2026-12",
@@ -74,6 +104,16 @@
    "kategorie": "Verband"
   },
   {
+   "id": "web-dfv-veranstaltungskalender-2027-2026-12",
+   "quelle": "web",
+   "titel": "DFV-Veranstaltungskalender 2027: Fortbildung, Austausch und Vernetzung",
+   "datum": "2026-12-16T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/dfv-veranstaltungskalender-2027-fortbildung-austausch-und-vernetzung/",
+   "kurzfassung": "Der Deutsche Feuerwehrverband hat seinen Veranstaltungskalender für 2027 mit Fortbildungs- und Vernetzungsangeboten veröffentlicht.",
+   "region": "national",
+   "kategorie": "Verband"
+  },
+  {
    "id": "web-ob-brand-filteranlage-industrie-2026-12",
    "quelle": "web",
    "titel": "FW-OB: Brand in Filteranlage eines Industriebetriebes",
@@ -82,6 +122,16 @@
    "kurzfassung": "In der Nacht zum 16.12. brannte gegen 01:30 Uhr eine Filteranlage eines Industriebetriebs an der Duisburger Straße in Oberhausen; ein Trupp unter Atemschutz löschte den Brand nach rund 90 Minuten. Verletzt wurde niemand, 19 Einsatzkräfte waren rund zwei Stunden im Einsatz.",
    "region": "regional",
    "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-usa-wildfire-technology-roadmap-2026-12",
+   "quelle": "web",
+   "titel": "U.S. Wildland Fire Service and U.S. Forest Service Share Vision for Modernizing Wildfire Technology",
+   "datum": "2026-12-15T12:00:00-05:00",
+   "link": "https://www.doi.gov/node/68766",
+   "kurzfassung": "Das US-Innenministerium und der U.S. Forest Service haben eine gemeinsame „Comprehensive Wildfire Technology Roadmap“ vorgestellt. Sie empfiehlt technische Lösungen und Beschaffungsreformen, um Datenintegration, behördenübergreifende Zusammenarbeit und den Zugang der Einsatzkräfte zu moderner Technik zu verbessern.",
+   "region": "international",
+   "kategorie": "Waldbrand"
   },
   {
    "id": "web-dfv-handbuch-zmz-2026-12",
@@ -262,56 +312,6 @@
    "kurzfassung": "Die Feuerwehr Frankfurt am Main hat Ausstattung für bis zu 50 Katastrophenschutz-Leuchttürme beschafft und an 42 Standorte übergeben, die bei langem Stromausfall Notrufe annehmen, Erste Hilfe leisten und Notstrom bieten. Gutes Thema für Bevölkerungsschutz-Kommunikation: Wo ist im Ernstfall meine Anlaufstelle?",
    "region": "national",
    "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-fwm-muenchen-neuer-branddirektor-2026-12",
-   "quelle": "web",
-   "titel": "Dr. Florentin von Kaufmann übernimmt Branddirektion München",
-   "datum": "2026-12-10T06:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/dr-florentin-von-kaufmann-uebernimmt-branddirektion-muenchen-146290",
-   "kurzfassung": "Dr. Florentin von Kaufmann, seit 2020 Leiter der Abteilung Einsatzlenkung, übernimmt zum 1. Mai 2027 die Leitung der Feuerwehr München von Wolfgang Schäuble, der nach 22 Jahren in den Ruhestand geht.",
-   "region": "national",
-   "kategorie": "Personalie"
-  },
-  {
-   "id": "web-bonn-brand-ubahnhof-ramersdorf-2026-12",
-   "quelle": "web",
-   "titel": "FW-BN: Brand am Bahnhofsgebäude führt zu Einschränkungen im Bus- und Bahnverkehr",
-   "datum": "2026-12-09T18:06:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115888/6407134",
-   "kurzfassung": "Am oberirdischen Gebäude des U-Bahnhofs Bonn-Ramersdorf brannte es im Übergang zwischen Fassade und Dach; verletzt wurde niemand. Während der Löscharbeiten waren Gebäude und Teile des Vorplatzes mit Bussteigen gesperrt, der Bus- und Bahnverkehr war eingeschränkt.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-bochum-baum-oberleitung-sbahn-evakuierung-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Baum stürzt auf Oberleitung: Feuerwehr unterstützt bei Evakuierung einer S-Bahn",
-   "datum": "2026-12-09T16:11:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6407105",
-   "kurzfassung": "Auf der S-Bahn-Strecke zwischen Bochum-Langendreer und Witten stürzte ein Baum auf die Oberleitung, eine S-Bahn blieb auf freier Strecke liegen. Die Feuerwehr Bochum half der Deutschen Bahn, rund 100 Fahrgäste ohne Verletzte zu evakuieren.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-rlp-fahrzeuge-krisenkommunikation-2026-12",
-   "quelle": "web",
-   "titel": "Vier Einsatzfahrzeuge für die Krisenkommunikation",
-   "datum": "2026-12-09T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/vier-einsatzfahrzeuge-fuer-die-krisenkommunikation-146271",
-   "kurzfassung": "Rheinland-Pfalz stattet die vier Standorte seiner Landesfacheinheit Presse- und Medienarbeit für rund 125.000 Euro mit umgebauten VW Caddy aus. Ab 1. Januar 2027 heißt die Einheit „Bevölkerungsinformation und Medienarbeit“ (BuMA), zusätzlich ist ein VOST-Team zur digitalen Einsatzunterstützung geplant.",
-   "region": "national",
-   "kategorie": "Krisenkommunikation"
-  },
-  {
-   "id": "web-ratingen-hochhausbrand-berliner-platz-2026-12",
-   "quelle": "web",
-   "titel": "FW Ratingen: Schlussmeldung: Brand in Hochhaus am Berliner Platz gelöscht - Gebäude vorerst nicht nutzbar",
-   "datum": "2026-12-09T01:15:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396",
-   "kurzfassung": "Bei einem Brand in einem Hochhaus am Berliner Platz in Ratingen-West wurde das Gebäude evakuiert; fünf Personen kamen ins Krankenhaus, 102 Personen wurden betreut, über 160 Einsatzkräfte waren im Einsatz. Die Stadt sprach eine Nutzungsuntersagung aus, die Bewohner werden vorerst in Hotels untergebracht.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6405859",
