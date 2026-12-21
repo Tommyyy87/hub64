@@ -1,8 +1,18 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-20T06:50:14+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 20.12.2026, 06:50",
+ "abgerufen": "2026-12-21T06:50:13+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 21.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-wuppertal-mfh-brand-nachbarn-retten-2026-12",
+   "quelle": "web",
+   "titel": "FW-W: Brand in Mehrfamilienhaus - Zwei Personen durch Nachbarn gerettet",
+   "datum": "2026-12-20T14:17:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413843",
+   "kurzfassung": "In einer Wohnung an der Leipziger Straße in Wuppertal gerieten Einrichtungsgegenstände in Brand; Nachbarn retteten zwei Personen, die die Wohnung nicht selbst verlassen konnten, noch vor Eintreffen der Feuerwehr. Sechs Personen wurden vom Rettungsdienst untersucht, niemand musste ins Krankenhaus.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-bottrop-adventskranz-passantin-2026-12",
    "quelle": "web",
@@ -132,6 +142,16 @@
    "kurzfassung": "Der Deutsche Feuerwehrverband hat seinen Veranstaltungskalender für 2027 mit Fortbildungs- und Vernetzungsangeboten veröffentlicht.",
    "region": "national",
    "kategorie": "Verband"
+  },
+  {
+   "id": "web-cams-globale-brandemissionen-tiefstand-2026",
+   "quelle": "web",
+   "titel": "Global fire emissions lowest in 2026 despite intense regional wildfires",
+   "datum": "2026-12-16T12:00:00+01:00",
+   "link": "https://www.ecmwf.int/node/38471",
+   "kurzfassung": "Laut Copernicus-Atmosphärendienst (CAMS) setzten Vegetationsbrände weltweit bis 12. Dezember 2026 rund 1.320 Megatonnen Kohlenstoff frei – der niedrigste Wert im 24-jährigen Datensatz. Trotzdem gab es heftige regionale Brandsaisons, u. a. in Spanien, Frankreich, Kanada und Indonesien.",
+   "region": "international",
+   "kategorie": "Waldbrand"
   },
   {
    "id": "web-ob-brand-filteranlage-industrie-2026-12",
@@ -282,26 +302,6 @@
    "kurzfassung": "Bei einem Wohnungsbrand an der Aktienstraße in Essen-Schönebeck fanden Einsatzkräfte eine Person leblos im Brandraum; die übrigen zwölf Betroffenen blieben unverletzt. Die Bewohner waren durch einen ausgelösten Rauchwarnmelder aufmerksam geworden, die Brandursache ermittelt die Polizei.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-wetter-kinderfeuerwehr-loeschwichtel-10-jahre-2026-12",
-   "quelle": "web",
-   "titel": "FW-EN: Wetter - 10 Jahre Kinderfeuerwehr Wetter (Ruhr) \"Löschwichtel\"",
-   "datum": "2026-12-11T14:31:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/69783/6408720",
-   "kurzfassung": "Die Kinderfeuerwehr „Löschwichtel“ der Feuerwehr Wetter (Ruhr) feierte am 5. Dezember ihr zehnjähriges Bestehen mit einem Familienfest. Seit der Gründung sind über 40 Kinder in die Jugendfeuerwehr gewechselt, zwei ehemalige Mitglieder leisten inzwischen aktiven Einsatzdienst.",
-   "region": "regional",
-   "kategorie": "Nachwuchs"
-  },
-  {
-   "id": "web-fwm-faehre-finnlady-brandschutz-2026-12",
-   "quelle": "web",
-   "titel": "Löschen, wo keine Feuerwehr hinkommt",
-   "datum": "2026-12-11T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/loeschen-wo-keine-feuerwehr-hinkommt-146326",
-   "kurzfassung": "Das Feuerwehr-Magazin beschreibt den Brandschutz auf der Fähre „Finnlady“ (Travemünde–Helsinki), deren Besatzung einen Brand zunächst ohne Hilfe von außen bekämpfen und bis zu 554 Passagiere schützen muss. An Bord sind über 1.000 Brandmelder installiert.",
-   "region": "national",
-   "kategorie": "Technik"
   },
   {
    "id": "presseportal-6408081",
