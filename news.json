@@ -1,8 +1,38 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-21T06:50:13+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 21.12.2026, 06:50",
+ "abgerufen": "2026-12-22T06:49:49+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 22.12.2026, 06:49",
  "eintraege": [
+  {
+   "id": "web-herdecke-adventskranz-westender-weg-2026-12",
+   "quelle": "web",
+   "titel": "FW-EN: Brennender Adventskranz: Feuerwehr mit mehreren Einsätzen am Wochenende",
+   "datum": "2026-12-21T16:05:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/69790/6414719",
+   "kurzfassung": "In Herdecke brannte am Sonntagabend ein Adventskranz in einer Wohnung, während die Bewohnerin nicht zu Hause war; Nachbarn bemerkten das Feuer, Rauchmelder hatten ausgelöst. Ein Trupp unter Atemschutz brachte den Kranz ins Freie, es entstand Sachschaden. Präventionsthema: Kerzen nie unbeaufsichtigt lassen, Rauchmelder.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-dfv-zehn-tipps-jahreswechsel-2026-12",
+   "quelle": "web",
+   "titel": "Deutscher Feuerwehrverband gibt zehn Sicherheitstipps zum Jahreswechsel",
+   "datum": "2026-12-21T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/deutscher-feuerwehrverband-gibt-zehn-sicherheitstipps-zum-jahreswechsel/",
+   "kurzfassung": "Der DFV rät unter anderem, nur zugelassenes Feuerwerk zu verwenden, Blindgänger nicht erneut zu zünden, Balkone freizuräumen und Fenster geschlossen zu halten. Zudem bittet er, Einsatzkräfte nicht mit Feuerwerk zu beschießen oder zu behindern. Gut geeignet für Silvester-Prävention.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-essen-drei-braende-altendorf-2026-12",
+   "quelle": "web",
+   "titel": "FW-E: Drei Brände innerhalb von 24 Stunden - Wohnhaus in Altendorf vorerst unbewohnbar",
+   "datum": "2026-12-21T07:47:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6413944",
+   "kurzfassung": "Die Feuerwehr Essen löschte binnen rund 24 Stunden eine brennende Tischdekoration in Schonnebeck, einen Kellerbrand in Altendorf und einen Küchenbrand in einer Dachgeschosswohnung in Borbeck. Die Bewohner hatten ihre Wohnungen jeweils vor Eintreffen der Einsatzkräfte verlassen; das Haus in Altendorf ist vorerst unbewohnbar.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-wuppertal-mfh-brand-nachbarn-retten-2026-12",
    "quelle": "web",
@@ -12,6 +42,26 @@
    "kurzfassung": "In einer Wohnung an der Leipziger Straße in Wuppertal gerieten Einrichtungsgegenstände in Brand; Nachbarn retteten zwei Personen, die die Wohnung nicht selbst verlassen konnten, noch vor Eintreffen der Feuerwehr. Sechs Personen wurden vom Rettungsdienst untersucht, niemand musste ins Krankenhaus.",
    "region": "regional",
    "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-ctif-gefahrgutkommission-cern-2026-12",
+   "quelle": "web",
+   "titel": "CTIF Hazardous Materials Commission Addressed Emerging Risks and Strengthens International Cooperation at CERN",
+   "datum": "2026-12-20T12:00:00+01:00",
+   "link": "https://www.ctif.org/news/ctif-hazardous-materials-commission-addressed-emerging-risks-and-strengthens-international",
+   "kurzfassung": "Die CTIF-Gefahrgutkommission berichtet über ihr 68. Treffen im Oktober 2026 bei der CERN-Feuerwehr mit Vertretern aus zwölf europäischen Ländern. Themen waren unter anderem Lithium-Ionen-Batteriebrände, illegale Drogenlabore, radiologische Lagen und PFAS in Schutzkleidung.",
+   "region": "international",
+   "kategorie": "Gefahrgut"
+  },
+  {
+   "id": "web-ctif-leitfaden-feuerwachen-gentilleau-2026-12",
+   "quelle": "web",
+   "titel": "CTIF veteran Michel Gentilleau contributes to a reference guide for modern fire station design",
+   "datum": "2026-12-20T12:00:00+01:00",
+   "link": "https://www.ctif.org/news/ctif-veteran-michel-gentilleau-contributes-reference-guide-modern-fire-station-design-his-last",
+   "kurzfassung": "Ein neues französischsprachiges Fachbuch behandelt Planung, Bau und Sanierung von Feuerwachen und Ausbildungszentren, einschließlich des Schutzes vor giftigem Brandrauch. Mitautor ist der langjährige CTIF-Mitarbeiter Michel Gentilleau, das Vorwort stammt unter anderem von CTIF-Präsident Milan Dubravac.",
+   "region": "international",
+   "kategorie": "Technik"
   },
   {
    "id": "web-bottrop-adventskranz-passantin-2026-12",
@@ -52,6 +102,16 @@
    "kurzfassung": "In Mönchengladbach wurde am 18.12. gegen 14 Uhr an der Kreuzung Fliethstraße/Rheydter Straße eine 20-jährige Radfahrerin bei einem Zusammenstoß mit einem Pkw tödlich verletzt. Die Polizei ermittelt zur Unfallursache.",
    "region": "regional",
    "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-fwm-sprung-drehleiterkorb-berlin-2026-12",
+   "quelle": "web",
+   "titel": "Dramatische Personenrettung in Berlin",
+   "datum": "2026-12-18T12:00:00+01:00",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/dramatische-personenrettung-in-berlin-146432",
+   "kurzfassung": "Im August 2026 sprang eine Frau bei einem Hochhausbrand in Berlin-Friedrichshain aus dem 11. Obergeschoss in den Korb einer Drehleiter. Im Interview ordnen die Gründer von Drehleiter.info den Fall ein: Ein Sprung soll grundsätzlich verhindert werden, kann bei akuter Lebensgefahr aber letztes Mittel sein.",
+   "region": "national",
+   "kategorie": "Technik"
   },
   {
    "id": "web-duesseldorf-nef-unfall-einsatzfahrt-2026-12",
@@ -242,66 +302,6 @@
    "kurzfassung": "DFV und AGBF bund haben eine überarbeitete, 13-seitige Fachempfehlung zur Zusammenarbeit von Feuerwehr, Polizei und Rettungsdienst bei Lagen wie Amoklauf oder Fahrzeugangriffen veröffentlicht. Sie behandelt Einsatzvorbereitung, Ausbildung, Übungen, Ausrüstung, Einsatzdurchführung und Nachbereitung.",
    "region": "national",
    "kategorie": "Verband"
-  },
-  {
-   "id": "web-ctif-wildfire-lessons-learned-2026-12",
-   "quelle": "web",
-   "titel": "Wildfire Lessons Learned 2026 – From National Experience to European Action",
-   "datum": "2026-12-14T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/wildfire-lessons-learned-2026-national-experience-european-action",
-   "kurzfassung": "Die CTIF-Waldbrandkommission hat 24 Lehren aus der europäischen Waldbrandsaison 2026 veröffentlicht, basierend auf Erfahrungen von Fachleuten aus 13 Ländern. Themen sind u. a. Prävention, Einsatzsicherheit, Luftbrandbekämpfung und europäische Zusammenarbeit.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-fwm-stark-stromversorgungsinseln-kritis-2026-12",
-   "quelle": "web",
-   "titel": "Können Stromversorgungsinseln KRITIS durch einen Blackout bringen?",
-   "datum": "2026-12-14T06:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/koennen-stromversorgungsinseln-kritis-durch-einen-blackout-bringen-146338",
-   "kurzfassung": "Das vom BBK koordinierte Forschungsprojekt StARK (Laufzeit bis 2029, u. a. mit dem THW) untersucht, ob Teile lokaler Stromnetze bei mehrtägigen regionalen Blackouts als Inseln kritische Infrastruktur versorgen können. Ergebnisse sollen Leitfäden und Schulungsmaterial auch für Einsatzorganisationen sein.",
-   "region": "national",
-   "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-bochum-a40-pkw-betriebsgebaeude-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Schwerer Verkehrsunfall auf der A40: Pkw kollidiert mit elektrischem Betriebsgebäude, eine Person eingeklemmt",
-   "datum": "2026-12-13T12:25:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6409237",
-   "kurzfassung": "Auf der A40 bei Bochum-Wattenscheid prallte ein Pkw gegen ein elektrisches Betriebsgebäude und verschob es vom Fundament. Der schwer verletzte Fahrer wurde mit hydraulischem Rettungsgerät befreit; 25 Einsatzkräfte waren vor Ort.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-mg-lkw-lpg-raststaette-cloerbruch-2026-12",
-   "quelle": "web",
-   "titel": "FW-MG: Explosionen und Feuer auf Autobahnraststätte - LKW-Zugmaschine in Vollbrand",
-   "datum": "2026-12-13T08:03:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6409105",
-   "kurzfassung": "Auf der Raststätte Cloerbruch an der A52 brannte in der Nacht eine mit Flüssiggas (LPG) betriebene Lkw-Zugmaschine vollständig aus; ein beschädigter Gastank sorgte für wiederholte Gasflammen. Ein Lkw-Fahrer, der selbst zu löschen versuchte, wurde leicht verletzt.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-wuppertal-atemwegsreizungen-lebensmittelmarkt-2026-12",
-   "quelle": "web",
-   "titel": "FW-W: Atemwegsreizungen nach Aufenthalt in einem Lebensmittelmarkt / 22 Personen vom Rettungsdienst versorgt",
-   "datum": "2026-12-12T20:52:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6409025",
-   "kurzfassung": "In einem Lebensmittelmarkt an der Heckinghauser Straße in Wuppertal klagten Kunden über Atemwegsreizungen; 22 Personen wurden gesichtet, eine kam ins Krankenhaus. Vermutet wird ein unsachgemäßer Reizgaseinsatz, bis zu 70 Einsatzkräfte waren vor Ort (MANV-Lage).",
-   "region": "regional",
-   "kategorie": "Rettungsdienst"
-  },
-  {
-   "id": "web-essen-wohnungsbrand-schoenebeck-todesopfer-2026-12",
-   "quelle": "web",
-   "titel": "FW-E: Wohnungsbrand in einem Mehrfamilienhaus - eine Person verstorben",
-   "datum": "2026-12-12T20:41:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6409020",
-   "kurzfassung": "Bei einem Wohnungsbrand an der Aktienstraße in Essen-Schönebeck fanden Einsatzkräfte eine Person leblos im Brandraum; die übrigen zwölf Betroffenen blieben unverletzt. Die Bewohner waren durch einen ausgelösten Rauchwarnmelder aufmerksam geworden, die Brandursache ermittelt die Polizei.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6408081",
