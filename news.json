@@ -1,8 +1,68 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-22T06:49:49+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 22.12.2026, 06:49",
+ "abgerufen": "2026-12-23T06:50:33+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 23.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-australien-dereel-buschfeuer-2026-12",
+   "quelle": "web",
+   "titel": "Homes lost in fires south of Ballarat in Victoria's west",
+   "datum": "2026-12-22T20:49:08+01:00",
+   "link": "https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092",
+   "kurzfassung": "Bei schnell laufenden Bränden südlich von Ballarat im australischen Bundesstaat Victoria sind Wohnhäuser zerstört worden. In der Spitze waren 300 Feuerwehrleute, 14 Luftfahrzeuge und 130 Fahrzeuge und schwere Maschinen im Einsatz; nächtlicher Regen half, unter Kontrolle war das Feuer laut Bericht noch nicht.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
+  {
+   "id": "web-paderborn-pv-wechselrichter-2026-12",
+   "quelle": "web",
+   "titel": "FW Paderborn: Schwelbrand an Wechselrichter einer Pv-Anlage - Bewohner bleiben unverletzt",
+   "datum": "2026-12-22T18:19:34+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/173646/6415439",
+   "kurzfassung": "In einem Keller in der Paderborner Südstadt kam es an einem Wechselrichter einer neu installierten Photovoltaikanlage zu einem Schwelbrand; die Ursache ist unbekannt. Alle Bewohner verließen das Gebäude unverletzt, die Feuerwehr löschte mit einem Kleinlöschgerät, eine Elektrofachfirma trennte das Gerät vom Netz.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-oberhausen-pkw-gebaeudestuetze-2026-12",
+   "quelle": "web",
+   "titel": "FW-OB: Verkehrsunfall auf der Hermann-Albertz-Straße - PKW prallt gegen Gebäudestütze",
+   "datum": "2026-12-22T12:18:46+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6415208",
+   "kurzfassung": "Nach dem Zusammenstoß zweier Pkw in Oberhausen prallte ein Fahrzeug gegen einen Stützpfeiler vor einem Ladenlokal; eine Frau wurde schwer verletzt, alle vier Beteiligten kamen ins Krankenhaus. Ein Baustatiker stellte nur oberflächliche Schäden am Gebäude fest.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-ctif-gesundheitskommission-neustart-2026-12",
+   "quelle": "web",
+   "titel": "CTIF Firefighters’ Health Commission relaunches with new leadership and focus on Occupational Health Risks",
+   "datum": "2026-12-22T12:00:00+01:00",
+   "link": "https://www.ctif.org/news/ctif-firefighters-health-commission-relaunches-new-leadership-and-focus-occupational-health",
+   "kurzfassung": "Die CTIF-Kommission für Feuerwehrgesundheit stellt sich neu auf und bereitet ein Arbeitsprogramm für 2027 vor, unter anderem zu Herz-Kreislauf-Gesundheit, Schlafstörungen, berufsbedingtem Krebs und psychischer Gesundheit. Als neuer Vorsitzender wurde Ricardo Santos (Portugal) nominiert; die Bestätigung durch das CTIF-Exekutivkomitee steht noch aus.",
+   "region": "international",
+   "kategorie": "Gesundheit"
+  },
+  {
+   "id": "web-eu-hitzeplan-konsultation-2026-12",
+   "quelle": "web",
+   "titel": "European Commission seeks feedback to prepare the European heatwave plan",
+   "datum": "2026-12-22T12:00:00+01:00",
+   "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/european-commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en",
+   "kurzfassung": "Die EU-Kommission sammelt bis 27. Januar 2027 Rückmeldungen für einen europäischen Hitzeplan. Schwerpunkte sind Frühwarnung, Vorbereitung, Anpassung und Kühlung in Städten sowie der Schutz besonders gefährdeter Menschen.",
+   "region": "international",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-neustadt-dosse-lagerhalle-2026-12",
+   "quelle": "web",
+   "titel": "Großbrand in Lagerhalle an Bahnhof gelöscht",
+   "datum": "2026-12-22T07:06:38+01:00",
+   "link": "https://berliner-abendblatt.de/berlin-news/grossbrand-in-lagerhalle-an-bahnhof-geloescht-id359011",
+   "kurzfassung": "Der Großbrand einer Lagerhalle am Bahnhof Neustadt (Dosse) in Brandenburg ist gelöscht; die Arbeiten dauerten von Montagnachmittag bis Dienstag gegen 5 Uhr, unter anderem weil in der Halle gelagerte Kohle brannte. In der Halle befanden sich auch Gasflaschen, Züge wurden zeitweise umgeleitet.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-herdecke-adventskranz-westender-weg-2026-12",
    "quelle": "web",
@@ -10,6 +70,16 @@
    "datum": "2026-12-21T16:05:00+01:00",
    "link": "https://www.presseportal.de/blaulicht/pm/69790/6414719",
    "kurzfassung": "In Herdecke brannte am Sonntagabend ein Adventskranz in einer Wohnung, während die Bewohnerin nicht zu Hause war; Nachbarn bemerkten das Feuer, Rauchmelder hatten ausgelöst. Ein Trupp unter Atemschutz brachte den Kranz ins Freie, es entstand Sachschaden. Präventionsthema: Kerzen nie unbeaufsichtigt lassen, Rauchmelder.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-bedburg-hau-steckdosenleiste-2026-12",
+   "quelle": "web",
+   "titel": "FW-KLE: Steckdosenleiste gerät in Brand - Freiwillige Feuerwehr Bedburg-Hau zu mehreren Einsätzen alarmiert",
+   "datum": "2026-12-21T13:59:09+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116244/6414537",
+   "kurzfassung": "In einer Küche in Bedburg-Hau fing eine Steckdosenleiste Feuer; ein Bewohner löschte den Brand noch vor Eintreffen der Feuerwehr, verletzt wurde niemand. Präventionsthema: Steckdosenleisten nicht überlasten, hintereinanderstecken oder abdecken, beschädigte Leisten aussortieren.",
    "region": "regional",
    "kategorie": "Prävention"
   },
@@ -22,6 +92,16 @@
    "kurzfassung": "Der DFV rät unter anderem, nur zugelassenes Feuerwerk zu verwenden, Blindgänger nicht erneut zu zünden, Balkone freizuräumen und Fenster geschlossen zu halten. Zudem bittet er, Einsatzkräfte nicht mit Feuerwerk zu beschießen oder zu behindern. Gut geeignet für Silvester-Prävention.",
    "region": "national",
    "kategorie": "Prävention"
+  },
+  {
+   "id": "web-dfv-trauer-hans-roesner-2026-12",
+   "quelle": "web",
+   "titel": "Trauer um Hans Rösner",
+   "datum": "2026-12-21T12:00:00+01:00",
+   "link": "https://www.feuerwehrverband.de/trauer-um-hans-roesner/",
+   "kurzfassung": "Der Deutsche Feuerwehrverband trauert um Hans Rösner, der im Alter von 85 Jahren gestorben ist. Er war 20 Jahre lang Landesgeschäftsführer des Landesfeuerwehrverbandes Niedersachsen.",
+   "region": "national",
+   "kategorie": "Verband"
   },
   {
    "id": "web-essen-drei-braende-altendorf-2026-12",
@@ -222,86 +302,6 @@
    "kurzfassung": "In der Nacht zum 16.12. brannte gegen 01:30 Uhr eine Filteranlage eines Industriebetriebs an der Duisburger Straße in Oberhausen; ein Trupp unter Atemschutz löschte den Brand nach rund 90 Minuten. Verletzt wurde niemand, 19 Einsatzkräfte waren rund zwei Stunden im Einsatz.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-usa-wildfire-technology-roadmap-2026-12",
-   "quelle": "web",
-   "titel": "U.S. Wildland Fire Service and U.S. Forest Service Share Vision for Modernizing Wildfire Technology",
-   "datum": "2026-12-15T12:00:00-05:00",
-   "link": "https://www.doi.gov/node/68766",
-   "kurzfassung": "Das US-Innenministerium und der U.S. Forest Service haben eine gemeinsame „Comprehensive Wildfire Technology Roadmap“ vorgestellt. Sie empfiehlt technische Lösungen und Beschaffungsreformen, um Datenintegration, behördenübergreifende Zusammenarbeit und den Zugang der Einsatzkräfte zu moderner Technik zu verbessern.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-dfv-handbuch-zmz-2026-12",
-   "quelle": "web",
-   "titel": "„Handbuch Zivil-Militärische Zusammenarbeit für Feuerwehren“ veröffentlicht",
-   "datum": "2026-12-15T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/handbuch-zivil-militaerische-zusammenarbeit-fuer-feuerwehren-veroeffentlicht/",
-   "kurzfassung": "DFV, AGBF bund und Experten der Bundeswehr haben ein zweiteiliges Handbuch zur Zivil-Militärischen Zusammenarbeit mit Grundlagen und Handlungsempfehlungen für Feuerwehren erstellt. Es steht kostenlos auf feuerwehrverband.de zum Download bereit.",
-   "region": "national",
-   "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-dfv-brandherd-desinformation-2026-12",
-   "quelle": "web",
-   "titel": "Aktiv gegen Fake News im Netz! – Positive Bilanz zum Projekt „Brandherd Desinformation“",
-   "datum": "2026-12-15T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/aktiv-gegen-fake-news-im-netz-positive-bilanz-zum-projekt-brandherd-desinformation/",
-   "kurzfassung": "Das Projekt von CORRECTIV (Reporterfabrik) und Deutscher Jugendfeuerwehr stärkte zwei Jahre lang mit Workshops an sechs Standorten und digitalen Schulungen die Medienkompetenz in Feuerwehren. Die Lehrmaterialien zu Falschbehauptungen, sozialen Netzwerken und KI bleiben kostenfrei verfügbar.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-dfv-rettmobil-2027-ausgebucht-2026-12",
-   "quelle": "web",
-   "titel": "25. RETTmobil in Fulda bereits restlos ausgebucht",
-   "datum": "2026-12-15T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/25-rettmobil-in-fulda-bereits-restlos-ausgebucht/",
-   "kurzfassung": "Die Rettungsdienst-Fachmesse RETTmobil vom 12. bis 14. Mai 2027 in Fulda ist laut DFV bereits vollständig ausgebucht; das Messegelände soll erweitert werden.",
-   "region": "national",
-   "kategorie": "Rettungsdienst"
-  },
-  {
-   "id": "web-fwm-filderhalle-fassadenbrand-2026-12",
-   "quelle": "web",
-   "titel": "Wenn das Feuer in der Fassade sitzt",
-   "datum": "2026-12-15T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/wenn-das-feuer-in-der-fassade-sitzt-146365",
-   "kurzfassung": "Das Feuerwehr-Magazin analysiert den Großbrand der Filderhalle in Leinfelden-Echterdingen vom Juni 2026, bei dem sich das Feuer über die mehrschichtige Gebäudehülle ausbreitete. Einsatzkräfte mussten Fassade und Dach mit Bagger und von Hand öffnen, nach rund acht Stunden war das Feuer aus.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-bochum-buttersaeure-supermarkt-werne-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Chemikalien-Einsatz in einem Supermarkt in Bochum-Werne",
-   "datum": "2026-12-15T00:41:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6410250",
-   "kurzfassung": "Wegen einer unbekannten Flüssigkeit in einem Supermarkt am Werner Hellweg rückten rund 75 Kräfte inklusive ABC-Zug aus; Trupps in Chemikalienschutzanzügen identifizierten Buttersäure. Verletzt wurde niemand, Messungen und Dekontamination dauerten rund vier Stunden.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-nrw-taschenkarte-e-fahrzeuge-2026-12",
-   "quelle": "web",
-   "titel": "Neue Taschenkarte für Einsätze mit E-Fahrzeugen",
-   "datum": "2026-12-14T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/neue-taschenkarte-fuer-einsaetze-mit-e-fahrzeugen-146349",
-   "kurzfassung": "AGBF NRW, IdF NRW und VdF NRW haben eine DIN-A6-Taschenkarte für Einsätze mit batterieelektrischen Pkw, Bussen und Lkw entwickelt, kostenlos im Lernkompass des IdF NRW. Bei thermischen Vorgängen in der Hochvolt-Batterie empfiehlt sie zunächst eine defensive Taktik zum Schutz der Umgebung.",
-   "region": "regional",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-dfv-fachempfehlung-bedrohungslagen-2026-12",
-   "quelle": "web",
-   "titel": "Neue Fachempfehlung zur Zusammenarbeit in der Gefahrenabwehr bei Bedrohungs- und großen Polizeilagen",
-   "datum": "2026-12-14T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/neue-fachempfehlung-zur-zusammenarbeit-in-der-gefahrenabwehr-bei-bedrohungs-und-grossen-polizeilagen/",
-   "kurzfassung": "DFV und AGBF bund haben eine überarbeitete, 13-seitige Fachempfehlung zur Zusammenarbeit von Feuerwehr, Polizei und Rettungsdienst bei Lagen wie Amoklauf oder Fahrzeugangriffen veröffentlicht. Sie behandelt Einsatzvorbereitung, Ausbildung, Übungen, Ausrüstung, Einsatzdurchführung und Nachbereitung.",
-   "region": "national",
-   "kategorie": "Verband"
   },
   {
    "id": "presseportal-6408081",
