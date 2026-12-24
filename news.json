@@ -1,8 +1,68 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-23T06:50:33+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 23.12.2026, 06:50",
+ "abgerufen": "2026-12-24T06:50:07+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 24.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-neuseeland-eyrewell-waldbrand-2026-12",
+   "quelle": "web",
+   "titel": "Canterbury forest fire reignites, major FENZ response underway",
+   "datum": "2026-12-24T06:22:00+01:00",
+   "link": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
+   "kurzfassung": "Im Eyrewell Forest nordwestlich von Christchurch (Neuseeland) ist ein zuvor eingedämmter Waldbrand wieder aufgeflammt und hat sich bei starkem Wind und Hitze über die bisherigen Kontrolllinien ausgebreitet. 18 Löschfahrzeuge und fünf Hubschrauber sind im Einsatz, Gebäude waren laut Feuerwehr nicht bedroht.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
+  {
+   "id": "web-gelsenkirchen-treppenhausbrand-beckhausen-2026-12",
+   "quelle": "web",
+   "titel": "FW-GE: Brand im Treppenhaus",
+   "datum": "2026-12-24T01:11:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116260/6416022",
+   "kurzfassung": "In einem Mehrfamilienhaus in Gelsenkirchen-Beckhausen brannte es am späten Mittwochabend im Treppenhaus; Bewohner machten an Fenstern und auf einem Balkon auf sich aufmerksam. Rund 50 Einsatzkräfte löschten das Feuer und führten die Bewohner ins Freie, ins Krankenhaus musste niemand. Präventionsthema: Verhalten bei verrauchtem Treppenraum.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-ludwigsburg-gaststaettenbrand-schwimmhalle-2026-12",
+   "quelle": "web",
+   "titel": "FW Ludwigsburg: Feuer in einer Gaststätte in der Ludwigsburger Oststadt - rund 50 Personen aus angrenzender Schwimm- und Saunahalle evakuiert",
+   "datum": "2026-12-23T23:33:28+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/183808/6416019",
+   "kurzfassung": "Nach einem Küchenbrand in einer Gaststätte in Ludwigsburg wurden etwa 40 bis 50 Personen aus der angrenzenden Schwimm- und Saunahalle evakuiert und in einer nahen Schule betreut. Eine Person kam ins Krankenhaus; die Feuerwehr Ludwigsburg war mit 50 Kräften im Einsatz.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-bochum-unfall-hauptbahnhof-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Verkehrsunfall mit fünf beteiligten Fahrzeugen am Bochumer Hauptbahnhof: Acht Personen verletzt",
+   "datum": "2026-12-23T23:03:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416018",
+   "kurzfassung": "Bei einem Unfall mit fünf Pkw vor dem Bochumer Hauptbahnhof wurden am Mittwochabend acht Menschen verletzt, sieben leicht und einer mittelschwer. 35 Einsatzkräfte von Feuerwehr, Rettungsdienst und Hilfsorganisationen waren vor Ort.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-doebeln-leschen-lagerhalle-2026-12",
+   "quelle": "web",
+   "titel": "Großeinsatz bei Döbeln: Lagerhalle auf Agrarbetrieb in Flammen – NINA warnt Anwohner",
+   "datum": "2026-12-23T12:28:00+01:00",
+   "link": "https://www.blick.de/mittelsachsen/grosseinsatz-bei-doebeln-lagerhalle-auf-agrarbetrieb-in-flammen-nina-warnt-anwohner-artikel14531387",
+   "kurzfassung": "Im Döbelner Ortsteil Leschen (Sachsen) brannte eine Lagerhalle eines Agrarbetriebs mit Stroh und Futtermitteln; über 100 Kräfte Freiwilliger Feuerwehren waren im Einsatz. Löschwasser kam im Pendelverkehr mit Tanklöschfahrzeugen, wegen des Rauchs warnte die App NINA die Anwohner.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-bochum-dachstuhlbrand-weitmar-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Dachstuhlbrand in Bochum-Weitmar",
+   "datum": "2026-12-23T07:04:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6415482",
+   "kurzfassung": "In Bochum-Weitmar schlugen am frühen Mittwochmorgen Flammen aus dem Dachstuhl eines Wohngebäudes; alle Bewohner hatten es rechtzeitig verlassen, verletzt wurde niemand. Knapp 50 Kräfte waren im Einsatz, nach 30 Minuten war der Brand unter Kontrolle. Die Wohnungen sind vorerst nicht nutzbar.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-australien-dereel-buschfeuer-2026-12",
    "quelle": "web",
@@ -242,66 +302,6 @@
    "kurzfassung": "Der Rat der Stadt Dorsten hat Florian Brandt einstimmig für sechs Jahre zum Leiter der Freiwilligen Feuerwehr bestellt. Er folgt auf Andreas Fischer, der die Wehr seit 2004 führt und am 1. Februar 2027 in den Ruhestand geht.",
    "region": "regional",
    "kategorie": "Personalie"
-  },
-  {
-   "id": "web-fwm-oberhausen-marina-oelsperren-2026-12",
-   "quelle": "web",
-   "titel": "Gekentertes Sportboot verschmutzt Marina – zwei Ölsperren im Einsatz",
-   "datum": "2026-12-16T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/gekentertes-sportboot-verschmutzt-marina-zwei-oelsperren-im-einsatz-146385",
-   "kurzfassung": "In der Marina am AQUApark Oberhausen wurde ein teilweise gesunkenes Sportboot entdeckt, aus dem Kraftstoff, Farben und Lösemittel ins Hafenbecken gelangten. Feuerwehr und Hafenmeister legten zwei Ölsperren aus, um ein Ausbreiten in den Rhein-Herne-Kanal zu verhindern; an Bord war niemand.",
-   "region": "regional",
-   "kategorie": "Umweltschutz"
-  },
-  {
-   "id": "web-fwm-silobrand-leeseringen-co2-2026-12",
-   "quelle": "web",
-   "titel": "Feuerwehr flutet brennendes Silo mit CO₂",
-   "datum": "2026-12-16T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-flutet-brennendes-silo-mit-co%e2%82%82-146390",
-   "kurzfassung": "Ein Feuer im Keller eines Futtermittelwerks in Leeseringen (Kreis Nienburg/Weser) griff auf ein Futtersilo und ein Staubsilo über. Die Feuerwehr flutete das größere Silo mit CO₂, um Glutnester zu ersticken; der Einsatz dauerte über 30 Stunden.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ctif-ehrenamt-arbeitszeitrichtlinie-2026-12",
-   "quelle": "web",
-   "titel": "Civil protection in Europe: it is time to better recognise and protect volunteer firefighters",
-   "datum": "2026-12-16T12:00:00+01:00",
-   "link": "https://ctif.org/news/civil-protection-europe-it-time-better-recognise-and-protect-volunteer-firefighters-and-exempt",
-   "kurzfassung": "CTIF-Vizepräsident Christophe Marshal forderte bei einer Debatte des Europäischen Wirtschafts- und Sozialausschusses, freiwillige Feuerwehrleute von der EU-Arbeitszeitrichtlinie auszunehmen. Zudem plädierte er für eine eigene EU-Richtlinie zur rechtlichen Anerkennung des Ehrenamts im Bevölkerungsschutz.",
-   "region": "international",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-dfv-veranstaltungskalender-2027-2026-12",
-   "quelle": "web",
-   "titel": "DFV-Veranstaltungskalender 2027: Fortbildung, Austausch und Vernetzung",
-   "datum": "2026-12-16T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/dfv-veranstaltungskalender-2027-fortbildung-austausch-und-vernetzung/",
-   "kurzfassung": "Der Deutsche Feuerwehrverband hat seinen Veranstaltungskalender für 2027 mit Fortbildungs- und Vernetzungsangeboten veröffentlicht.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-cams-globale-brandemissionen-tiefstand-2026",
-   "quelle": "web",
-   "titel": "Global fire emissions lowest in 2026 despite intense regional wildfires",
-   "datum": "2026-12-16T12:00:00+01:00",
-   "link": "https://www.ecmwf.int/node/38471",
-   "kurzfassung": "Laut Copernicus-Atmosphärendienst (CAMS) setzten Vegetationsbrände weltweit bis 12. Dezember 2026 rund 1.320 Megatonnen Kohlenstoff frei – der niedrigste Wert im 24-jährigen Datensatz. Trotzdem gab es heftige regionale Brandsaisons, u. a. in Spanien, Frankreich, Kanada und Indonesien.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-ob-brand-filteranlage-industrie-2026-12",
-   "quelle": "web",
-   "titel": "FW-OB: Brand in Filteranlage eines Industriebetriebes",
-   "datum": "2026-12-16T06:30:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6411131",
-   "kurzfassung": "In der Nacht zum 16.12. brannte gegen 01:30 Uhr eine Filteranlage eines Industriebetriebs an der Duisburger Straße in Oberhausen; ein Trupp unter Atemschutz löschte den Brand nach rund 90 Minuten. Verletzt wurde niemand, 19 Einsatzkräfte waren rund zwei Stunden im Einsatz.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6408081",
