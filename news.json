@@ -1,8 +1,78 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-24T06:50:07+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 24.12.2026, 06:50",
+ "abgerufen": "2026-12-25T06:50:16+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 25.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-stuttgart-neugereut-wohnungsbrand-heiligabend-2026-12",
+   "quelle": "web",
+   "titel": "FW Stuttgart: Wohnungsbrand an Heiligabend in einem mehrgeschossigen Wohngebäude - Drei Personen im Gefahrenbereich - Treppenhaus verraucht - Flammen schlagen aus Balkonfenster",
+   "datum": "2026-12-24T22:04:31+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/161590/6416172",
+   "kurzfassung": "In Stuttgart-Neugereut stand an Heiligabend eine Wohnung in einem Mehrfamilienhaus in Brand, die Flammen griffen auf den darüberliegenden Balkon über. Vom Rauch bedrohte Personen auf einem Balkon wurden in Sicherheit gebracht; die Kriminalpolizei ermittelt zur Ursache.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-neuseeland-west-melton-notstand-2026-12",
+   "quelle": "web",
+   "titel": "'Like the apocalypse': Canterbury blaze grows to 2900ha",
+   "datum": "2026-12-24T19:24:44+01:00",
+   "link": "https://www.1news.co.nz/2026/12/25/state-of-emergency-evacuations-as-firefighters-battle-canterbury-blazes/",
+   "kurzfassung": "Ein Vegetationsbrand bei West Melton nahe Christchurch (Neuseeland) ist auf rund 2.900 Hektar angewachsen; für Christchurch und den Distrikt Selwyn gilt der Notstand. Rund 600 Menschen wurden evakuiert, mehrere Häuser zerstört; bis zu 100 Feuerwehrleute, 15 Hubschrauber und zwei Flugzeuge sind im Einsatz.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
+  {
+   "id": "web-essen-werkstattbrand-stauderstrasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-E: Brand im Bürotrakt einer Werkstatt - Aufwendige Entrauchungsmaßnahmen an Heiligabend",
+   "datum": "2026-12-24T16:41:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6416155",
+   "kurzfassung": "In einer Werkstatt an der Essener Stauderstraße brannte es an Heiligabend gegen 14:20 Uhr im Bürotrakt; ein Trupp unter Atemschutz löschte das Feuer schnell, verletzt wurde niemand. Wegen der starken Verrauchung musste der Gebäudekomplex mit mehreren Hochleistungslüftern entraucht werden.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-kleinblittersdorf-adventskranz-wohnhaus-2026-12",
+   "quelle": "web",
+   "titel": "Kleinblittersdorf: Adventskranz löst Brand in einem Wohnhaus aus",
+   "datum": "2026-12-24T16:37:00+01:00",
+   "link": "https://newstime.joyn.de/themen/panorama/kleinblittersdorf-adventskranz-loest-brand-in-einem-wohnhaus-aus-237186",
+   "kurzfassung": "Ein brennender Adventskranz hat nach ersten Erkenntnissen der Feuerwehr an Heiligabend ein Zimmer in einem Zweifamilienhaus in Kleinblittersdorf (Saarland) in Brand gesetzt. Eine Bewohnerin kam vorsorglich ins Krankenhaus, die fünf Bewohner konnten vorerst nicht zurück. Präventionsthema: Kerzen nie unbeaufsichtigt lassen, trockene Kränze entsorgen.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-meerbusch-kuechenbrand-osterath-heiligabend-2026-12",
+   "quelle": "web",
+   "titel": "FW Meerbusch: Zimmerbrand am Heiligabend in Osterath: Vier Personen zur Kontrolle im Krankenhaus",
+   "datum": "2026-12-24T15:38:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116674/6416144",
+   "kurzfassung": "Aus einem Kleinbrand in der Küche entwickelte sich am Morgen des Heiligabends in Meerbusch-Osterath ein Zimmerbrand, der auf Mobiliar und Holzfußboden übergriff. Von sechs Personen im Haus kamen vier mit Verdacht auf Rauchgasvergiftung zur Kontrolle ins Krankenhaus. Präventionsthema: Brandgefahr in der Küche an den Feiertagen.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-metelen-sporthalle-brand-2026-12",
+   "quelle": "web",
+   "titel": "Brennende Sporthalle in Metelen",
+   "datum": "2026-12-24T12:00:00+01:00",
+   "link": "https://www.feuerwehr-steinfurt.de/einsatzberichte/brennende-sporthalle-in-metelen/",
+   "kurzfassung": "In der Nacht zu Heiligabend brannte in Metelen (Kreis Steinfurt) eine Sporthalle; zeitweise waren mehr als 100 Einsatzkräfte vor Ort. Wegen Einsturzgefahr wurde der Innenangriff eingestellt und das Dach abschnittsweise mit einem Bagger abgetragen, um Glutnester zu erreichen.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-weidenberg-reihenhausbrand-heiligabend-2026-12",
+   "quelle": "web",
+   "titel": "Großbrand am Weihnachtsmorgen: Rund 250 Einsatzkräfte bei Gebäudebrand in Weidenberg gefordert",
+   "datum": "2026-12-24T10:56:52+01:00",
+   "link": "https://www.kfv-bayreuth.de/2026/12/grossbrand-am-weihnachtsmorgen-rund-250-einsatzkraefte-bei-gebaeudebrand-in-weidenberg-gefordert",
+   "kurzfassung": "In Weidenberg (Landkreis Bayreuth) brannte am frühen Morgen des 24. Dezember ein Reihenmittelhaus; rund 250 Einsatzkräfte waren zeitweise vor Ort, die Bevölkerung wurde über MoWaS gewarnt. Die Bewohner retteten sich selbst ins Freie, drei Personen wurden leicht verletzt.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-neuseeland-eyrewell-waldbrand-2026-12",
    "quelle": "web",
@@ -232,76 +302,6 @@
    "kurzfassung": "Am 18.12. gegen 19:15 Uhr kam es in der Wuppertaler Nordstadt (Friedrichstraße) im 1. OG eines Mehrfamilienhauses zu einer Verpuffung; eine Person wurde verletzt. Elf Bewohner mussten ihre Wohnungen verlassen, das Haus ist vorerst unbewohnbar.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-mg-radfahrerin-toedlich-rheydter-strasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-MG: Verkehrsunfall mit tödlich verletzter Radfahrerin",
-   "datum": "2026-12-18T20:23:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6413419",
-   "kurzfassung": "In Mönchengladbach wurde am 18.12. gegen 14 Uhr an der Kreuzung Fliethstraße/Rheydter Straße eine 20-jährige Radfahrerin bei einem Zusammenstoß mit einem Pkw tödlich verletzt. Die Polizei ermittelt zur Unfallursache.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-fwm-sprung-drehleiterkorb-berlin-2026-12",
-   "quelle": "web",
-   "titel": "Dramatische Personenrettung in Berlin",
-   "datum": "2026-12-18T12:00:00+01:00",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/dramatische-personenrettung-in-berlin-146432",
-   "kurzfassung": "Im August 2026 sprang eine Frau bei einem Hochhausbrand in Berlin-Friedrichshain aus dem 11. Obergeschoss in den Korb einer Drehleiter. Im Interview ordnen die Gründer von Drehleiter.info den Fall ein: Ein Sprung soll grundsätzlich verhindert werden, kann bei akuter Lebensgefahr aber letztes Mittel sein.",
-   "region": "national",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-duesseldorf-nef-unfall-einsatzfahrt-2026-12",
-   "quelle": "web",
-   "titel": "FW-D: Verkehrsunfall auf Einsatzfahrt - Einsatzfahrzeug kollidiert mit PKW",
-   "datum": "2026-12-17T20:09:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115876/6412690",
-   "kurzfassung": "Ein Notarzteinsatzfahrzeug der Feuerwehr Düsseldorf stieß am 17.12. gegen 15:40 Uhr am Mörsenbroicher Ei auf Einsatzfahrt mit einem Pkw zusammen; eine Person aus dem Pkw wurde leicht verletzt, die drei Insassen des NEF blieben unverletzt. Ein anderes NEF übernahm den ursprünglichen Einsatz.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-herdecke-forstunfall-endertal-2026-12",
-   "quelle": "web",
-   "titel": "FW-EN: Forstunfall im Endertal: Zwei Schwerverletzte nach aufwendiger Rettung im unwegsamen Gelände",
-   "datum": "2026-12-17T16:55:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/69790/6412664",
-   "kurzfassung": "Bei Forstarbeiten in Herdecke wurden zwei Männer (32 und 55) von einem Baum getroffen und schwer verletzt; die Feuerwehr sicherte einen absturzgefährdeten Baum mit der Seilwinde und rettete einen Patienten per Schleifkorb aus einem Abhang. Er wurde mit „Christoph Dortmund“ in eine Bochumer Klinik geflogen.",
-   "region": "regional",
-   "kategorie": "Technische Rettung"
-  },
-  {
-   "id": "web-dfv-zehn-tipps-weihnachten-2026-12",
-   "quelle": "web",
-   "titel": "Deutscher Feuerwehrverband gibt zehn Tipps für ein sicheres Weihnachtsfest",
-   "datum": "2026-12-17T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/deutscher-feuerwehrverband-gibt-zehn-tipps-fuer-ein-sicheres-weihnachtsfest/",
-   "kurzfassung": "Der DFV rät u. a., Kerzen nie unbeaufsichtigt brennen zu lassen, Abstand zu Geschenkpapier und Vorhängen zu halten, Baumkerzen rechtzeitig zu löschen und nur Lichterketten mit VDE-Prüfsiegel zu nutzen. Rauchwarnmelder und bereitgestellte Löschmittel senken das Risiko; im Brandfall Tür schließen, Wohnung verlassen, 112 wählen.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-dfv-bbe-positionspapier-zivilgesellschaft-2026-12",
-   "quelle": "web",
-   "titel": "DFV zeichnet BBE-Positionspapier „Zivilgesellschaft stärken – Jetzt!“ mit",
-   "datum": "2026-12-17T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/dfv-zeichnet-bbe-positionspapier-zivilgesellschaft-staerken-jetzt-mit/",
-   "kurzfassung": "Der Deutsche Feuerwehrverband unterstützt ein Positionspapier gegen Mittelkürzungen bei Bundesprogrammen wie „Demokratie leben!“, die auch die Deutsche Jugendfeuerwehr betreffen. Gefordert werden die Förderung bestehender Strukturen, Bürokratieabbau und eine langfristige Absicherung des Ehrenamts.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-dorsten-wechsel-leitung-brandt-2026-12",
-   "quelle": "web",
-   "titel": "FW-Dorsten: Wechsel an der Spitze der Feuerwehr Dorsten: Florian Brandt folgt auf Andreas Fischer",
-   "datum": "2026-12-16T17:19:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116242/6411870",
-   "kurzfassung": "Der Rat der Stadt Dorsten hat Florian Brandt einstimmig für sechs Jahre zum Leiter der Freiwilligen Feuerwehr bestellt. Er folgt auf Andreas Fischer, der die Wehr seit 2004 führt und am 1. Februar 2027 in den Ruhestand geht.",
-   "region": "regional",
-   "kategorie": "Personalie"
   },
   {
    "id": "presseportal-6408081",
