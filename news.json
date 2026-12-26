@@ -1,8 +1,68 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-25T06:50:16+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 25.12.2026, 06:50",
+ "abgerufen": "2026-12-26T06:50:38+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 26.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-bochum-raclette-querenburg-weitmar-2026-12",
+   "quelle": "web",
+   "titel": "FW-BO: Zwei Brandeinsätze am ersten Weihnachtsfeiertag: Feuerwehr Bochum rettet fünf Menschen aus verrauchten Gebäuden",
+   "datum": "2026-12-25T21:04:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416312",
+   "kurzfassung": "In Bochum-Weitmar geriet am ersten Weihnachtsfeiertag ein Raclettegrill in Brand, die Flammen griffen auf den Tisch über; vier Personen wurden aus dem Gebäude gebracht. Fast zeitgleich holte die Feuerwehr in Querenburg eine Person aus einem Haus, in dem Essen angebrannt war; niemand musste ins Krankenhaus. Präventionsthema: Raclette und Herd nie unbeaufsichtigt lassen, Rauchmelder.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-juelich-explosion-wohnhaus-heiligabend-2026-12",
+   "quelle": "web",
+   "titel": "Nach Explosion in Wohnhaus in Jülich: Landrat rechnet nicht mehr mit Rettung",
+   "datum": "2026-12-25T19:09:00+01:00",
+   "link": "https://de.nachrichten.yahoo.com/verletzte-explosion-wohnhaus-j%C3%BClich-weiterer-095745863.html",
+   "kurzfassung": "Bei einer Explosion in einem Einfamilienhaus in Jülich (Kreis Düren) wurde an Heiligabend gegen 15 Uhr eine Frau verletzt, eine weitere Person wird vermisst; der Landrat rechnet nicht mehr damit, sie lebend zu finden. Das Gebäude ist nicht betretbar und soll von oben nach unten abgetragen werden, die Ursache ist unklar (Stand 25.12.2026).",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-frankfurt-dornbusch-weihnachtsbaum-2026-12",
+   "quelle": "web",
+   "titel": "Weihnachtsbaum brennt in Frankfurt: Drei Menschen leicht verletzt",
+   "datum": "2026-12-25T12:34:00+01:00",
+   "link": "https://frankfurt.t-online.de/region/frankfurt-am-main/id_101592306/weihnachtsbaum-brennt-in-frankfurt-drei-menschen-leicht-verletzt.html",
+   "kurzfassung": "Am späten Heiligabend brannte ein Reihenhaus in Frankfurt-Dornbusch, vermutlich hatte ein Weihnachtsbaum Feuer gefangen. Zwei Bewohner und eine Nachbarin wurden bei Löschversuchen leicht verletzt. Präventionsthema: Brandgefahr durch Weihnachtsbäume, sich nicht durch eigene Löschversuche gefährden.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-paderborn-zimmerbrand-linnebornweg-2026-12",
+   "quelle": "web",
+   "titel": "FW Paderborn: Zimmerbrand mit Menschenleben in Gefahr in Paderborn",
+   "datum": "2026-12-25T11:54:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/173646/6416277",
+   "kurzfassung": "Bei einem Zimmerbrand in einem Mehrparteienhaus in Paderborn ist am Morgen des ersten Weihnachtsfeiertags ein Bewohner der Brandwohnung ums Leben gekommen. Die Feuerwehr rettete acht Personen und führte acht weitere durch das entrauchte Treppenhaus ins Freie; rund 70 Kräfte waren im Einsatz, die Kriminalpolizei ermittelt zur Ursache.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-wiesbaden-weihnachtsbilanz-adventskranz-2026-12",
+   "quelle": "web",
+   "titel": "Unruhige Weihnachten für Wiesbadens Blaulichtfamilie: 168 Rettungsdiensteinsätze, brennender Adventskranz und Wasserschaden",
+   "datum": "2026-12-25T11:01:00+01:00",
+   "link": "https://wiesbadenaktuell.de/2026/12/25/unruhige-weihnachten-fuer-wiesbadens-blaulichtfamilie-168-rettungsdiensteinsaetze-brennender-adventskranz-und-wasserschaden/",
+   "kurzfassung": "Von Heiligabend, 7 Uhr, bis zum Morgen des ersten Weihnachtsfeiertags zählte der Rettungsdienst in Wiesbaden 168 Einsätze, die Feuerwehr rückte achtmal zu möglichen Bränden aus, darunter ein brennender Adventskranz. Die Feuerwehr warnt vor ausgetrockneten Kränzen und Bäumen.",
+   "region": "national",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-moenchengladbach-heimrauchmelder-neuwerk-2026-12",
+   "quelle": "web",
+   "titel": "FW-MG: Heimrauchmelder verhindern Schlimmeres - Feuerwehr löscht Glutnest in Einfamilienhaus",
+   "datum": "2026-12-25T08:01:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416216",
+   "kurzfassung": "Rauchmelder weckten am frühen Morgen des ersten Weihnachtsfeiertags die Bewohner eines Einfamilienhauses in Mönchengladbach-Neuwerk; die Feuerwehr löschte ein Glutnest an einem Holzbalken. Ein Bewohner erlitt bei eigenen Löschversuchen eine leichte Rauchgasvergiftung. Präventionsthema: Rauchmelder retten Leben.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
   {
    "id": "web-stuttgart-neugereut-wohnungsbrand-heiligabend-2026-12",
    "quelle": "web",
@@ -234,74 +294,14 @@
    "kategorie": "Verband"
   },
   {
-   "id": "web-essen-drei-braende-altendorf-2026-12",
+   "id": "web-fireworld-christbaumbrand-tipps-2026-12",
    "quelle": "web",
-   "titel": "FW-E: Drei Brände innerhalb von 24 Stunden - Wohnhaus in Altendorf vorerst unbewohnbar",
-   "datum": "2026-12-21T07:47:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6413944",
-   "kurzfassung": "Die Feuerwehr Essen löschte binnen rund 24 Stunden eine brennende Tischdekoration in Schonnebeck, einen Kellerbrand in Altendorf und einen Küchenbrand in einer Dachgeschosswohnung in Borbeck. Die Bewohner hatten ihre Wohnungen jeweils vor Eintreffen der Einsatzkräfte verlassen; das Haus in Altendorf ist vorerst unbewohnbar.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-wuppertal-mfh-brand-nachbarn-retten-2026-12",
-   "quelle": "web",
-   "titel": "FW-W: Brand in Mehrfamilienhaus - Zwei Personen durch Nachbarn gerettet",
-   "datum": "2026-12-20T14:17:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413843",
-   "kurzfassung": "In einer Wohnung an der Leipziger Straße in Wuppertal gerieten Einrichtungsgegenstände in Brand; Nachbarn retteten zwei Personen, die die Wohnung nicht selbst verlassen konnten, noch vor Eintreffen der Feuerwehr. Sechs Personen wurden vom Rettungsdienst untersucht, niemand musste ins Krankenhaus.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ctif-gefahrgutkommission-cern-2026-12",
-   "quelle": "web",
-   "titel": "CTIF Hazardous Materials Commission Addressed Emerging Risks and Strengthens International Cooperation at CERN",
-   "datum": "2026-12-20T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/ctif-hazardous-materials-commission-addressed-emerging-risks-and-strengthens-international",
-   "kurzfassung": "Die CTIF-Gefahrgutkommission berichtet über ihr 68. Treffen im Oktober 2026 bei der CERN-Feuerwehr mit Vertretern aus zwölf europäischen Ländern. Themen waren unter anderem Lithium-Ionen-Batteriebrände, illegale Drogenlabore, radiologische Lagen und PFAS in Schutzkleidung.",
+   "titel": "Christbaumbrand: Die größte Gefahr lauert nach Weihnachten → Tipps und Videos",
+   "datum": "2026-12-21T12:00:00+01:00",
+   "link": "https://www.fireworld.at/2026/12/21/christbaumbrand-die-groesste-gefahr-lauert-nach-weihnachten-%E2%86%92-tipps-und-videos/",
+   "kurzfassung": "Das österreichische Portal Fireworld weist darauf hin, dass die Brandgefahr durch austrocknende Christbäume bis zum Dreikönigstag stark ansteigt. Empfohlen werden Ständer mit Wasser, Abstand zu Heizkörpern und Vorhängen, LED-Lichterketten und geprüfte Rauchmelder.",
    "region": "international",
-   "kategorie": "Gefahrgut"
-  },
-  {
-   "id": "web-ctif-leitfaden-feuerwachen-gentilleau-2026-12",
-   "quelle": "web",
-   "titel": "CTIF veteran Michel Gentilleau contributes to a reference guide for modern fire station design",
-   "datum": "2026-12-20T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/ctif-veteran-michel-gentilleau-contributes-reference-guide-modern-fire-station-design-his-last",
-   "kurzfassung": "Ein neues französischsprachiges Fachbuch behandelt Planung, Bau und Sanierung von Feuerwachen und Ausbildungszentren, einschließlich des Schutzes vor giftigem Brandrauch. Mitautor ist der langjährige CTIF-Mitarbeiter Michel Gentilleau, das Vorwort stammt unter anderem von CTIF-Präsident Milan Dubravac.",
-   "region": "international",
-   "kategorie": "Technik"
-  },
-  {
-   "id": "web-bottrop-adventskranz-passantin-2026-12",
-   "quelle": "web",
-   "titel": "FW-BOT: Brennender Adventskranz - Passantin greift rechtzeitig ein",
-   "datum": "2026-12-19T21:53:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413605",
-   "kurzfassung": "In einer Wohnung in Bottrop-Kirchhellen löste ein brennender Adventskranz den Rauchwarnmelder aus; eine Passantin erstickte die Flammen mit einer Decke, brachte die Bewohnerin ins Freie und alarmierte die Feuerwehr. Präventionshinweis: Kerzen nie unbeaufsichtigt brennen lassen – Rauchmelder retten Leben.",
-   "region": "regional",
    "kategorie": "Prävention"
-  },
-  {
-   "id": "web-essen-kellerbrand-steele-todesopfer-2026-12",
-   "quelle": "web",
-   "titel": "FW-E: Kellerbrand in Essen Steele - Eine Person verstorben",
-   "datum": "2026-12-19T09:28:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6413488",
-   "kurzfassung": "Ein ausgelöster Rauchwarnmelder alarmierte die Feuerwehr zu einem Einfamilienhaus am Äbtissinsteig in Essen-Steele; im Keller fanden die Einsatzkräfte eine Person, für die jede Hilfe zu spät kam. Rund 50 Einsatzkräfte waren etwa 90 Minuten im Einsatz, die Polizei ermittelt zur Brandursache.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-wuppertal-verpuffung-friedrichstrasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-W: Verpuffung in einem Mehrfamilienhaus mit einer verletzten Person und Gebäudeschaden",
-   "datum": "2026-12-18T21:13:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413426",
-   "kurzfassung": "Am 18.12. gegen 19:15 Uhr kam es in der Wuppertaler Nordstadt (Friedrichstraße) im 1. OG eines Mehrfamilienhauses zu einer Verpuffung; eine Person wurde verletzt. Elf Bewohner mussten ihre Wohnungen verlassen, das Haus ist vorerst unbewohnbar.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6408081",
