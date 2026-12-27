@@ -1,8 +1,58 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-26T06:50:38+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 26.12.2026, 06:50",
+ "abgerufen": "2026-12-27T06:51:01+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 27.12.2026, 06:51",
  "eintraege": [
+  {
+   "id": "web-mainz-gonsenheim-rauchwarnmelder-2026-12",
+   "quelle": "web",
+   "titel": "FW Mainz: Wohnungsbrand in Mainz-Gonsenheim - Bewohner durch Rauchwarnmelder rechtzeitig gewarnt",
+   "datum": "2026-12-27T05:17:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/171463/6416470",
+   "kurzfassung": "In Mainz-Gonsenheim warnte ein Rauchwarnmelder am frühen Sonntagmorgen zwei Bewohner vor einem Wohnungsbrand; sie konnten sich rechtzeitig in Sicherheit bringen und kamen mit Verdacht auf Rauchgasvergiftung vorsorglich ins Krankenhaus. Das Feuer war beim Eintreffen der Feuerwehr bereits mit einem Pulverlöscher gelöscht, die Ursache ist unklar. Gut geeignet für das Thema Rauchmelder.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-calw-weltenschwann-lagerhalle-2026-12",
+   "quelle": "web",
+   "titel": "KFV-CW: Brand in Lagerhalle / Feuerwehr verhindert Übergreifen auf Wohnhaus/ Öltank erschwert Löscharbeiten",
+   "datum": "2026-12-26T22:27:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116896/6416446",
+   "kurzfassung": "In Calw-Weltenschwann (Baden-Württemberg) brannten am zweiten Weihnachtsfeiertag Fahrzeuge in und vor der Lagerhalle eines Elektrotechnikbetriebs; ein Übergreifen auf das Wohnhaus wurde verhindert. Ein geborstener Öltank verunreinigte das Löschwasser, ein Feuerwehrmann wurde leicht verletzt; im Einsatz waren 80 Feuerwehrkräfte.",
+   "region": "national",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-oesterreich-taufkirchen-pram-gewerbeobjekt-2026-12",
+   "quelle": "web",
+   "titel": "Oö: Nächtlicher Großbrand eines Gewerbeobjektes in Taufkirchen an der Pram",
+   "datum": "2026-12-26T11:24:34+01:00",
+   "link": "https://www.fireworld.at/2026/12/26/ooe-naechtlicher-grossbrand-eines-gewerbeobjektes-in-taufkirchen-an-der-pram/",
+   "kurzfassung": "In Taufkirchen an der Pram (Oberösterreich) bekämpften 112 Einsatzkräfte von sieben Feuerwehren in der Nacht zum 26. Dezember einen Gebäudebrand im Außenangriff. Ein Übergreifen auf Nachbarobjekte wurde verhindert, verletzt wurde niemand; das Gebäude wurde laut Polizei zerstört.",
+   "region": "international",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-dortmund-zimmerbrand-schulte-heuthaus-2026-12",
+   "quelle": "web",
+   "titel": "FW-DO: Zimmerbrand in Mehrfamilienhaus",
+   "datum": "2026-12-26T11:23:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115869/6416393",
+   "kurzfassung": "Bei einem Zimmerbrand in einem Dortmunder Mehrfamilienhaus bemerkte ein 13-Jähriger die Hilferufe eines Nachbarn und warnte die übrigen Bewohner. Die Feuerwehr rettete eine Person über die Drehleiter, zwei Anwohner wurden vorsorglich untersucht; rund 40 Einsatzkräfte waren vor Ort. Gut geeignet für das Thema richtiges Verhalten im Brandfall.",
+   "region": "regional",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-brasilien-porto-belo-seniorenheim-2026-12",
+   "quelle": "web",
+   "titel": "At least 14 people killed in retirement home fire in southern Brazil",
+   "datum": "2026-12-26T08:30:35+01:00",
+   "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+   "kurzfassung": "Bei einem Brand in einem Seniorenheim in Porto Belo im Süden Brasiliens sind am ersten Weihnachtsfeiertag mindestens 14 Menschen gestorben, acht weitere wurden verletzt. Die Ursache wird noch untersucht; Präsident Lula forderte landesweite Sicherheitskontrollen in Seniorenheimen.",
+   "region": "international",
+   "kategorie": "Brand"
+  },
   {
    "id": "web-bochum-raclette-querenburg-weitmar-2026-12",
    "quelle": "web",
@@ -214,6 +264,16 @@
    "kategorie": "Einsatz"
   },
   {
+   "id": "web-duesseldorf-silvester-feuerwerk-regeln-2026-12",
+   "quelle": "web",
+   "titel": "Ordnungsamt und Feuerwehr: Feuerwerk nur Silvester und Neujahr zünden",
+   "datum": "2026-12-22T12:28:21+01:00",
+   "link": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/ordnungsamt-und-feuerwehr-feuerwerk-nur-silvester-und-neujahr-zuenden-3",
+   "kurzfassung": "Die Stadt Düsseldorf erinnert daran, dass Feuerwerk nur am 31. Dezember und 1. Januar gezündet werden darf. Die Feuerwehr rät zu zugelassenem Feuerwerk und acht Metern Abstand; Blindgänger nicht nachzünden, Balkone freiräumen und Fenster schließen. Gut geeignet für Silvester-Prävention.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
    "id": "web-oberhausen-pkw-gebaeudestuetze-2026-12",
    "quelle": "web",
    "titel": "FW-OB: Verkehrsunfall auf der Hermann-Albertz-Straße - PKW prallt gegen Gebäudestütze",
@@ -242,66 +302,6 @@
    "kurzfassung": "Die EU-Kommission sammelt bis 27. Januar 2027 Rückmeldungen für einen europäischen Hitzeplan. Schwerpunkte sind Frühwarnung, Vorbereitung, Anpassung und Kühlung in Städten sowie der Schutz besonders gefährdeter Menschen.",
    "region": "international",
    "kategorie": "Bevölkerungsschutz"
-  },
-  {
-   "id": "web-neustadt-dosse-lagerhalle-2026-12",
-   "quelle": "web",
-   "titel": "Großbrand in Lagerhalle an Bahnhof gelöscht",
-   "datum": "2026-12-22T07:06:38+01:00",
-   "link": "https://berliner-abendblatt.de/berlin-news/grossbrand-in-lagerhalle-an-bahnhof-geloescht-id359011",
-   "kurzfassung": "Der Großbrand einer Lagerhalle am Bahnhof Neustadt (Dosse) in Brandenburg ist gelöscht; die Arbeiten dauerten von Montagnachmittag bis Dienstag gegen 5 Uhr, unter anderem weil in der Halle gelagerte Kohle brannte. In der Halle befanden sich auch Gasflaschen, Züge wurden zeitweise umgeleitet.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-herdecke-adventskranz-westender-weg-2026-12",
-   "quelle": "web",
-   "titel": "FW-EN: Brennender Adventskranz: Feuerwehr mit mehreren Einsätzen am Wochenende",
-   "datum": "2026-12-21T16:05:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/69790/6414719",
-   "kurzfassung": "In Herdecke brannte am Sonntagabend ein Adventskranz in einer Wohnung, während die Bewohnerin nicht zu Hause war; Nachbarn bemerkten das Feuer, Rauchmelder hatten ausgelöst. Ein Trupp unter Atemschutz brachte den Kranz ins Freie, es entstand Sachschaden. Präventionsthema: Kerzen nie unbeaufsichtigt lassen, Rauchmelder.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-bedburg-hau-steckdosenleiste-2026-12",
-   "quelle": "web",
-   "titel": "FW-KLE: Steckdosenleiste gerät in Brand - Freiwillige Feuerwehr Bedburg-Hau zu mehreren Einsätzen alarmiert",
-   "datum": "2026-12-21T13:59:09+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116244/6414537",
-   "kurzfassung": "In einer Küche in Bedburg-Hau fing eine Steckdosenleiste Feuer; ein Bewohner löschte den Brand noch vor Eintreffen der Feuerwehr, verletzt wurde niemand. Präventionsthema: Steckdosenleisten nicht überlasten, hintereinanderstecken oder abdecken, beschädigte Leisten aussortieren.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-dfv-zehn-tipps-jahreswechsel-2026-12",
-   "quelle": "web",
-   "titel": "Deutscher Feuerwehrverband gibt zehn Sicherheitstipps zum Jahreswechsel",
-   "datum": "2026-12-21T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/deutscher-feuerwehrverband-gibt-zehn-sicherheitstipps-zum-jahreswechsel/",
-   "kurzfassung": "Der DFV rät unter anderem, nur zugelassenes Feuerwerk zu verwenden, Blindgänger nicht erneut zu zünden, Balkone freizuräumen und Fenster geschlossen zu halten. Zudem bittet er, Einsatzkräfte nicht mit Feuerwerk zu beschießen oder zu behindern. Gut geeignet für Silvester-Prävention.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-dfv-trauer-hans-roesner-2026-12",
-   "quelle": "web",
-   "titel": "Trauer um Hans Rösner",
-   "datum": "2026-12-21T12:00:00+01:00",
-   "link": "https://www.feuerwehrverband.de/trauer-um-hans-roesner/",
-   "kurzfassung": "Der Deutsche Feuerwehrverband trauert um Hans Rösner, der im Alter von 85 Jahren gestorben ist. Er war 20 Jahre lang Landesgeschäftsführer des Landesfeuerwehrverbandes Niedersachsen.",
-   "region": "national",
-   "kategorie": "Verband"
-  },
-  {
-   "id": "web-fireworld-christbaumbrand-tipps-2026-12",
-   "quelle": "web",
-   "titel": "Christbaumbrand: Die größte Gefahr lauert nach Weihnachten → Tipps und Videos",
-   "datum": "2026-12-21T12:00:00+01:00",
-   "link": "https://www.fireworld.at/2026/12/21/christbaumbrand-die-groesste-gefahr-lauert-nach-weihnachten-%E2%86%92-tipps-und-videos/",
-   "kurzfassung": "Das österreichische Portal Fireworld weist darauf hin, dass die Brandgefahr durch austrocknende Christbäume bis zum Dreikönigstag stark ansteigt. Empfohlen werden Ständer mit Wasser, Abstand zu Heizkörpern und Vorhängen, LED-Lichterketten und geprüfte Rauchmelder.",
-   "region": "international",
-   "kategorie": "Prävention"
   },
   {
    "id": "presseportal-6408081",
