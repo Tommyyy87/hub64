@@ -1,8 +1,88 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-27T06:51:01+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 27.12.2026, 06:51",
+ "abgerufen": "2026-12-28T06:50:14+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 28.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-oberhausen-wohnmobil-siepmannstrasse-2026-12",
+   "quelle": "web",
+   "titel": "FW-OB: Wohnmobil und Pkw in Vollbrand - Feuerwehr verhindert Übergreifen auf Wohnhaus",
+   "datum": "2026-12-28T06:36:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6416748",
+   "kurzfassung": "In Oberhausen brannten am frühen Montagmorgen ein Wohnmobil und ein Pkw vor einer Doppelhaushälfte; durch die Hitze barsten Fensterscheiben, ein Übergreifen auf das Wohnhaus wurde verhindert. Verletzt wurde niemand, zwei Wohnhäuser sind derzeit nicht bewohnbar, die Polizei ermittelt zur Ursache.",
+   "region": "regional",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-brasilien-rio-meier-feuerwehrleute-2026-12",
+   "quelle": "web",
+   "titel": "Two Rio Firefighters Die Fighting Store Fire",
+   "datum": "2026-12-28T05:02:18+01:00",
+   "link": "https://www.riotimesonline.com/two-rio-firefighters-die-fighting-store-fire/",
+   "kurzfassung": "Beim Brand im Untergeschoss eines Haushaltswarengeschäfts in Rio de Janeiro (Stadtteil Méier) kamen am 27. Dezember zwei Feuerwehrleute ums Leben, ein dritter wurde verletzt. Laut Bericht herrschten starke Hitze und Nullsicht; die Polizei ermittelt wegen Brandstiftung.",
+   "region": "international",
+   "kategorie": "Einsatzkräfte"
+  },
+  {
+   "id": "web-moenchengladbach-adventskranz-bettrath-2026-12",
+   "quelle": "web",
+   "titel": "FW-MG: Brennender Adventskranz in einer Wohnung",
+   "datum": "2026-12-27T20:16:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416725",
+   "kurzfassung": "In einem Mehrfamilienhaus in Mönchengladbach-Bettrath-Hoven geriet am Sonntagmorgen ein Adventskranz in Brand; ein Trupp unter Atemschutz löschte das Feuer, verletzt wurde niemand. Die Feuerwehr warnt vor trockenen Kränzen und unbeaufsichtigten Kerzen – gut geeignet für das Thema Kerzen und Adventskranz.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-geestland-alfstedt-stall-tierrettung-2026-12",
+   "quelle": "web",
+   "titel": "FW Geestland: Brand auf landwirtschaftlichem Anwesen: Feuerwehr bringt rund 100 Tiere in Sicherheit",
+   "datum": "2026-12-27T19:48:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/182355/6416722",
+   "kurzfassung": "In Geestland-Alfstedt (Niedersachsen) brannte ein Teleskoplader unter dem Vordach eines Stallgebäudes. Einsatzkräfte brachten rund 100 Kälber und Jungtiere in Sicherheit; Menschen und Tiere blieben unverletzt, etwa 80 Kräfte waren im Einsatz.",
+   "region": "national",
+   "kategorie": "Tierrettung"
+  },
+  {
+   "id": "web-reutlingen-balkonbrand-2026-12",
+   "quelle": "web",
+   "titel": "FW Reutlingen: Balkonbrand - Brandausbreitung auf Wohnung verhindert",
+   "datum": "2026-12-27T15:30:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/183120/6416705",
+   "kurzfassung": "In Reutlingen (Baden-Württemberg) brannte es auf einem Balkon im zweiten Obergeschoss; die Feuerwehr verhinderte ein Übergreifen auf die Wohnung, verletzt wurde niemand. Die Ursache ist noch unbekannt. Vor Silvester ein Anlass für den Hinweis, Balkone von brennbaren Gegenständen freizuräumen.",
+   "region": "national",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-dresden-weihnachtsbilanz-2026-12",
+   "quelle": "web",
+   "titel": "FW Dresden: Informationen zum Einsatzgeschehen der Feuerwehr Dresden an den Weihnachtstagen 2026",
+   "datum": "2026-12-27T11:52:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/154636/6416626",
+   "kurzfassung": "Die Feuerwehr Dresden rückte vom 24. bis 26. Dezember zu 14 Bränden aus, knapp 40 Prozent weniger als im Vorjahr; der Rettungsdienst wurde 699-mal alarmiert. Unter anderem wurde ein Bewohner bei einem Pfannenbrand leicht verletzt, in einem Hochhauskeller brannten mehrere Fahrräder.",
+   "region": "national",
+   "kategorie": "Bilanz"
+  },
+  {
+   "id": "web-oberhausen-weihnachtsbilanz-2026-12",
+   "quelle": "web",
+   "titel": "FW-OB: Weihnachtsbilanz der Feuerwehr Oberhausen - Rettungsdienst deutlich häufiger im Einsatz",
+   "datum": "2026-12-27T11:30:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6416615",
+   "kurzfassung": "Die Feuerwehr Oberhausen zählte vom 24. bis 26. Dezember 191 Rettungsdiensteinsätze (Vorjahr: 146) und zehn Hilfeleistungen. An Heiligabend schlugen in Alstaden CO-Warngeräte an, das Gebäude wurde geräumt und eine Gasfreisetzung an der Heizungsanlage festgestellt – Anknüpfungspunkt für das Thema Kohlenmonoxid.",
+   "region": "regional",
+   "kategorie": "Bilanz"
+  },
+  {
+   "id": "web-bergisch-gladbach-pizzeria-hebborn-2026-12",
+   "quelle": "web",
+   "titel": "FW-GL: Feuer in einer Pizzeria in Bergisch Gladbach-Hebborn - Feuerwehr rettet zwei Menschen über eine Drehleiter",
+   "datum": "2026-12-27T10:02:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116240/6416573",
+   "kurzfassung": "In Bergisch Gladbach-Hebborn brannte am frühen Sonntagmorgen eine Pizzeria im Erdgeschoss eines Wohn- und Geschäftshauses. Zwei Menschen wurden aus dem ersten Obergeschoss über die Drehleiter gerettet und blieben unverletzt; die Polizei hat die Brandstelle beschlagnahmt.",
+   "region": "regional",
+   "kategorie": "Brand"
+  },
   {
    "id": "web-mainz-gonsenheim-rauchwarnmelder-2026-12",
    "quelle": "web",
@@ -222,86 +302,6 @@
    "kurzfassung": "Bei einem Unfall mit fünf Pkw vor dem Bochumer Hauptbahnhof wurden am Mittwochabend acht Menschen verletzt, sieben leicht und einer mittelschwer. 35 Einsatzkräfte von Feuerwehr, Rettungsdienst und Hilfsorganisationen waren vor Ort.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-doebeln-leschen-lagerhalle-2026-12",
-   "quelle": "web",
-   "titel": "Großeinsatz bei Döbeln: Lagerhalle auf Agrarbetrieb in Flammen – NINA warnt Anwohner",
-   "datum": "2026-12-23T12:28:00+01:00",
-   "link": "https://www.blick.de/mittelsachsen/grosseinsatz-bei-doebeln-lagerhalle-auf-agrarbetrieb-in-flammen-nina-warnt-anwohner-artikel14531387",
-   "kurzfassung": "Im Döbelner Ortsteil Leschen (Sachsen) brannte eine Lagerhalle eines Agrarbetriebs mit Stroh und Futtermitteln; über 100 Kräfte Freiwilliger Feuerwehren waren im Einsatz. Löschwasser kam im Pendelverkehr mit Tanklöschfahrzeugen, wegen des Rauchs warnte die App NINA die Anwohner.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-bochum-dachstuhlbrand-weitmar-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Dachstuhlbrand in Bochum-Weitmar",
-   "datum": "2026-12-23T07:04:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6415482",
-   "kurzfassung": "In Bochum-Weitmar schlugen am frühen Mittwochmorgen Flammen aus dem Dachstuhl eines Wohngebäudes; alle Bewohner hatten es rechtzeitig verlassen, verletzt wurde niemand. Knapp 50 Kräfte waren im Einsatz, nach 30 Minuten war der Brand unter Kontrolle. Die Wohnungen sind vorerst nicht nutzbar.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-australien-dereel-buschfeuer-2026-12",
-   "quelle": "web",
-   "titel": "Homes lost in fires south of Ballarat in Victoria's west",
-   "datum": "2026-12-22T20:49:08+01:00",
-   "link": "https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092",
-   "kurzfassung": "Bei schnell laufenden Bränden südlich von Ballarat im australischen Bundesstaat Victoria sind Wohnhäuser zerstört worden. In der Spitze waren 300 Feuerwehrleute, 14 Luftfahrzeuge und 130 Fahrzeuge und schwere Maschinen im Einsatz; nächtlicher Regen half, unter Kontrolle war das Feuer laut Bericht noch nicht.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-paderborn-pv-wechselrichter-2026-12",
-   "quelle": "web",
-   "titel": "FW Paderborn: Schwelbrand an Wechselrichter einer Pv-Anlage - Bewohner bleiben unverletzt",
-   "datum": "2026-12-22T18:19:34+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/173646/6415439",
-   "kurzfassung": "In einem Keller in der Paderborner Südstadt kam es an einem Wechselrichter einer neu installierten Photovoltaikanlage zu einem Schwelbrand; die Ursache ist unbekannt. Alle Bewohner verließen das Gebäude unverletzt, die Feuerwehr löschte mit einem Kleinlöschgerät, eine Elektrofachfirma trennte das Gerät vom Netz.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-duesseldorf-silvester-feuerwerk-regeln-2026-12",
-   "quelle": "web",
-   "titel": "Ordnungsamt und Feuerwehr: Feuerwerk nur Silvester und Neujahr zünden",
-   "datum": "2026-12-22T12:28:21+01:00",
-   "link": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/ordnungsamt-und-feuerwehr-feuerwerk-nur-silvester-und-neujahr-zuenden-3",
-   "kurzfassung": "Die Stadt Düsseldorf erinnert daran, dass Feuerwerk nur am 31. Dezember und 1. Januar gezündet werden darf. Die Feuerwehr rät zu zugelassenem Feuerwerk und acht Metern Abstand; Blindgänger nicht nachzünden, Balkone freiräumen und Fenster schließen. Gut geeignet für Silvester-Prävention.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-oberhausen-pkw-gebaeudestuetze-2026-12",
-   "quelle": "web",
-   "titel": "FW-OB: Verkehrsunfall auf der Hermann-Albertz-Straße - PKW prallt gegen Gebäudestütze",
-   "datum": "2026-12-22T12:18:46+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6415208",
-   "kurzfassung": "Nach dem Zusammenstoß zweier Pkw in Oberhausen prallte ein Fahrzeug gegen einen Stützpfeiler vor einem Ladenlokal; eine Frau wurde schwer verletzt, alle vier Beteiligten kamen ins Krankenhaus. Ein Baustatiker stellte nur oberflächliche Schäden am Gebäude fest.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ctif-gesundheitskommission-neustart-2026-12",
-   "quelle": "web",
-   "titel": "CTIF Firefighters’ Health Commission relaunches with new leadership and focus on Occupational Health Risks",
-   "datum": "2026-12-22T12:00:00+01:00",
-   "link": "https://www.ctif.org/news/ctif-firefighters-health-commission-relaunches-new-leadership-and-focus-occupational-health",
-   "kurzfassung": "Die CTIF-Kommission für Feuerwehrgesundheit stellt sich neu auf und bereitet ein Arbeitsprogramm für 2027 vor, unter anderem zu Herz-Kreislauf-Gesundheit, Schlafstörungen, berufsbedingtem Krebs und psychischer Gesundheit. Als neuer Vorsitzender wurde Ricardo Santos (Portugal) nominiert; die Bestätigung durch das CTIF-Exekutivkomitee steht noch aus.",
-   "region": "international",
-   "kategorie": "Gesundheit"
-  },
-  {
-   "id": "web-eu-hitzeplan-konsultation-2026-12",
-   "quelle": "web",
-   "titel": "European Commission seeks feedback to prepare the European heatwave plan",
-   "datum": "2026-12-22T12:00:00+01:00",
-   "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/european-commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en",
-   "kurzfassung": "Die EU-Kommission sammelt bis 27. Januar 2027 Rückmeldungen für einen europäischen Hitzeplan. Schwerpunkte sind Frühwarnung, Vorbereitung, Anpassung und Kühlung in Städten sowie der Schutz besonders gefährdeter Menschen.",
-   "region": "international",
-   "kategorie": "Bevölkerungsschutz"
   },
   {
    "id": "presseportal-6408081",
