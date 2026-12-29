@@ -1,8 +1,78 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-28T06:50:14+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 28.12.2026, 06:50",
+ "abgerufen": "2026-12-29T06:50:43+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 29.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-fintel-salpetersaeure-gefahrgut-2026-12",
+   "quelle": "web",
+   "titel": "FW-ROW: Gefahrguteinsatz in Fintel: Leck in Leitung - Salpetersäure tritt aus",
+   "datum": "2026-12-28T23:45:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/134804/6417475",
+   "kurzfassung": "In einem Betrieb zur Eiproduktverarbeitung in Fintel (Niedersachsen) trat nach einem Leitungsschaden Salpetersäure aus. Einsatzkräfte in Chemikalienschutzanzügen stoppten das Leck und banden die Säure; verletzt wurde niemand.",
+   "region": "national",
+   "kategorie": "Gefahrgut"
+  },
+  {
+   "id": "web-leverkusen-hauseinsturz-alkenrath-2026-12",
+   "quelle": "web",
+   "titel": "Hauseinsturz in Leverkusen: Katze aus Trümmern gerettet – Suche nach Vermissten dauert an",
+   "datum": "2026-12-28T22:44:00+01:00",
+   "link": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-hauseinsturz-in-leverkusen-suche-nach-vermissten-dauert-an--definitiv-spielt-die-zeit-gegen-uns-16455517.html",
+   "kurzfassung": "In Leverkusen-Alkenrath stürzte am 28. Dezember gegen 3:30 Uhr ein vierstöckiges Mehrfamilienhaus ein; zwei Menschen wurden tot geborgen, vier überlebten, zehn galten weiter als vermisst (Stand 28.12., 22:44 Uhr). Feuerwehr, THW und Hilfsorganisationen suchen mit Hunden, Bagger und Kran; die Ursache ist unklar.",
+   "region": "regional",
+   "kategorie": "Großeinsatz"
+  },
+  {
+   "id": "web-wien-hochhausbrand-handelskai-2026-12",
+   "quelle": "web",
+   "titel": "Wien: Alarmstufe II und Personenrettungen bei Feuer in Hochhaus im 2. Bezirk",
+   "datum": "2026-12-28T21:54:07+01:00",
+   "link": "https://www.fireworld.at/2026/12/28/wien-alarmstufe-ii-und-personenrettungen-bei-feuer-in-hochhaus-im-2-bezirk/",
+   "kurzfassung": "Bei einem Zimmerbrand im dritten Stock eines Wiener Hochhauses verrauchte das Treppenhaus stark, weil die Wohnungstür offen stand; mehrere Menschen wurden teils mit Fluchtfiltermasken gerettet, sechs kamen ins Krankenhaus. Gut geeignet für den Präventionshinweis: beim Verlassen der Brandwohnung die Tür schließen.",
+   "region": "international",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-polen-bochnia-fischfabrik-grossbrand-2026-12",
+   "quelle": "web",
+   "titel": "Polen: 79 Stunden Großbrandeinsatz mit 836 Feuerwehrleuten, Drohnen und Löschroboter",
+   "datum": "2026-12-28T21:14:57+01:00",
+   "link": "https://www.fireworld.at/2026/12/28/polen-79-stunden-grossbrandeinsatz-mit-836-feuerwehrleuten-drohnen-und-loeschroboter/",
+   "kurzfassung": "In einem Fischverarbeitungsbetrieb im polnischen Bochnia brannten ab dem 25. Dezember rund 5.500 Quadratmeter Produktions- und Lagerfläche. Über fast 79 Stunden waren insgesamt 836 Feuerwehrleute mit 298 Fahrzeugen, Drohnen und Löschroboter im Einsatz; die Ursache ist noch unklar.",
+   "region": "international",
+   "kategorie": "Großbrand"
+  },
+  {
+   "id": "web-bremen-silvester-vorbereitung-2026-12",
+   "quelle": "web",
+   "titel": "FW-HB: Feuerwehr für die Silvesternacht breit aufgestellt",
+   "datum": "2026-12-28T18:55:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/130368/6417462",
+   "kurzfassung": "Die Feuerwehr Bremen verstärkt an Silvester ab etwa 17 Uhr Einsatzdienst und Leitstelle; alle 19 Freiwilligen Feuerwehren stehen bereit. Erwartet werden mehr Einsätze vor allem durch unsachgemäßen Umgang mit Feuerwerk und durch Alkohol.",
+   "region": "national",
+   "kategorie": "Silvester"
+  },
+  {
+   "id": "web-ludwigsburg-silvester-sicherheitstipps-2026-12",
+   "quelle": "web",
+   "titel": "FW Ludwigsburg: Sicher ins neue Jahr - Feuerwehr Ludwigsburg gibt Sicherheitstipps zum Jahreswechsel 2026/2027",
+   "datum": "2026-12-28T15:24:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/183808/6417406",
+   "kurzfassung": "Die Feuerwehr Ludwigsburg rät, nur geprüftes Feuerwerk zu verwenden, Abstand zu halten, Balkone und Terrassen von brennbaren Gegenständen zu räumen sowie Fenster und Türen zu schließen. Gut geeignet für das Präventionsthema Silvester.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-landau-wohnungsbrand-xylanderstrasse-2026-12",
+   "quelle": "web",
+   "titel": "Landau – Wohnungsbrand: 76-Jährige stirbt nach Feuer in der Xylanderstraße – 70 Einsatzkräfte vor Ort",
+   "datum": "2026-12-28T09:54:59+01:00",
+   "link": "https://www.mrn-news.de/2026/12/28/landau-wohnungsbrand-76-jaehrige-stirbt-nach-feuer-in-der-xylanderstrasse-70-einsatzkraefte-vor-ort-668015/",
+   "kurzfassung": "Bei einem Wohnungsbrand in Landau (Pfalz) rettete die Feuerwehr in der Nacht zum 28. Dezember eine 76-jährige Bewohnerin bewusstlos aus der Wohnung; sie starb später im Krankenhaus. Rund 70 Kräfte waren im Einsatz, die Brandursache ist unklar.",
+   "region": "national",
+   "kategorie": "Brand"
+  },
   {
    "id": "web-oberhausen-wohnmobil-siepmannstrasse-2026-12",
    "quelle": "web",
@@ -10,6 +80,16 @@
    "datum": "2026-12-28T06:36:00+01:00",
    "link": "https://www.presseportal.de/blaulicht/pm/115881/6416748",
    "kurzfassung": "In Oberhausen brannten am frühen Montagmorgen ein Wohnmobil und ein Pkw vor einer Doppelhaushälfte; durch die Hitze barsten Fensterscheiben, ein Übergreifen auf das Wohnhaus wurde verhindert. Verletzt wurde niemand, zwei Wohnhäuser sind derzeit nicht bewohnbar, die Polizei ermittelt zur Ursache.",
+   "region": "regional",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-paderborn-reihenendhaus-gartenstadt-2026-12",
+   "quelle": "web",
+   "titel": "FW Paderborn: Wohnungsbrand mit Menschenleben in Gefahr in Paderborn",
+   "datum": "2026-12-28T05:50:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/173646/6416742",
+   "kurzfassung": "In der Paderborner Gartenstadt stand ein zweigeschossiges Reihenendhaus in Vollbrand; alle fünf Bewohner und Gäste blieben unverletzt. Nach rund drei Stunden war das Feuer gelöscht, ein Übergreifen auf die Nachbargebäude wurde verhindert; die Polizei ermittelt zur Ursache.",
    "region": "regional",
    "kategorie": "Brand"
   },
@@ -220,86 +300,6 @@
    "datum": "2026-12-24T16:41:00+01:00",
    "link": "https://www.presseportal.de/blaulicht/pm/56893/6416155",
    "kurzfassung": "In einer Werkstatt an der Essener Stauderstraße brannte es an Heiligabend gegen 14:20 Uhr im Bürotrakt; ein Trupp unter Atemschutz löschte das Feuer schnell, verletzt wurde niemand. Wegen der starken Verrauchung musste der Gebäudekomplex mit mehreren Hochleistungslüftern entraucht werden.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-kleinblittersdorf-adventskranz-wohnhaus-2026-12",
-   "quelle": "web",
-   "titel": "Kleinblittersdorf: Adventskranz löst Brand in einem Wohnhaus aus",
-   "datum": "2026-12-24T16:37:00+01:00",
-   "link": "https://newstime.joyn.de/themen/panorama/kleinblittersdorf-adventskranz-loest-brand-in-einem-wohnhaus-aus-237186",
-   "kurzfassung": "Ein brennender Adventskranz hat nach ersten Erkenntnissen der Feuerwehr an Heiligabend ein Zimmer in einem Zweifamilienhaus in Kleinblittersdorf (Saarland) in Brand gesetzt. Eine Bewohnerin kam vorsorglich ins Krankenhaus, die fünf Bewohner konnten vorerst nicht zurück. Präventionsthema: Kerzen nie unbeaufsichtigt lassen, trockene Kränze entsorgen.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-meerbusch-kuechenbrand-osterath-heiligabend-2026-12",
-   "quelle": "web",
-   "titel": "FW Meerbusch: Zimmerbrand am Heiligabend in Osterath: Vier Personen zur Kontrolle im Krankenhaus",
-   "datum": "2026-12-24T15:38:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116674/6416144",
-   "kurzfassung": "Aus einem Kleinbrand in der Küche entwickelte sich am Morgen des Heiligabends in Meerbusch-Osterath ein Zimmerbrand, der auf Mobiliar und Holzfußboden übergriff. Von sechs Personen im Haus kamen vier mit Verdacht auf Rauchgasvergiftung zur Kontrolle ins Krankenhaus. Präventionsthema: Brandgefahr in der Küche an den Feiertagen.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-metelen-sporthalle-brand-2026-12",
-   "quelle": "web",
-   "titel": "Brennende Sporthalle in Metelen",
-   "datum": "2026-12-24T12:00:00+01:00",
-   "link": "https://www.feuerwehr-steinfurt.de/einsatzberichte/brennende-sporthalle-in-metelen/",
-   "kurzfassung": "In der Nacht zu Heiligabend brannte in Metelen (Kreis Steinfurt) eine Sporthalle; zeitweise waren mehr als 100 Einsatzkräfte vor Ort. Wegen Einsturzgefahr wurde der Innenangriff eingestellt und das Dach abschnittsweise mit einem Bagger abgetragen, um Glutnester zu erreichen.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-weidenberg-reihenhausbrand-heiligabend-2026-12",
-   "quelle": "web",
-   "titel": "Großbrand am Weihnachtsmorgen: Rund 250 Einsatzkräfte bei Gebäudebrand in Weidenberg gefordert",
-   "datum": "2026-12-24T10:56:52+01:00",
-   "link": "https://www.kfv-bayreuth.de/2026/12/grossbrand-am-weihnachtsmorgen-rund-250-einsatzkraefte-bei-gebaeudebrand-in-weidenberg-gefordert",
-   "kurzfassung": "In Weidenberg (Landkreis Bayreuth) brannte am frühen Morgen des 24. Dezember ein Reihenmittelhaus; rund 250 Einsatzkräfte waren zeitweise vor Ort, die Bevölkerung wurde über MoWaS gewarnt. Die Bewohner retteten sich selbst ins Freie, drei Personen wurden leicht verletzt.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-neuseeland-eyrewell-waldbrand-2026-12",
-   "quelle": "web",
-   "titel": "Canterbury forest fire reignites, major FENZ response underway",
-   "datum": "2026-12-24T06:22:00+01:00",
-   "link": "https://www.rnz.co.nz/news/emergencies_local/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-   "kurzfassung": "Im Eyrewell Forest nordwestlich von Christchurch (Neuseeland) ist ein zuvor eingedämmter Waldbrand wieder aufgeflammt und hat sich bei starkem Wind und Hitze über die bisherigen Kontrolllinien ausgebreitet. 18 Löschfahrzeuge und fünf Hubschrauber sind im Einsatz, Gebäude waren laut Feuerwehr nicht bedroht.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-gelsenkirchen-treppenhausbrand-beckhausen-2026-12",
-   "quelle": "web",
-   "titel": "FW-GE: Brand im Treppenhaus",
-   "datum": "2026-12-24T01:11:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116260/6416022",
-   "kurzfassung": "In einem Mehrfamilienhaus in Gelsenkirchen-Beckhausen brannte es am späten Mittwochabend im Treppenhaus; Bewohner machten an Fenstern und auf einem Balkon auf sich aufmerksam. Rund 50 Einsatzkräfte löschten das Feuer und führten die Bewohner ins Freie, ins Krankenhaus musste niemand. Präventionsthema: Verhalten bei verrauchtem Treppenraum.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-ludwigsburg-gaststaettenbrand-schwimmhalle-2026-12",
-   "quelle": "web",
-   "titel": "FW Ludwigsburg: Feuer in einer Gaststätte in der Ludwigsburger Oststadt - rund 50 Personen aus angrenzender Schwimm- und Saunahalle evakuiert",
-   "datum": "2026-12-23T23:33:28+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/183808/6416019",
-   "kurzfassung": "Nach einem Küchenbrand in einer Gaststätte in Ludwigsburg wurden etwa 40 bis 50 Personen aus der angrenzenden Schwimm- und Saunahalle evakuiert und in einer nahen Schule betreut. Eine Person kam ins Krankenhaus; die Feuerwehr Ludwigsburg war mit 50 Kräften im Einsatz.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-bochum-unfall-hauptbahnhof-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Verkehrsunfall mit fünf beteiligten Fahrzeugen am Bochumer Hauptbahnhof: Acht Personen verletzt",
-   "datum": "2026-12-23T23:03:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416018",
-   "kurzfassung": "Bei einem Unfall mit fünf Pkw vor dem Bochumer Hauptbahnhof wurden am Mittwochabend acht Menschen verletzt, sieben leicht und einer mittelschwer. 35 Einsatzkräfte von Feuerwehr, Rettungsdienst und Hilfsorganisationen waren vor Ort.",
    "region": "regional",
    "kategorie": "Einsatz"
   },
