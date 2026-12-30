@@ -1,8 +1,98 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-29T06:50:43+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 29.12.2026, 06:50",
+ "abgerufen": "2026-12-30T06:50:10+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 30.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-bonn-gluehweinhuette-remigiusplatz-2026-12",
+   "quelle": "web",
+   "titel": "FW-BN: Glühweinhütte brennt im Bonner Zentrum",
+   "datum": "2026-12-30T03:25:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115888/6418053",
+   "kurzfassung": "Auf dem Dreikönigsmarkt am Bonner Remigiusplatz stand am 30. Dezember gegen 1:17 Uhr eine Glühweinhütte in Vollbrand. Rund 30 Einsatzkräfte verhinderten ein Übergreifen auf Nachbarstände, einen Baum und Geschäftsgebäude; die Polizei ermittelt die Ursache.",
+   "region": "regional",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-bergisch-gladbach-silvester-2026-12",
+   "quelle": "web",
+   "titel": "FW-GL: Silvester 2026/27: Feuerwehr Bergisch Gladbach verstärkt Einsatzbereitschaft und appelliert an die Feiernden",
+   "datum": "2026-12-30T00:17:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116240/6418046",
+   "kurzfassung": "Die Feuerwehr Bergisch Gladbach besetzt in der Silvesternacht zusätzliche Gerätehäuser, einen weiteren Führungsdienst und einen zusätzlichen Rettungswagen. Präventionshinweis: nur zugelassenes Feuerwerk nutzen, Blindgänger nicht erneut anzünden, Balkone räumen sowie Fenster und Türen schließen.",
+   "region": "regional",
+   "kategorie": "Silvester"
+  },
+  {
+   "id": "web-mainz-motorradbrand-feuerwerk-2026-12",
+   "quelle": "web",
+   "titel": "FW Mainz: Motorradbrand in Mainz: Silvesterfeuerwerk möglicherweise Brandauslöser",
+   "datum": "2026-12-29T21:30:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/171463/6418035",
+   "kurzfassung": "In Mainz-Hartenberg-Münchfeld brannte am Abend des 29. Dezember ein Motorrad in einem Unterstand; nach Zeugenaussagen könnte abgebranntes Feuerwerk der Auslöser gewesen sein. Präventionshinweis: Feuerwerk nie auf Gebäude, Fahrzeuge oder Menschen richten.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-essen-freisenbruch-wohnungsbrand-2026-12",
+   "quelle": "web",
+   "titel": "FW-E: Wohnungsbrand in Essen-Freisenbruch - sieben Menschen verletzt, darunter ein Feuerwehrmann",
+   "datum": "2026-12-29T20:57:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6418032",
+   "kurzfassung": "In Essen-Freisenbruch brannten am 29. Dezember eine Erdgeschosswohnung und ihr Balkon, die Flammen schlugen an der Fassade hoch. Sieben Menschen wurden verletzt, darunter ein Feuerwehrmann nach einem Stromschlag; die Wohnung ist unbewohnbar.",
+   "region": "regional",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-graubuenden-brandschutzkontrollen-2026-12",
+   "quelle": "web",
+   "titel": "Schweiz: Bei 37 Prozent von 5.000 Brandschutzkontrollen wurden Mängel festgestellt",
+   "datum": "2026-12-29T20:54:42+01:00",
+   "link": "https://www.fireworld.at/2026/12/29/schweiz-bei-37-prozent-von-5-000-brandschutzkontrollen-wurden-maengel-festgestellt/",
+   "kurzfassung": "Die Gebäudeversicherung Graubünden stellte 2026 bei rund 37 Prozent von etwa 5.000 Brandschutzkontrollen Mängel fest, häufig verstellte Fluchtwege, versperrte Fluchttüren oder fehlende Löschgeräte. Präventionshinweis: Flucht- und Rettungswege immer freihalten.",
+   "region": "international",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-dfv-mehrfachverplanung-katastrophenfall-2026-12",
+   "quelle": "web",
+   "titel": "D: Im Katastrophenfall könnten 40 Prozent der Feuerwehrleute anderweitig gebunden sein",
+   "datum": "2026-12-29T14:23:47+01:00",
+   "link": "https://www.fireworld.at/2026/12/29/d-im-katastrophenfall-koennten-40-prozent-der-feuerwehrleute-anderweitig-gebunden-sein/",
+   "kurzfassung": "DFV-Vizepräsident Axel Schuh warnt vor Personalengpässen, weil viele Feuerwehrangehörige auch im Rettungsdienst, in kritischer Infrastruktur oder als Reservisten eingeplant sind. Laut einer ersten Erhebung in Bayern stünden bei bestimmten Großschadenslagen nur 60 Prozent zur Verfügung; bundesweite Daten fehlen.",
+   "region": "national",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-weinheim-raclette-notvorrat-2026-12",
+   "quelle": "web",
+   "titel": "FW Weinheim: Silvester-Raclette trifft Krisenvorsorge, Weinheimer Feuerwehr Weinheim gibt Tipps für den persönlichen Notvorrat",
+   "datum": "2026-12-29T13:33:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/179375/6417892",
+   "kurzfassung": "Die Feuerwehr Weinheim zeigt am Beispiel haltbarer Raclette-Zutaten, wie sich ein persönlicher Notvorrat Schritt für Schritt aufbauen lässt. Präventionshinweis: Gaskocher wegen Brand- und Kohlenmonoxidgefahr nur im Freien betreiben.",
+   "region": "national",
+   "kategorie": "Bevölkerungsschutz"
+  },
+  {
+   "id": "web-graz-e-akku-brand-wetzelsdorf-2026-12",
+   "quelle": "web",
+   "titel": "Stmk: Zwei Rauchgasverletzte durch E-Akku-Brand in Wohnung in Graz → Familie von Balkon gerettet",
+   "datum": "2026-12-29T10:36:09+01:00",
+   "link": "https://www.fireworld.at/2026/12/29/stmk-zwei-rauchgasverletzte-durch-e-akku-brand-in-wohnung-in-graz/",
+   "kurzfassung": "In einem Grazer Hochhaus löste ein E-Akku einen Wohnungsbrand im fünften Obergeschoss aus; laut Polizei explodierte vermutlich der Akku eines E-Mopeds beim Laden. Die Feuerwehr rettete ein Ehepaar mit zwei Kindern per Drehleiter vom Balkon. Gutes Präventionsthema: Akkus sicher laden.",
+   "region": "international",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-australien-south-australia-katastrophal-2026-12",
+   "quelle": "web",
+   "titel": "Desert fire as firefighters brace for 'catastrophic' day",
+   "datum": "2026-12-29T10:08:17+10:00",
+   "link": "https://www.indailysa.com.au/news/just-in/2026/12/29/desert-fire-as-firefighters-brace-for-catastrophic-day",
+   "kurzfassung": "In Teilen von South Australia galt am 29. Dezember bei Temperaturen um Mitte 40 Grad und Wind bis 100 km/h die höchste Feuergefahrenstufe „catastrophic“; vorsorgliche Stromabschaltungen wurden angekündigt. Ein durch Blitzschlag ausgelöstes Wüstenfeuer bei Ooldea hat rund 200.000 Hektar erfasst.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
   {
    "id": "web-fintel-salpetersaeure-gefahrgut-2026-12",
    "quelle": "web",
@@ -212,96 +302,6 @@
    "kurzfassung": "Bei einem Brand in einem Seniorenheim in Porto Belo im Süden Brasiliens sind am ersten Weihnachtsfeiertag mindestens 14 Menschen gestorben, acht weitere wurden verletzt. Die Ursache wird noch untersucht; Präsident Lula forderte landesweite Sicherheitskontrollen in Seniorenheimen.",
    "region": "international",
    "kategorie": "Brand"
-  },
-  {
-   "id": "web-bochum-raclette-querenburg-weitmar-2026-12",
-   "quelle": "web",
-   "titel": "FW-BO: Zwei Brandeinsätze am ersten Weihnachtsfeiertag: Feuerwehr Bochum rettet fünf Menschen aus verrauchten Gebäuden",
-   "datum": "2026-12-25T21:04:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416312",
-   "kurzfassung": "In Bochum-Weitmar geriet am ersten Weihnachtsfeiertag ein Raclettegrill in Brand, die Flammen griffen auf den Tisch über; vier Personen wurden aus dem Gebäude gebracht. Fast zeitgleich holte die Feuerwehr in Querenburg eine Person aus einem Haus, in dem Essen angebrannt war; niemand musste ins Krankenhaus. Präventionsthema: Raclette und Herd nie unbeaufsichtigt lassen, Rauchmelder.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-juelich-explosion-wohnhaus-heiligabend-2026-12",
-   "quelle": "web",
-   "titel": "Nach Explosion in Wohnhaus in Jülich: Landrat rechnet nicht mehr mit Rettung",
-   "datum": "2026-12-25T19:09:00+01:00",
-   "link": "https://de.nachrichten.yahoo.com/verletzte-explosion-wohnhaus-j%C3%BClich-weiterer-095745863.html",
-   "kurzfassung": "Bei einer Explosion in einem Einfamilienhaus in Jülich (Kreis Düren) wurde an Heiligabend gegen 15 Uhr eine Frau verletzt, eine weitere Person wird vermisst; der Landrat rechnet nicht mehr damit, sie lebend zu finden. Das Gebäude ist nicht betretbar und soll von oben nach unten abgetragen werden, die Ursache ist unklar (Stand 25.12.2026).",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-frankfurt-dornbusch-weihnachtsbaum-2026-12",
-   "quelle": "web",
-   "titel": "Weihnachtsbaum brennt in Frankfurt: Drei Menschen leicht verletzt",
-   "datum": "2026-12-25T12:34:00+01:00",
-   "link": "https://frankfurt.t-online.de/region/frankfurt-am-main/id_101592306/weihnachtsbaum-brennt-in-frankfurt-drei-menschen-leicht-verletzt.html",
-   "kurzfassung": "Am späten Heiligabend brannte ein Reihenhaus in Frankfurt-Dornbusch, vermutlich hatte ein Weihnachtsbaum Feuer gefangen. Zwei Bewohner und eine Nachbarin wurden bei Löschversuchen leicht verletzt. Präventionsthema: Brandgefahr durch Weihnachtsbäume, sich nicht durch eigene Löschversuche gefährden.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-paderborn-zimmerbrand-linnebornweg-2026-12",
-   "quelle": "web",
-   "titel": "FW Paderborn: Zimmerbrand mit Menschenleben in Gefahr in Paderborn",
-   "datum": "2026-12-25T11:54:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/173646/6416277",
-   "kurzfassung": "Bei einem Zimmerbrand in einem Mehrparteienhaus in Paderborn ist am Morgen des ersten Weihnachtsfeiertags ein Bewohner der Brandwohnung ums Leben gekommen. Die Feuerwehr rettete acht Personen und führte acht weitere durch das entrauchte Treppenhaus ins Freie; rund 70 Kräfte waren im Einsatz, die Kriminalpolizei ermittelt zur Ursache.",
-   "region": "regional",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-wiesbaden-weihnachtsbilanz-adventskranz-2026-12",
-   "quelle": "web",
-   "titel": "Unruhige Weihnachten für Wiesbadens Blaulichtfamilie: 168 Rettungsdiensteinsätze, brennender Adventskranz und Wasserschaden",
-   "datum": "2026-12-25T11:01:00+01:00",
-   "link": "https://wiesbadenaktuell.de/2026/12/25/unruhige-weihnachten-fuer-wiesbadens-blaulichtfamilie-168-rettungsdiensteinsaetze-brennender-adventskranz-und-wasserschaden/",
-   "kurzfassung": "Von Heiligabend, 7 Uhr, bis zum Morgen des ersten Weihnachtsfeiertags zählte der Rettungsdienst in Wiesbaden 168 Einsätze, die Feuerwehr rückte achtmal zu möglichen Bränden aus, darunter ein brennender Adventskranz. Die Feuerwehr warnt vor ausgetrockneten Kränzen und Bäumen.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-moenchengladbach-heimrauchmelder-neuwerk-2026-12",
-   "quelle": "web",
-   "titel": "FW-MG: Heimrauchmelder verhindern Schlimmeres - Feuerwehr löscht Glutnest in Einfamilienhaus",
-   "datum": "2026-12-25T08:01:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416216",
-   "kurzfassung": "Rauchmelder weckten am frühen Morgen des ersten Weihnachtsfeiertags die Bewohner eines Einfamilienhauses in Mönchengladbach-Neuwerk; die Feuerwehr löschte ein Glutnest an einem Holzbalken. Ein Bewohner erlitt bei eigenen Löschversuchen eine leichte Rauchgasvergiftung. Präventionsthema: Rauchmelder retten Leben.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-stuttgart-neugereut-wohnungsbrand-heiligabend-2026-12",
-   "quelle": "web",
-   "titel": "FW Stuttgart: Wohnungsbrand an Heiligabend in einem mehrgeschossigen Wohngebäude - Drei Personen im Gefahrenbereich - Treppenhaus verraucht - Flammen schlagen aus Balkonfenster",
-   "datum": "2026-12-24T22:04:31+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/161590/6416172",
-   "kurzfassung": "In Stuttgart-Neugereut stand an Heiligabend eine Wohnung in einem Mehrfamilienhaus in Brand, die Flammen griffen auf den darüberliegenden Balkon über. Vom Rauch bedrohte Personen auf einem Balkon wurden in Sicherheit gebracht; die Kriminalpolizei ermittelt zur Ursache.",
-   "region": "national",
-   "kategorie": "Einsatz"
-  },
-  {
-   "id": "web-neuseeland-west-melton-notstand-2026-12",
-   "quelle": "web",
-   "titel": "'Like the apocalypse': Canterbury blaze grows to 2900ha",
-   "datum": "2026-12-24T19:24:44+01:00",
-   "link": "https://www.1news.co.nz/2026/12/25/state-of-emergency-evacuations-as-firefighters-battle-canterbury-blazes/",
-   "kurzfassung": "Ein Vegetationsbrand bei West Melton nahe Christchurch (Neuseeland) ist auf rund 2.900 Hektar angewachsen; für Christchurch und den Distrikt Selwyn gilt der Notstand. Rund 600 Menschen wurden evakuiert, mehrere Häuser zerstört; bis zu 100 Feuerwehrleute, 15 Hubschrauber und zwei Flugzeuge sind im Einsatz.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-essen-werkstattbrand-stauderstrasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-E: Brand im Bürotrakt einer Werkstatt - Aufwendige Entrauchungsmaßnahmen an Heiligabend",
-   "datum": "2026-12-24T16:41:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6416155",
-   "kurzfassung": "In einer Werkstatt an der Essener Stauderstraße brannte es an Heiligabend gegen 14:20 Uhr im Bürotrakt; ein Trupp unter Atemschutz löschte das Feuer schnell, verletzt wurde niemand. Wegen der starken Verrauchung musste der Gebäudekomplex mit mehreren Hochleistungslüftern entraucht werden.",
-   "region": "regional",
-   "kategorie": "Einsatz"
   },
   {
    "id": "presseportal-6408081",
