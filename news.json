@@ -1,8 +1,68 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-30T06:50:10+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 30.12.2026, 06:50",
+ "abgerufen": "2026-12-31T06:50:17+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 31.12.2026, 06:50",
  "eintraege": [
+  {
+   "id": "web-werne-silvestertipps-2026-12",
+   "quelle": "web",
+   "titel": "FW-WRN: Sicher ins neue Jahr - Feuerwehr Werne gibt Tipps für die Silvesternacht",
+   "datum": "2026-12-30T23:23:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116730/6418581",
+   "kurzfassung": "Die Feuerwehr Werne erinnert an die Regeln für Silvesterfeuerwerk und bittet um Respekt und freie Wege für Einsatzkräfte. Präventionshinweis: nur geprüfte Ware mit CE-Zeichen nutzen, Blindgänger nicht erneut zünden, Balkone räumen, Fenster und Türen schließen.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-hawaii-north-kona-brand-2026-12",
+   "quelle": "web",
+   "titel": "What to know about the North Kona fire that is now 60% contained",
+   "datum": "2026-12-30T09:11:41-10:00",
+   "link": "https://bigislandnow.com/2026/12/30/what-to-know-about-the-north-kona-fire",
+   "kurzfassung": "Der Vegetationsbrand in North Kona auf Hawaii hat rund 1.200 Acres (etwa 486 Hektar) erfasst und war am 30. Dezember zu 60 Prozent eingedämmt. Mehr als 1.500 Menschen mussten zeitweise ihre Wohnungen verlassen; Gebäude wurden laut County nicht beschädigt.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
+  {
+   "id": "web-bremen-walle-reihenhaus-2026-12",
+   "quelle": "web",
+   "titel": "FW-HB: Fünf leicht Verletzte nach Brand in Reihenhaus",
+   "datum": "2026-12-30T18:53:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/130368/6418567",
+   "kurzfassung": "Bei einem Brand im Flur eines Reihenhauses in Bremen-Walle erlitten am 30. Dezember drei Erwachsene und zwei Kinder leichte Rauchgasvergiftungen. Die Feuerwehr brachte die Flammen schnell unter Kontrolle und rettete zwei Hunde.",
+   "region": "national",
+   "kategorie": "Brand"
+  },
+  {
+   "id": "web-usa-anaheim-16-feuerwehrleute-2026-12",
+   "quelle": "web",
+   "titel": "USA: Nach kleinem Betriebsbrand müssen 16 Feuerwehrleute ins Krankenhaus → Brandgröße sagt nichts über Gefährdung aus",
+   "datum": "2026-12-30T18:33:57+01:00",
+   "link": "https://www.fireworld.at/2026/12/30/usa-nach-kleinem-betriebsbrand-muessen-16-feuerwehrleute-ins-krankenhaus-%e2%86%92-brandgroesse-sagt-nichts-ueber-gefaehrdung-aus/",
+   "kurzfassung": "Nach einem kleinen Brand in einem Technikunternehmen in Anaheim (Kalifornien) am 23. Dezember kamen 16 Feuerwehrleute mit Atemproblemen, Haut- und Augenreizungen vorsorglich ins Krankenhaus. Der auslösende Stoff ist laut Bericht noch unbekannt.",
+   "region": "international",
+   "kategorie": "Einsatzkräfte"
+  },
+  {
+   "id": "presseportal-6418553",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Erstmeldung - Brand in einer Lagerhalle in Heißen",
+   "datum": "2026-12-30T16:40:01+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418553",
+   "kurzfassung": "Auf der Geitlingstraße in Heißen stand am 30. Dezember gegen 14:45 Uhr die Lagerhalle eines Entsorgungsbetriebs in Vollbrand; verletzt wurde niemand, die Löscharbeiten dauerten zum Zeitpunkt der Meldung an. Wegen des Rauchs wurde über die Warn-App NINA gewarnt, der Radschnellweg RS1 war im Einsatzbereich gesperrt.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-nrw-bhkg-novelle-in-kraft-2026-12",
+   "quelle": "web",
+   "titel": "D: Neues Gesetz zur Modernisierung des Brand- und Katastrophenschutzes in Nordrhein-Westfalen in Kraft",
+   "datum": "2026-12-30T15:00:02+01:00",
+   "link": "https://www.fireworld.at/2026/12/30/d-neues-gesetz-zur-modernisierung-des-brand-und-katastrophenschutzes-in-nordrhein-westfalen-in-kraft/",
+   "kurzfassung": "Die am 16. Dezember vom Landtag beschlossene Novelle des BHKG gilt seit dem 24. Dezember 2026. Sie bringt unter anderem verpflichtende Katastrophenschutzbedarfspläne, einen Katastrophenvoralarm und erweiterte Regeln zum Kostenersatz.",
+   "region": "regional",
+   "kategorie": "Bevölkerungsschutz"
+  },
   {
    "id": "web-bonn-gluehweinhuette-remigiusplatz-2026-12",
    "quelle": "web",
@@ -164,6 +224,16 @@
    "kategorie": "Brand"
   },
   {
+   "id": "web-dfv-lka-rlp-silvesterfeuerwerk-2026-12",
+   "quelle": "web",
+   "titel": "Sicher ins neue Jahr: Polizei und Feuerwehr warnen vor Gefahren durch Silvesterfeuerwerk",
+   "datum": "2026-12-28T08:30:00+01:00",
+   "link": "https://nahe-news.de/2026/12/28/sicher-ins-neue-jahr-polizei-und-feuerwehr-warnen-vor-gefahren-durch-silvesterfeuerwerk/",
+   "kurzfassung": "Der Deutsche Feuerwehrverband und das LKA Rheinland-Pfalz rufen zum verantwortungsvollen Umgang mit Feuerwerk auf; DFV-Präsident Karl-Heinz Banse appelliert, kein Feuerwerk auf Einsatzkräfte zu werfen. Präventionshinweis: Brennbares von Balkonen entfernen, Fenster und Türen schließen.",
+   "region": "national",
+   "kategorie": "Prävention"
+  },
+  {
    "id": "web-oberhausen-wohnmobil-siepmannstrasse-2026-12",
    "quelle": "web",
    "titel": "FW-OB: Wohnmobil und Pkw in Vollbrand - Feuerwehr verhindert Übergreifen auf Wohnhaus",
@@ -242,66 +312,6 @@
    "kurzfassung": "Die Feuerwehr Oberhausen zählte vom 24. bis 26. Dezember 191 Rettungsdiensteinsätze (Vorjahr: 146) und zehn Hilfeleistungen. An Heiligabend schlugen in Alstaden CO-Warngeräte an, das Gebäude wurde geräumt und eine Gasfreisetzung an der Heizungsanlage festgestellt – Anknüpfungspunkt für das Thema Kohlenmonoxid.",
    "region": "regional",
    "kategorie": "Bilanz"
-  },
-  {
-   "id": "web-bergisch-gladbach-pizzeria-hebborn-2026-12",
-   "quelle": "web",
-   "titel": "FW-GL: Feuer in einer Pizzeria in Bergisch Gladbach-Hebborn - Feuerwehr rettet zwei Menschen über eine Drehleiter",
-   "datum": "2026-12-27T10:02:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116240/6416573",
-   "kurzfassung": "In Bergisch Gladbach-Hebborn brannte am frühen Sonntagmorgen eine Pizzeria im Erdgeschoss eines Wohn- und Geschäftshauses. Zwei Menschen wurden aus dem ersten Obergeschoss über die Drehleiter gerettet und blieben unverletzt; die Polizei hat die Brandstelle beschlagnahmt.",
-   "region": "regional",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-mainz-gonsenheim-rauchwarnmelder-2026-12",
-   "quelle": "web",
-   "titel": "FW Mainz: Wohnungsbrand in Mainz-Gonsenheim - Bewohner durch Rauchwarnmelder rechtzeitig gewarnt",
-   "datum": "2026-12-27T05:17:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/171463/6416470",
-   "kurzfassung": "In Mainz-Gonsenheim warnte ein Rauchwarnmelder am frühen Sonntagmorgen zwei Bewohner vor einem Wohnungsbrand; sie konnten sich rechtzeitig in Sicherheit bringen und kamen mit Verdacht auf Rauchgasvergiftung vorsorglich ins Krankenhaus. Das Feuer war beim Eintreffen der Feuerwehr bereits mit einem Pulverlöscher gelöscht, die Ursache ist unklar. Gut geeignet für das Thema Rauchmelder.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-calw-weltenschwann-lagerhalle-2026-12",
-   "quelle": "web",
-   "titel": "KFV-CW: Brand in Lagerhalle / Feuerwehr verhindert Übergreifen auf Wohnhaus/ Öltank erschwert Löscharbeiten",
-   "datum": "2026-12-26T22:27:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/116896/6416446",
-   "kurzfassung": "In Calw-Weltenschwann (Baden-Württemberg) brannten am zweiten Weihnachtsfeiertag Fahrzeuge in und vor der Lagerhalle eines Elektrotechnikbetriebs; ein Übergreifen auf das Wohnhaus wurde verhindert. Ein geborstener Öltank verunreinigte das Löschwasser, ein Feuerwehrmann wurde leicht verletzt; im Einsatz waren 80 Feuerwehrkräfte.",
-   "region": "national",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-oesterreich-taufkirchen-pram-gewerbeobjekt-2026-12",
-   "quelle": "web",
-   "titel": "Oö: Nächtlicher Großbrand eines Gewerbeobjektes in Taufkirchen an der Pram",
-   "datum": "2026-12-26T11:24:34+01:00",
-   "link": "https://www.fireworld.at/2026/12/26/ooe-naechtlicher-grossbrand-eines-gewerbeobjektes-in-taufkirchen-an-der-pram/",
-   "kurzfassung": "In Taufkirchen an der Pram (Oberösterreich) bekämpften 112 Einsatzkräfte von sieben Feuerwehren in der Nacht zum 26. Dezember einen Gebäudebrand im Außenangriff. Ein Übergreifen auf Nachbarobjekte wurde verhindert, verletzt wurde niemand; das Gebäude wurde laut Polizei zerstört.",
-   "region": "international",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-dortmund-zimmerbrand-schulte-heuthaus-2026-12",
-   "quelle": "web",
-   "titel": "FW-DO: Zimmerbrand in Mehrfamilienhaus",
-   "datum": "2026-12-26T11:23:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115869/6416393",
-   "kurzfassung": "Bei einem Zimmerbrand in einem Dortmunder Mehrfamilienhaus bemerkte ein 13-Jähriger die Hilferufe eines Nachbarn und warnte die übrigen Bewohner. Die Feuerwehr rettete eine Person über die Drehleiter, zwei Anwohner wurden vorsorglich untersucht; rund 40 Einsatzkräfte waren vor Ort. Gut geeignet für das Thema richtiges Verhalten im Brandfall.",
-   "region": "regional",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-brasilien-porto-belo-seniorenheim-2026-12",
-   "quelle": "web",
-   "titel": "At least 14 people killed in retirement home fire in southern Brazil",
-   "datum": "2026-12-26T08:30:35+01:00",
-   "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
-   "kurzfassung": "Bei einem Brand in einem Seniorenheim in Porto Belo im Süden Brasiliens sind am ersten Weihnachtsfeiertag mindestens 14 Menschen gestorben, acht weitere wurden verletzt. Die Ursache wird noch untersucht; Präsident Lula forderte landesweite Sicherheitskontrollen in Seniorenheimen.",
-   "region": "international",
-   "kategorie": "Brand"
   },
   {
    "id": "presseportal-6408081",
