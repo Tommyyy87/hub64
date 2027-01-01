@@ -1,8 +1,128 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2026-12-31T06:50:17+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 31.12.2026, 06:50",
+ "abgerufen": "2027-01-01T06:50:39+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 01.01.2027, 06:50",
  "eintraege": [
+  {
+   "id": "web-recklinghausen-silvesterbilanz-2027-01",
+   "quelle": "web",
+   "titel": "FW-RE: Silvesterbilanz 2026/2027: 70 Einsätze für Feuerwehr und Rettungsdienst in Recklinghausen - Zeitweise alle verfügbaren Kräfte im Einsatz",
+   "datum": "2027-01-01T06:13:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/119285/6418772",
+   "kurzfassung": "Feuerwehr und Rettungsdienst in Recklinghausen wurden von Silvestermorgen bis Neujahr 6 Uhr zu 70 Einsätzen alarmiert (Vorjahr: 99). Bei einem Wohnungsbrand wurden drei Menschen gerettet und vier leicht verletzt; Angriffe auf Einsatzkräfte waren nicht bekannt.",
+   "region": "regional",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "web-stuttgart-silvesterbilanz-2027-01",
+   "quelle": "web",
+   "titel": "FW Stuttgart: Silvesterbilanz der Feuerwehr Stuttgart",
+   "datum": "2027-01-01T06:00:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/161590/6418771",
+   "kurzfassung": "Die Feuerwehr Stuttgart zählte zwischen 19 und 6 Uhr 77 Einsätze, darunter rund 70 Brände. Mehrfach brannten Mülltonnen oder Unterstände nahe an Gebäuden; Übergriffe auf Einsatzkräfte waren nicht bekannt.",
+   "region": "national",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "presseportal-6418752",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Dachstuhlbrand in der Silvesternacht - mehrere Personen zunächst vermisst",
+   "datum": "2027-01-01T03:53:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418752",
+   "kurzfassung": "Gegen 0:20 Uhr brannte der Dachstuhl eines Mehrfamilienhauses in der Eppinghofer Straße in voller Ausdehnung; zunächst vermisste Personen hatten sich selbst gerettet, niemand wurde verletzt. Wegen des Rauchs wurde über NINA gewarnt, das Gebäude ist nicht mehr vollständig bewohnbar; die Polizei ermittelt die Brandursache.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "web-wuppertal-silvesternacht-2027-01",
+   "quelle": "web",
+   "titel": "FW-W: Silvesternacht vergleichsweise ruhig",
+   "datum": "2027-01-01T02:45:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418748",
+   "kurzfassung": "Die Feuerwehr Wuppertal wurde zwischen 20:00 und 02:30 Uhr 29-mal alarmiert, meist zu Kleinbränden durch Feuerwerkskörper in Unrat oder Mülltonnen. Der Rettungsdienst hatte im selben Zeitraum 21 Einsätze.",
+   "region": "regional",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "web-bochum-silvesterbilanz-2027-01",
+   "quelle": "web",
+   "titel": "FW-BO: Erste Bilanz der Feuerwehr Bochum zum Jahreswechsel 2026/2027",
+   "datum": "2027-01-01T02:37:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6418746",
+   "kurzfassung": "In Bochum gab es von Silvester 8 Uhr bis Neujahr 2 Uhr 155 Einsätze, davon 111 im Rettungsdienst und 31 Brände. Sieben Menschen erlitten Feuerwerksverletzungen an Händen oder im Gesicht; Angriffe auf Einsatzkräfte gab es bis dahin nicht.",
+   "region": "regional",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "web-neuseeland-west-melton-waldbrand-2027-01",
+   "quelle": "web",
+   "titel": "Crews work on West Melton hotspots; residents able to go home",
+   "datum": "2027-01-01T14:22:48+13:00",
+   "link": "https://www.odt.co.nz/canterbury/crews-work-on-west-melton-hotspots-residents-able-to-go-home-rdzkvteu",
+   "kurzfassung": "Nach dem Vegetationsbrand bei West Melton in Neuseeland, der 16 Wohnhäuser zerstörte, dürfen Bewohner seit Neujahr mittags zurückkehren. Rund 60 Einsatzkräfte bekämpfen noch etwa 50 Glutnester; zuvor waren es rund 400.",
+   "region": "international",
+   "kategorie": "Waldbrand"
+  },
+  {
+   "id": "web-geestland-iphone-unfallerkennung-2027-01",
+   "quelle": "web",
+   "titel": "D: iPhone löst automatischen Notruf aus: Feuerwehr befreit eingeklemmten Fahrer",
+   "datum": "2027-01-01T01:31:20+01:00",
+   "link": "https://www.fireworld.at/2027/01/01/d-iphone-loest-automatischen-notruf-aus-feuerwehr-befreit-eingeklemmten-fahrer/",
+   "kurzfassung": "In Geestland (Niedersachsen) meldete die Unfallerkennung eines iPhones am 31. Dezember gegen 1:05 Uhr automatisch einen Verkehrsunfall. Die Feuerwehr befreite den eingeklemmten, ansprechbaren Fahrer mit hydraulischem Gerät.",
+   "region": "national",
+   "kategorie": "Notruf"
+  },
+  {
+   "id": "web-zdf-silvester-deutschland-2027-01",
+   "quelle": "web",
+   "titel": "Silvester in Deutschland: Mann stirbt durch Feuerwerksunfall",
+   "datum": "2027-01-01T00:47:29+01:00",
+   "link": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+   "kurzfassung": "Im niedersächsischen Saterland starb ein 39-Jähriger bei einem Feuerwerksunfall. In Hamburg zählte die Feuerwehr von 18 bis 2 Uhr 866 Einsätze, davon 285 im Brandschutz; in Frankfurt wurden Einsatzkräfte mit Feuerwerk beschossen.",
+   "region": "national",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "web-neuseeland-silvester-feuerwerk-2027-01",
+   "quelle": "web",
+   "titel": "New Year kicks off with fireworks and tragedy",
+   "datum": "2027-01-01T07:30:45+13:00",
+   "link": "https://www.1news.co.nz/2027/01/01/new-year-kicks-off-with-fireworks-and-tragedy/",
+   "kurzfassung": "Die neuseeländische Feuerwehr erhielt in der Silvesternacht 198 Anrufe wegen Feuerwerk und rückte zwischen 18 und 6 Uhr zu 47 Einsatzstellen aus. Größter Einsatz war ein durch Feuerwerk ausgelöster Brand nahe einem Campingplatz in Robin Hood Bay.",
+   "region": "international",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "web-frankreich-brandschutzkontrollen-2026-12",
+   "quelle": "web",
+   "titel": "Frankreich: Unangekündigte Brandschutzkontrollen führen zu sofortigen Betriebsschließungen",
+   "datum": "2026-12-31T15:07:46+01:00",
+   "link": "https://www.fireworld.at/2026/12/31/frankreich-unangekuendigte-brandschutzkontrollen-fuehren-zu-sofortigen-betriebsschliessungen/",
+   "kurzfassung": "Nach der Brandkatastrophe von Crans-Montana kontrolliert Frankreich Bars, Clubs und Veranstaltungsstätten verstärkt unangekündigt; mehrere Betriebe wurden sofort geschlossen. Eine Zwischenbilanz vom Februar 2026 nannte Mängel in 195 von 443 Betrieben, etwa defekte Brandmelder und blockierte Notausgänge.",
+   "region": "international",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "presseportal-6418675",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Mehrere Brandeinsätze in Mülheim an der Ruhr",
+   "datum": "2026-12-31T11:52:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418675",
+   "kurzfassung": "Parallel zum Lagerhallenbrand gab es in der Nacht auf den 31. Dezember drei weitere Einsätze: eine nach Anruferangaben im Treppenraum eines Altenheims gezündete Silvesterrakete, einen Pkw-Brand in Saarn und brennende Müllcontainer am Schulzentrum Saarn. Präventionshinweis: Feuerwerkskörper niemals in Gebäuden zünden.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
+  {
+   "id": "presseportal-6418651",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Folgemeldung - Brand in einer Lagerhalle",
+   "datum": "2026-12-31T10:11:00+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418651",
+   "kurzfassung": "Die Nachlöscharbeiten nach dem Lagerhallenbrand in Heißen endeten am 31. Dezember gegen 8 Uhr; rund 250 Kubikmeter Mischabfälle hatten gebrannt. In der Spitze waren rund 150 Einsatzkräfte vor Ort, auch ferngesteuerte Löschfahrzeuge aus Duisburg und Ratingen; verletzt wurde niemand.",
+   "region": "regional",
+   "kategorie": "Einsatz"
+  },
   {
    "id": "web-werne-silvestertipps-2026-12",
    "quelle": "web",
@@ -224,96 +344,6 @@
    "kategorie": "Brand"
   },
   {
-   "id": "web-dfv-lka-rlp-silvesterfeuerwerk-2026-12",
-   "quelle": "web",
-   "titel": "Sicher ins neue Jahr: Polizei und Feuerwehr warnen vor Gefahren durch Silvesterfeuerwerk",
-   "datum": "2026-12-28T08:30:00+01:00",
-   "link": "https://nahe-news.de/2026/12/28/sicher-ins-neue-jahr-polizei-und-feuerwehr-warnen-vor-gefahren-durch-silvesterfeuerwerk/",
-   "kurzfassung": "Der Deutsche Feuerwehrverband und das LKA Rheinland-Pfalz rufen zum verantwortungsvollen Umgang mit Feuerwerk auf; DFV-Präsident Karl-Heinz Banse appelliert, kein Feuerwerk auf Einsatzkräfte zu werfen. Präventionshinweis: Brennbares von Balkonen entfernen, Fenster und Türen schließen.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-oberhausen-wohnmobil-siepmannstrasse-2026-12",
-   "quelle": "web",
-   "titel": "FW-OB: Wohnmobil und Pkw in Vollbrand - Feuerwehr verhindert Übergreifen auf Wohnhaus",
-   "datum": "2026-12-28T06:36:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6416748",
-   "kurzfassung": "In Oberhausen brannten am frühen Montagmorgen ein Wohnmobil und ein Pkw vor einer Doppelhaushälfte; durch die Hitze barsten Fensterscheiben, ein Übergreifen auf das Wohnhaus wurde verhindert. Verletzt wurde niemand, zwei Wohnhäuser sind derzeit nicht bewohnbar, die Polizei ermittelt zur Ursache.",
-   "region": "regional",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-paderborn-reihenendhaus-gartenstadt-2026-12",
-   "quelle": "web",
-   "titel": "FW Paderborn: Wohnungsbrand mit Menschenleben in Gefahr in Paderborn",
-   "datum": "2026-12-28T05:50:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/173646/6416742",
-   "kurzfassung": "In der Paderborner Gartenstadt stand ein zweigeschossiges Reihenendhaus in Vollbrand; alle fünf Bewohner und Gäste blieben unverletzt. Nach rund drei Stunden war das Feuer gelöscht, ein Übergreifen auf die Nachbargebäude wurde verhindert; die Polizei ermittelt zur Ursache.",
-   "region": "regional",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-brasilien-rio-meier-feuerwehrleute-2026-12",
-   "quelle": "web",
-   "titel": "Two Rio Firefighters Die Fighting Store Fire",
-   "datum": "2026-12-28T05:02:18+01:00",
-   "link": "https://www.riotimesonline.com/two-rio-firefighters-die-fighting-store-fire/",
-   "kurzfassung": "Beim Brand im Untergeschoss eines Haushaltswarengeschäfts in Rio de Janeiro (Stadtteil Méier) kamen am 27. Dezember zwei Feuerwehrleute ums Leben, ein dritter wurde verletzt. Laut Bericht herrschten starke Hitze und Nullsicht; die Polizei ermittelt wegen Brandstiftung.",
-   "region": "international",
-   "kategorie": "Einsatzkräfte"
-  },
-  {
-   "id": "web-moenchengladbach-adventskranz-bettrath-2026-12",
-   "quelle": "web",
-   "titel": "FW-MG: Brennender Adventskranz in einer Wohnung",
-   "datum": "2026-12-27T20:16:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416725",
-   "kurzfassung": "In einem Mehrfamilienhaus in Mönchengladbach-Bettrath-Hoven geriet am Sonntagmorgen ein Adventskranz in Brand; ein Trupp unter Atemschutz löschte das Feuer, verletzt wurde niemand. Die Feuerwehr warnt vor trockenen Kränzen und unbeaufsichtigten Kerzen – gut geeignet für das Thema Kerzen und Adventskranz.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-geestland-alfstedt-stall-tierrettung-2026-12",
-   "quelle": "web",
-   "titel": "FW Geestland: Brand auf landwirtschaftlichem Anwesen: Feuerwehr bringt rund 100 Tiere in Sicherheit",
-   "datum": "2026-12-27T19:48:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/182355/6416722",
-   "kurzfassung": "In Geestland-Alfstedt (Niedersachsen) brannte ein Teleskoplader unter dem Vordach eines Stallgebäudes. Einsatzkräfte brachten rund 100 Kälber und Jungtiere in Sicherheit; Menschen und Tiere blieben unverletzt, etwa 80 Kräfte waren im Einsatz.",
-   "region": "national",
-   "kategorie": "Tierrettung"
-  },
-  {
-   "id": "web-reutlingen-balkonbrand-2026-12",
-   "quelle": "web",
-   "titel": "FW Reutlingen: Balkonbrand - Brandausbreitung auf Wohnung verhindert",
-   "datum": "2026-12-27T15:30:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/183120/6416705",
-   "kurzfassung": "In Reutlingen (Baden-Württemberg) brannte es auf einem Balkon im zweiten Obergeschoss; die Feuerwehr verhinderte ein Übergreifen auf die Wohnung, verletzt wurde niemand. Die Ursache ist noch unbekannt. Vor Silvester ein Anlass für den Hinweis, Balkone von brennbaren Gegenständen freizuräumen.",
-   "region": "national",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-dresden-weihnachtsbilanz-2026-12",
-   "quelle": "web",
-   "titel": "FW Dresden: Informationen zum Einsatzgeschehen der Feuerwehr Dresden an den Weihnachtstagen 2026",
-   "datum": "2026-12-27T11:52:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/154636/6416626",
-   "kurzfassung": "Die Feuerwehr Dresden rückte vom 24. bis 26. Dezember zu 14 Bränden aus, knapp 40 Prozent weniger als im Vorjahr; der Rettungsdienst wurde 699-mal alarmiert. Unter anderem wurde ein Bewohner bei einem Pfannenbrand leicht verletzt, in einem Hochhauskeller brannten mehrere Fahrräder.",
-   "region": "national",
-   "kategorie": "Bilanz"
-  },
-  {
-   "id": "web-oberhausen-weihnachtsbilanz-2026-12",
-   "quelle": "web",
-   "titel": "FW-OB: Weihnachtsbilanz der Feuerwehr Oberhausen - Rettungsdienst deutlich häufiger im Einsatz",
-   "datum": "2026-12-27T11:30:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6416615",
-   "kurzfassung": "Die Feuerwehr Oberhausen zählte vom 24. bis 26. Dezember 191 Rettungsdiensteinsätze (Vorjahr: 146) und zehn Hilfeleistungen. An Heiligabend schlugen in Alstaden CO-Warngeräte an, das Gebäude wurde geräumt und eine Gasfreisetzung an der Heizungsanlage festgestellt – Anknüpfungspunkt für das Thema Kohlenmonoxid.",
-   "region": "regional",
-   "kategorie": "Bilanz"
-  },
-  {
    "id": "presseportal-6408081",
    "quelle": "presseportal",
    "titel": "FW-MH: Baum stürzt auf PKW - zwei Leichtverletzte",
@@ -510,16 +540,6 @@
    "datum": "2026-09-03T17:39:00+02:00",
    "link": "https://www.presseportal.de/blaulicht/pm/115880/6345332",
    "kurzfassung": "In einem Keller in Saarn gerieten mehrere E-Bike-Akkus in Brand. Ein Rauchwarnmelder alarmierte die Bewohner, die das Haus selbstständig verließen. Hinweis: Akkus nur unter Aufsicht und nicht im Keller laden; Rauchmelder retten Leben.",
-   "region": "regional",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "presseportal-6344144",
-   "quelle": "presseportal",
-   "titel": "FW-MH: Neuer Feuerwehr-Bastelbogen zum 25-jährigen Jubiläum vorgestellt",
-   "datum": "2026-09-02T09:46:00+02:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115880/6344144",
-   "kurzfassung": "Am 31. August wurde ein Bastelbogen für Kinder vorgestellt, mit dem sich ein Hilfeleistungslöschgruppenfahrzeug der Feuerwehr Mülheim im aktuellen Design bauen lässt. Die Gestaltung finanzierte die Firma Penkert.",
    "region": "regional",
    "kategorie": "Prävention"
   }
