@@ -1,8 +1,88 @@
 {
  "schemaVersion": 1,
- "abgerufen": "2027-01-01T06:50:39+01:00",
- "hinweis": "Automatisch aktualisiert von Claude am 01.01.2027, 06:50",
+ "abgerufen": "2027-01-02T06:51:04+01:00",
+ "hinweis": "Automatisch aktualisiert von Claude am 02.01.2027, 06:51",
  "eintraege": [
+  {
+   "id": "web-reutlingen-sturmbilanz-2027-01",
+   "quelle": "web",
+   "titel": "FW Reutlingen: Sturmbilanz - 36 Feuerwehreinsätze im Landkreis Reutlingen",
+   "datum": "2027-01-02T06:33:27+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/183120/6419164",
+   "kurzfassung": "Stürmisches Wetter führte im Landkreis Reutlingen von Neujahr 15:30 Uhr bis 2. Januar 6 Uhr zu 36 Einsätzen, darunter 19 wegen umgestürzter Bäume oder Äste. Verletzte wurden nicht gemeldet.",
+   "region": "national",
+   "kategorie": "Unwetter"
+  },
+  {
+   "id": "web-basel-sturm-neujahr-2027-01",
+   "quelle": "web",
+   "titel": "Schweiz: Sturm sorgt am 1. Jänner 2027 in Basel für zahlreiche Einsätze",
+   "datum": "2027-01-01T22:00:39+01:00",
+   "link": "https://www.fireworld.at/2027/01/01/schweiz-sturm-sorgt-am-1-jaenner-2027-in-basel-fuer-zahlreiche-einsaetze/",
+   "kurzfassung": "Die Rettung Basel-Stadt verzeichnete am Neujahrstag sturmbedingt 73 Dispositionen. Berufs- und Milizfeuerwehr sicherten unter anderem instabile Dächer; umgestürzte Bäume behinderten den Verkehr und blockierten Tram-Oberleitungen.",
+   "region": "international",
+   "kategorie": "Unwetter"
+  },
+  {
+   "id": "web-suedkorea-schutzausruestung-nutzungsdauer-2027-01",
+   "quelle": "web",
+   "titel": "Südkorea: Fast 40 Prozent der Feuerwehr-Schutzausrüstung über vorgesehener Nutzungsdauer",
+   "datum": "2027-01-01T19:53:17+01:00",
+   "link": "https://www.fireworld.at/2027/01/01/suedkorea-fast-40-prozent-der-feuerwehr-schutzausruestung-ueber-vorgesehener-nutzungsdauer/",
+   "kurzfassung": "Laut einer Recherche der Zeitung Aju Business Daily hatten Anfang 2026 in Südkorea 38,8 Prozent von rund 592.000 erfassten Ausrüstungsteilen die vorgesehene Nutzungsdauer überschritten. Das bedeutet nicht automatisch fehlende Gebrauchstauglichkeit; ein Teil wurde nach Prüfung weiter genutzt.",
+   "region": "international",
+   "kategorie": "Technik"
+  },
+  {
+   "id": "web-bonn-auerberg-kind-rauchwarnmelder-2027-01",
+   "quelle": "web",
+   "titel": "FW-BN: Am Neujahrsnachmittag rettete die Feuerwehr Bonn ein Kind aus einer verrauchten Wohnung. Funktionierende Rauchwarnmelder verhinderten Schlimmeres.",
+   "datum": "2027-01-01T15:55:55+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115888/6419098",
+   "kurzfassung": "In Bonn-Auerberg war eine Mutter auf dem Balkon ausgesperrt, während ihr Kind in der Wohnung war und eine Pfanne auf dem eingeschalteten Herd stand. Nachbarn hörten Rauchwarnmelder und Hilferufe; die Feuerwehr rettete das Kind. Präventionshinweis: Rauchwarnmelder regelmäßig prüfen, Herd nie unbeaufsichtigt lassen.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-schleswig-holstein-silvesterbilanz-2027-01",
+   "quelle": "web",
+   "titel": "FW-LFVSH: Feuerwehr zieht Bilanz zur Silvesternacht 2026/2027",
+   "datum": "2027-01-01T12:47:55+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/12/6419022",
+   "kurzfassung": "Die Feuerwehren in Schleswig-Holstein zählten in der Silvesternacht 420 Einsätze (Vorjahr: 413). In Elmshorn wurde eine Einsatzkraft durch Feuerwerksbeschuss leicht verletzt; der Landesfeuerwehrverband verurteilt die Angriffe auf Einsatzkräfte.",
+   "region": "national",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "web-bergisch-gladbach-weihnachtsbaumbrand-2027-01",
+   "quelle": "web",
+   "titel": "FW-GL: Jahreswechsel 2026/27 - Brennender Weihnachtsbaum sorgt für Großeinsatz der Feuerwehr in Bergisch Gladbach-Hand",
+   "datum": "2027-01-01T12:27:20+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/116240/6419014",
+   "kurzfassung": "In einem Mehrfamilienhaus mit rund 80 Wohneinheiten brannte gegen 1:07 Uhr ein Weihnachtsbaum, ein Zimmer stand in Vollbrand; 26 Menschen wurden gesichtet, eine Person kam leicht verletzt ins Krankenhaus. Präventionshinweis: auf echte Kerzen am Baum verzichten, besonders wenn er gegen Ende der Weihnachtszeit austrocknet.",
+   "region": "regional",
+   "kategorie": "Prävention"
+  },
+  {
+   "id": "web-hagen-silvesterbilanz-2027-01",
+   "quelle": "web",
+   "titel": "FW Hagen: Silvesternacht fordert Feuerwehr und Rettungsdienst, Gerätehaus der Freiwilligen Feuerwehr durch Feuerwerk beschädigt",
+   "datum": "2027-01-01T10:15:39+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/129251/6418907",
+   "kurzfassung": "In Hagen gab es zwischen 18 und 5 Uhr 75 Alarmierungen, davon 50 für den Rettungsdienst und 22 Brände. Einsatzkräfte wurden mit Feuerwerk beschossen; eine Rakete flog in ein Gerätehaus und verursachte Sachschaden, verletzt wurde dabei niemand.",
+   "region": "regional",
+   "kategorie": "Silvesterbilanz"
+  },
+  {
+   "id": "presseportal-6418854",
+   "quelle": "presseportal",
+   "titel": "FW-MH: Silvesterbilanz der Feuerwehr Mülheim an der Ruhr - Dachstuhlbrand, Amputation einer Hand durch Feuerwerkskörper und Angriff auf Einsatzkräfte",
+   "datum": "2027-01-01T09:00:01+01:00",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418854",
+   "kurzfassung": "Zwischen 21 und 6 Uhr gab es 63 Einsätze: 36 im Rettungsdienst, 25 Brände und 2 Hilfeleistungen; an der Ruhrstraße wurden Einsatzkräfte mit Feuerwerkskörpern beworfen. Feuerwerk führte unter anderem zu einer Augenverletzung und zur Amputation einer Hand. Präventionshinweis: geeignet für das Thema sicherer Umgang mit Feuerwerk.",
+   "region": "regional",
+   "kategorie": "Silvesterbilanz"
+  },
   {
    "id": "web-recklinghausen-silvesterbilanz-2027-01",
    "quelle": "web",
@@ -164,6 +244,16 @@
    "kategorie": "Einsatzkräfte"
   },
   {
+   "id": "web-leverkusen-hauseinsturz-einsatzende-2026-12",
+   "quelle": "web",
+   "titel": "Gebäudeeinsturz in Alkenrath: Rettungseinsatz beendet",
+   "datum": "2026-12-30T17:59:00+01:00",
+   "link": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath",
+   "kurzfassung": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen am 28. Dezember sind alle Vermissten gefunden: Acht Menschen starben, vier überlebten. Die Feuerwehr beendete den Einsatz am 30. Dezember und übergab die Einsatzstelle an die Polizei; zeitweise waren rund 300 Kräfte vor Ort.",
+   "region": "regional",
+   "kategorie": "Großeinsatz"
+  },
+  {
    "id": "presseportal-6418553",
    "quelle": "presseportal",
    "titel": "FW-MH: Erstmeldung - Brand in einer Lagerhalle in Heißen",
@@ -262,86 +352,6 @@
    "kurzfassung": "In einem Grazer Hochhaus löste ein E-Akku einen Wohnungsbrand im fünften Obergeschoss aus; laut Polizei explodierte vermutlich der Akku eines E-Mopeds beim Laden. Die Feuerwehr rettete ein Ehepaar mit zwei Kindern per Drehleiter vom Balkon. Gutes Präventionsthema: Akkus sicher laden.",
    "region": "international",
    "kategorie": "Prävention"
-  },
-  {
-   "id": "web-australien-south-australia-katastrophal-2026-12",
-   "quelle": "web",
-   "titel": "Desert fire as firefighters brace for 'catastrophic' day",
-   "datum": "2026-12-29T10:08:17+10:00",
-   "link": "https://www.indailysa.com.au/news/just-in/2026/12/29/desert-fire-as-firefighters-brace-for-catastrophic-day",
-   "kurzfassung": "In Teilen von South Australia galt am 29. Dezember bei Temperaturen um Mitte 40 Grad und Wind bis 100 km/h die höchste Feuergefahrenstufe „catastrophic“; vorsorgliche Stromabschaltungen wurden angekündigt. Ein durch Blitzschlag ausgelöstes Wüstenfeuer bei Ooldea hat rund 200.000 Hektar erfasst.",
-   "region": "international",
-   "kategorie": "Waldbrand"
-  },
-  {
-   "id": "web-fintel-salpetersaeure-gefahrgut-2026-12",
-   "quelle": "web",
-   "titel": "FW-ROW: Gefahrguteinsatz in Fintel: Leck in Leitung - Salpetersäure tritt aus",
-   "datum": "2026-12-28T23:45:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/134804/6417475",
-   "kurzfassung": "In einem Betrieb zur Eiproduktverarbeitung in Fintel (Niedersachsen) trat nach einem Leitungsschaden Salpetersäure aus. Einsatzkräfte in Chemikalienschutzanzügen stoppten das Leck und banden die Säure; verletzt wurde niemand.",
-   "region": "national",
-   "kategorie": "Gefahrgut"
-  },
-  {
-   "id": "web-leverkusen-hauseinsturz-alkenrath-2026-12",
-   "quelle": "web",
-   "titel": "Hauseinsturz in Leverkusen: Katze aus Trümmern gerettet – Suche nach Vermissten dauert an",
-   "datum": "2026-12-28T22:44:00+01:00",
-   "link": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-hauseinsturz-in-leverkusen-suche-nach-vermissten-dauert-an--definitiv-spielt-die-zeit-gegen-uns-16455517.html",
-   "kurzfassung": "In Leverkusen-Alkenrath stürzte am 28. Dezember gegen 3:30 Uhr ein vierstöckiges Mehrfamilienhaus ein; zwei Menschen wurden tot geborgen, vier überlebten, zehn galten weiter als vermisst (Stand 28.12., 22:44 Uhr). Feuerwehr, THW und Hilfsorganisationen suchen mit Hunden, Bagger und Kran; die Ursache ist unklar.",
-   "region": "regional",
-   "kategorie": "Großeinsatz"
-  },
-  {
-   "id": "web-wien-hochhausbrand-handelskai-2026-12",
-   "quelle": "web",
-   "titel": "Wien: Alarmstufe II und Personenrettungen bei Feuer in Hochhaus im 2. Bezirk",
-   "datum": "2026-12-28T21:54:07+01:00",
-   "link": "https://www.fireworld.at/2026/12/28/wien-alarmstufe-ii-und-personenrettungen-bei-feuer-in-hochhaus-im-2-bezirk/",
-   "kurzfassung": "Bei einem Zimmerbrand im dritten Stock eines Wiener Hochhauses verrauchte das Treppenhaus stark, weil die Wohnungstür offen stand; mehrere Menschen wurden teils mit Fluchtfiltermasken gerettet, sechs kamen ins Krankenhaus. Gut geeignet für den Präventionshinweis: beim Verlassen der Brandwohnung die Tür schließen.",
-   "region": "international",
-   "kategorie": "Brand"
-  },
-  {
-   "id": "web-polen-bochnia-fischfabrik-grossbrand-2026-12",
-   "quelle": "web",
-   "titel": "Polen: 79 Stunden Großbrandeinsatz mit 836 Feuerwehrleuten, Drohnen und Löschroboter",
-   "datum": "2026-12-28T21:14:57+01:00",
-   "link": "https://www.fireworld.at/2026/12/28/polen-79-stunden-grossbrandeinsatz-mit-836-feuerwehrleuten-drohnen-und-loeschroboter/",
-   "kurzfassung": "In einem Fischverarbeitungsbetrieb im polnischen Bochnia brannten ab dem 25. Dezember rund 5.500 Quadratmeter Produktions- und Lagerfläche. Über fast 79 Stunden waren insgesamt 836 Feuerwehrleute mit 298 Fahrzeugen, Drohnen und Löschroboter im Einsatz; die Ursache ist noch unklar.",
-   "region": "international",
-   "kategorie": "Großbrand"
-  },
-  {
-   "id": "web-bremen-silvester-vorbereitung-2026-12",
-   "quelle": "web",
-   "titel": "FW-HB: Feuerwehr für die Silvesternacht breit aufgestellt",
-   "datum": "2026-12-28T18:55:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/130368/6417462",
-   "kurzfassung": "Die Feuerwehr Bremen verstärkt an Silvester ab etwa 17 Uhr Einsatzdienst und Leitstelle; alle 19 Freiwilligen Feuerwehren stehen bereit. Erwartet werden mehr Einsätze vor allem durch unsachgemäßen Umgang mit Feuerwerk und durch Alkohol.",
-   "region": "national",
-   "kategorie": "Silvester"
-  },
-  {
-   "id": "web-ludwigsburg-silvester-sicherheitstipps-2026-12",
-   "quelle": "web",
-   "titel": "FW Ludwigsburg: Sicher ins neue Jahr - Feuerwehr Ludwigsburg gibt Sicherheitstipps zum Jahreswechsel 2026/2027",
-   "datum": "2026-12-28T15:24:00+01:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/183808/6417406",
-   "kurzfassung": "Die Feuerwehr Ludwigsburg rät, nur geprüftes Feuerwerk zu verwenden, Abstand zu halten, Balkone und Terrassen von brennbaren Gegenständen zu räumen sowie Fenster und Türen zu schließen. Gut geeignet für das Präventionsthema Silvester.",
-   "region": "national",
-   "kategorie": "Prävention"
-  },
-  {
-   "id": "web-landau-wohnungsbrand-xylanderstrasse-2026-12",
-   "quelle": "web",
-   "titel": "Landau – Wohnungsbrand: 76-Jährige stirbt nach Feuer in der Xylanderstraße – 70 Einsatzkräfte vor Ort",
-   "datum": "2026-12-28T09:54:59+01:00",
-   "link": "https://www.mrn-news.de/2026/12/28/landau-wohnungsbrand-76-jaehrige-stirbt-nach-feuer-in-der-xylanderstrasse-70-einsatzkraefte-vor-ort-668015/",
-   "kurzfassung": "Bei einem Wohnungsbrand in Landau (Pfalz) rettete die Feuerwehr in der Nacht zum 28. Dezember eine 76-jährige Bewohnerin bewusstlos aus der Wohnung; sie starb später im Krankenhaus. Rund 70 Kräfte waren im Einsatz, die Brandursache ist unklar.",
-   "region": "national",
-   "kategorie": "Brand"
   },
   {
    "id": "presseportal-6408081",
@@ -532,16 +542,6 @@
    "kurzfassung": "Auf der Velauer Straße kam es zu einem schweren Unfall zwischen einem Lkw und zwei Pkw. Die Fahrerin wurde schonend aus dem Pkw gerettet; zwei Personen kamen in Krankenhäuser.",
    "region": "regional",
    "kategorie": "Einsatz"
-  },
-  {
-   "id": "presseportal-6345332",
-   "quelle": "presseportal",
-   "titel": "FW-MH: Kellerbrand in Saarn: E-Bike-Akkus in Brand geraten",
-   "datum": "2026-09-03T17:39:00+02:00",
-   "link": "https://www.presseportal.de/blaulicht/pm/115880/6345332",
-   "kurzfassung": "In einem Keller in Saarn gerieten mehrere E-Bike-Akkus in Brand. Ein Rauchwarnmelder alarmierte die Bewohner, die das Haus selbstständig verließen. Hinweis: Akkus nur unter Aufsicht und nicht im Keller laden; Rauchmelder retten Leben.",
-   "region": "regional",
-   "kategorie": "Prävention"
   }
  ]
 }
